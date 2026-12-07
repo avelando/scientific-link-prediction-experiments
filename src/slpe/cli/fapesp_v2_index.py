@@ -1,7 +1,12 @@
 """Temporal concept indexes for the original and the corrected normalization.
 
-Both indexes come from the same stored YAKE output, so they differ only in the
+All indexes come from the same stored YAKE output, so they differ only in the
 normalization rules. The schema is the one ``slpe.concepts.history`` uses.
+
+``original``            first version of the normalizer
+``corrigida``           ``normalize_v2``, including removal of contained phrases
+``conservadora``        ``corrigida`` without removal by containment (ablation)
+``conservadora_limpa``  ``conservadora`` plus the rules of ``concepts.cleanup``
 """
 
 from __future__ import annotations
@@ -16,19 +21,37 @@ from itertools import combinations
 from pathlib import Path
 
 from slpe.cli.preliminary_experiments import priority
-from slpe.concepts import extract, normalize_v2
+from slpe.concepts import cleanup, extract, normalize_v2
 from slpe.manifest import RunManifest, file_sha256
+from slpe.sqlite_publish import publish_database, temporary_database
 
 CONFIGURATIONS = ("corrigida", "original")
+ABLATIONS = ("conservadora", "conservadora_limpa")
 ROOT = Path("results/preliminary_fapesp_v2")
+
+
+def decisions(configuration, phrases, acronyms, inside):
+    """``[(expression, concept or None, rule)]`` of one document under one configuration."""
+    if configuration == "original":
+        found = [(p, extract.normalize_concept(p)) for p in phrases]
+        return [(p, c if c and len(c) >= 3 else None, "original") for p, c in found]
+    if configuration == "corrigida":
+        return normalize_v2.document_concepts(phrases, acronyms, inside)
+    if configuration not in ABLATIONS:
+        raise ValueError(f"Unknown normalization configuration: {configuration}")
+    rows = normalize_v2.document_concepts(phrases, acronyms, [])  # containment not used
+    if configuration == "conservadora":
+        return rows
+    result = []
+    for phrase, concept, rule in rows:
+        cleaned, reason = cleanup.clean_decision(phrase, concept, acronyms)
+        result.append((phrase, cleaned, reason or rule))
+    return result
 
 
 def terms_of(configuration, phrases, acronyms, inside):
     """Sorted distinct concepts of one document under one configuration."""
-    if configuration == "original":
-        found = (extract.normalize_concept(p) for p in phrases)
-        return sorted({c for c in found if c and len(c) >= 3})
-    rows = normalize_v2.document_concepts(phrases, acronyms, inside)
+    rows = decisions(configuration, phrases, acronyms, inside)
     return sorted({concept for _, concept, _ in rows if concept})
 
 
@@ -43,8 +66,7 @@ def raw_documents(raw, field):
 def write_index(path, documents):
     """``documents`` yields ``(work id, year, concepts)``."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_suffix(".tmp")
-    temporary.unlink(missing_ok=True)
+    temporary = temporary_database(path)
     occurrences, pairs = Counter(), Counter()
     with closing(sqlite3.connect(temporary)) as db:
         db.executescript("""
@@ -63,7 +85,7 @@ def write_index(path, documents):
         db.executescript("CREATE INDEX documents_year ON documents(year,id);"
                          "CREATE INDEX pairs_year ON pairs(year);")
         db.commit()
-    temporary.replace(path)
+    return publish_database(temporary, path)
 
 
 def index_path(root, configuration, field):
@@ -86,15 +108,16 @@ def write_gz_concepts(path, raw, field):
 
 def build(args):
     manifest = RunManifest("fapesp_v2_index", config={
-        "configurations": list(CONFIGURATIONS), "fields": args.field})
+        "configurations": list(args.configuration), "fields": args.field})
     manifest.identifiers.update(
         raw_sha256=file_sha256(args.raw),
         normalize_v2_sha256=file_sha256(normalize_v2.__file__),
-        extract_sha256=file_sha256(extract.__file__))
+        extract_sha256=file_sha256(extract.__file__),
+        cleanup_sha256=file_sha256(cleanup.__file__))
     summary = []
     for field in args.field:
         rules = Counter()
-        for configuration in CONFIGURATIONS:
+        for configuration in args.configuration:
             vocabulary, mentions, documents = Counter(), 0, 0
             expanded = 0
 
@@ -102,9 +125,9 @@ def build(args):
                 nonlocal mentions, documents, expanded
                 for work_id, year, phrases, acronyms, inside in raw_documents(args.raw, field):
                     terms = terms_of(configuration, phrases, acronyms, inside)
-                    if configuration == "corrigida":
-                        rules.update(r for _, _, r in
-                                     normalize_v2.document_concepts(phrases, acronyms, inside))
+                    if configuration != "original":
+                        rules.update(f"{configuration}:{r}" for _, _, r in
+                                     decisions(configuration, phrases, acronyms, inside))
                     vocabulary.update(terms)
                     mentions += len(terms)
                     documents += 1
@@ -121,7 +144,8 @@ def build(args):
             })
             print(summary[-1], flush=True)
         manifest.stats[f"rules_{field}"] = dict(rules)
-        write_gz_concepts(args.root / "indices" / f"conceitos_{field}.csv.gz", args.raw, field)
+        if "corrigida" in args.configuration:
+            write_gz_concepts(args.root / "indices" / f"conceitos_{field}.csv.gz", args.raw, field)
     table = args.root / "tabelas"
     table.mkdir(parents=True, exist_ok=True)
     path = table / f"vocabulario{args.suffix}.csv"
@@ -184,10 +208,14 @@ def main(argv=None):
     parser.add_argument("--raw", type=Path, default=ROOT / "conceitos" / "principal-bruto.sqlite")
     parser.add_argument("--field", type=int, action="append")
     parser.add_argument("--suffix", default="")
+    parser.add_argument("--configuration", action="append", choices=CONFIGURATIONS + ABLATIONS)
     parser.add_argument("--seed", type=int, default=20261207)
     parser.add_argument("--per-stratum", type=int, default=10)
     args = parser.parse_args(argv)
     args.field = args.field or [31, 26, 28]
+    args.configuration = args.configuration or list(CONFIGURATIONS)
+    if set(args.configuration) & set(ABLATIONS) and not args.suffix:
+        args.suffix = "_ablacao"  # never overwrite the tables of the first two configurations
     {"build": build, "inspection": inspection}[args.step](args)
 
 

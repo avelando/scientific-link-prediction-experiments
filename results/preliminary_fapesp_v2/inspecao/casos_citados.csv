@@ -1,0 +1,37 @@
+﻿field,case,expressions,documents_corrigida,documents_original,documents_conservadora,documents_conservadora_limpa,example_longer_expression
+31,special relativity,17,14,17,17,17,Sitter-invariant special relativity | special relativity produces | Einstein special relativity
+31,chemical potential,27,15,27,27,27,isospin chemical potential
+31,random variable,3,1,3,3,3,q-dependent random variables | dependent random variables
+31,hamiltonian,30,15,30,30,30,Hamiltonian structure
+31,rna interference,0,0,0,0,0,
+31,myotonic dystrophy,0,0,0,0,0,
+31,tyrosine kinase,0,0,0,0,0,
+31,leqslant,0,0,0,0,0,
+31,overline,44,44,44,44,0,
+31,paper we determine,0,0,0,0,0,
+31,endolymphatic hydrop,0,0,0,0,0,
+31,endolymphatic hydrops,0,0,0,0,0,
+26,special relativity,1,1,1,1,1,
+26,chemical potential,0,0,0,0,0,
+26,random variable,155,71,150,150,150,uncertain random variables
+26,hamiltonian,52,18,50,50,50,fractional Hamiltonian systems | Hamiltonian systems | fractional Hamiltonian
+26,rna interference,1,1,1,1,1,
+26,myotonic dystrophy,0,0,0,0,0,
+26,tyrosine kinase,0,0,0,0,0,
+26,leqslant,6,6,6,6,0,
+26,overline,11,11,11,11,0,
+26,paper we determine,5,5,5,5,0,
+26,endolymphatic hydrop,0,0,0,0,0,
+26,endolymphatic hydrops,0,0,0,0,0,
+28,special relativity,0,0,0,0,0,
+28,chemical potential,0,0,0,0,0,
+28,random variable,0,0,0,0,0,
+28,hamiltonian,0,0,0,0,0,
+28,rna interference,2,1,2,2,2,RNA interference attenuates
+28,myotonic dystrophy,61,18,59,59,59,Childhood Myotonic Dystrophy
+28,tyrosine kinase,19,2,19,19,19,receptor tyrosine kinase | tyrosine kinase implicated | tyrosine kinase met
+28,leqslant,0,0,0,0,0,
+28,overline,0,0,0,0,0,
+28,paper we determine,0,0,0,0,0,
+28,endolymphatic hydrop,16,14,16,16,16,delayed endolymphatic hydrops
+28,endolymphatic hydrops,16,14,16,16,16,delayed endolymphatic hydrops

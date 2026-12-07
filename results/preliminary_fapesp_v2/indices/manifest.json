@@ -1,0 +1,66 @@
+{
+  "run_name": "fapesp_v2_index",
+  "run_id": "2c788b1cb218455a997a9c1e75b6da37",
+  "status": "completed",
+  "seconds_elapsed": 193.687,
+  "config": {
+    "configurations": [
+      "corrigida",
+      "original"
+    ],
+    "fields": [
+      31,
+      26,
+      28
+    ]
+  },
+  "identifiers": {
+    "raw_sha256": "59e9ded21f07cf0f8b550617a3853844b0785fb291fc46cee83d61171762acac",
+    "normalize_v2_sha256": "1a7f0d8569b92b492c59c3ec511f82b08c60b16f9bdb6f19253416827eb5c10c",
+    "extract_sha256": "c70014ed19b2dd076ca3e6493f6648be89a28a45e09576ed929d8cb109977575"
+  },
+  "run_utc": "2026-12-07T10:48:44.710025+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "rules_31": {
+      "kept": 253811,
+      "fragment": 81416,
+      "generic_or_short": 3853,
+      "acronym": 917
+    },
+    "rules_26": {
+      "kept": 244490,
+      "fragment": 90171,
+      "generic_or_short": 4976,
+      "acronym": 358
+    },
+    "rules_28": {
+      "kept": 260853,
+      "fragment": 72045,
+      "acronym": 3011,
+      "generic_or_short": 4091
+    }
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "05f2ba37272c9a7a54104fb90213847d99af4f37",
+  "code_sha256": "9e63580b5923982c86f41de28bcdc8f2ebe032b5f038797c8a3518eee784cd5d",
+  "config_sha256": "1d91bb5003a6ea0a366d86bcb45fba550590c185bad736e79731fe86ddf9c5b6",
+  "artifact_hashes": {},
+  "errors": []
+}

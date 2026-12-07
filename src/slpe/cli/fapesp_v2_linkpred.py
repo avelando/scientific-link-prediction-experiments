@@ -1,6 +1,8 @@
 """Exhaustive link prediction for the version 2 corpus and its sensitivity checks.
 
-``main``         full exports for the corrected normalization, then the original one
+``main``         full exports for the corrected normalization
+``original``     the same for the original normalization
+``ablation``     the same for one ablation configuration, in its own folder (optional)
 ``sensitivity``  random document subsets (several seeds), metrics only
 ``independent``  metrics on a separately drawn local random sample
 """
@@ -16,7 +18,7 @@ from pathlib import Path
 
 from slpe.cli import fapesp_linkpred as exact_run
 from slpe.cli.fapesp_v2_corpus import require_definitive
-from slpe.cli.fapesp_v2_index import index_path, raw_documents, terms_of, write_index
+from slpe.cli.fapesp_v2_index import ABLATIONS, index_path, raw_documents, terms_of, write_index
 from slpe.cli.preliminary_experiments import priority
 from slpe.linkpred.exact import ExactScorer
 from slpe.manifest import RunManifest
@@ -83,9 +85,19 @@ def subset_run(raw, field, cuts, fraction, seed, label, path, done):
             print(label, field, cut, fraction, seed, rows[0]["positives"], flush=True)
 
 
+def destination(root, step, configuration=None):
+    """Each configuration writes below its own folder, so none overwrites another."""
+    if step == "main":
+        return "corrigida", root
+    if step == "original":
+        return "original", root / "comparacao_original"
+    return configuration, root / "ablacao" / configuration
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("step", choices=["main", "original", "sensitivity", "independent"])
+    parser.add_argument("step", choices=["main", "original", "ablation", "sensitivity", "independent"])
+    parser.add_argument("--configuration", choices=ABLATIONS)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--raw", type=Path, default=ROOT / "conceitos" / "principal-bruto.sqlite")
     parser.add_argument("--independent-raw", type=Path,
@@ -96,9 +108,10 @@ def main(argv=None):
     fields, cuts = args.field or FIELDS, args.cut or exact_run.CUTS
     require_definitive(args.root, args.raw)
 
-    if args.step in ("main", "original"):
-        configuration = "corrigida" if args.step == "main" else "original"
-        output = args.root if args.step == "main" else args.root / "comparacao_original"
+    if args.step in ("main", "original", "ablation"):
+        if (args.step == "ablation") != bool(args.configuration):
+            parser.error("--configuration is required by, and only by, the ablation step")
+        configuration, output = destination(args.root, args.step, args.configuration)
         for field in fields:
             for cut in cuts:
                 if (output / "linkpred" / str(field) / str(cut) / "manifest.json").exists():

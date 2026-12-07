@@ -1,0 +1,521 @@
+corpus,field,year,subfield,share
+aleatorio_v2,26,2013,Applied Mathematics,0.27441176470588236
+aleatorio_v2,26,2013,Statistics and Probability,0.18058823529411766
+aleatorio_v2,26,2013,Geometry and Topology,0.16264705882352942
+aleatorio_v2,26,2013,Mathematical Physics,0.13588235294117648
+aleatorio_v2,26,2013,Algebra and Number Theory,0.07147058823529412
+aleatorio_v2,26,2013,Discrete Mathematics and Combinatorics,0.062058823529411763
+aleatorio_v2,26,2013,Modeling and Simulation,0.04911764705882353
+aleatorio_v2,26,2013,Numerical Analysis,0.046764705882352944
+aleatorio_v2,26,2013,Theoretical Computer Science,0.014705882352941176
+aleatorio_v2,26,2013,Computational Mathematics,0.002352941176470588
+aleatorio_v2,26,2014,Applied Mathematics,0.26235294117647057
+aleatorio_v2,26,2014,Statistics and Probability,0.19558823529411765
+aleatorio_v2,26,2014,Geometry and Topology,0.165
+aleatorio_v2,26,2014,Mathematical Physics,0.1285294117647059
+aleatorio_v2,26,2014,Algebra and Number Theory,0.07323529411764707
+aleatorio_v2,26,2014,Discrete Mathematics and Combinatorics,0.06823529411764706
+aleatorio_v2,26,2014,Modeling and Simulation,0.04735294117647059
+aleatorio_v2,26,2014,Numerical Analysis,0.04
+aleatorio_v2,26,2014,Theoretical Computer Science,0.018235294117647058
+aleatorio_v2,26,2014,Computational Mathematics,0.0014705882352941176
+aleatorio_v2,26,2015,Applied Mathematics,0.2664705882352941
+aleatorio_v2,26,2015,Statistics and Probability,0.18970588235294117
+aleatorio_v2,26,2015,Geometry and Topology,0.17029411764705882
+aleatorio_v2,26,2015,Mathematical Physics,0.12941176470588237
+aleatorio_v2,26,2015,Algebra and Number Theory,0.08029411764705882
+aleatorio_v2,26,2015,Discrete Mathematics and Combinatorics,0.07
+aleatorio_v2,26,2015,Modeling and Simulation,0.03764705882352941
+aleatorio_v2,26,2015,Numerical Analysis,0.03676470588235294
+aleatorio_v2,26,2015,Theoretical Computer Science,0.016764705882352942
+aleatorio_v2,26,2015,Computational Mathematics,0.0026470588235294116
+aleatorio_v2,26,2016,Applied Mathematics,0.2691176470588235
+aleatorio_v2,26,2016,Statistics and Probability,0.21764705882352942
+aleatorio_v2,26,2016,Geometry and Topology,0.15823529411764706
+aleatorio_v2,26,2016,Mathematical Physics,0.12558823529411764
+aleatorio_v2,26,2016,Algebra and Number Theory,0.07323529411764707
+aleatorio_v2,26,2016,Discrete Mathematics and Combinatorics,0.05764705882352941
+aleatorio_v2,26,2016,Modeling and Simulation,0.04176470588235294
+aleatorio_v2,26,2016,Numerical Analysis,0.03852941176470588
+aleatorio_v2,26,2016,Theoretical Computer Science,0.014411764705882353
+aleatorio_v2,26,2016,Computational Mathematics,0.003823529411764706
+aleatorio_v2,26,2017,Applied Mathematics,0.275
+aleatorio_v2,26,2017,Statistics and Probability,0.20294117647058824
+aleatorio_v2,26,2017,Geometry and Topology,0.15911764705882353
+aleatorio_v2,26,2017,Mathematical Physics,0.12941176470588237
+aleatorio_v2,26,2017,Discrete Mathematics and Combinatorics,0.075
+aleatorio_v2,26,2017,Algebra and Number Theory,0.06529411764705882
+aleatorio_v2,26,2017,Modeling and Simulation,0.043823529411764706
+aleatorio_v2,26,2017,Numerical Analysis,0.03323529411764706
+aleatorio_v2,26,2017,Theoretical Computer Science,0.013529411764705882
+aleatorio_v2,26,2017,Computational Mathematics,0.0026470588235294116
+aleatorio_v2,26,2018,Applied Mathematics,0.26705882352941174
+aleatorio_v2,26,2018,Statistics and Probability,0.1988235294117647
+aleatorio_v2,26,2018,Geometry and Topology,0.15058823529411763
+aleatorio_v2,26,2018,Mathematical Physics,0.13970588235294118
+aleatorio_v2,26,2018,Algebra and Number Theory,0.07323529411764707
+aleatorio_v2,26,2018,Discrete Mathematics and Combinatorics,0.07205882352941176
+aleatorio_v2,26,2018,Modeling and Simulation,0.04617647058823529
+aleatorio_v2,26,2018,Numerical Analysis,0.032058823529411765
+aleatorio_v2,26,2018,Theoretical Computer Science,0.014705882352941176
+aleatorio_v2,26,2018,Computational Mathematics,0.005588235294117647
+aleatorio_v2,26,2019,Applied Mathematics,0.26794117647058824
+aleatorio_v2,26,2019,Statistics and Probability,0.2
+aleatorio_v2,26,2019,Geometry and Topology,0.15911764705882353
+aleatorio_v2,26,2019,Mathematical Physics,0.12
+aleatorio_v2,26,2019,Algebra and Number Theory,0.07882352941176471
+aleatorio_v2,26,2019,Discrete Mathematics and Combinatorics,0.0738235294117647
+aleatorio_v2,26,2019,Modeling and Simulation,0.04264705882352941
+aleatorio_v2,26,2019,Numerical Analysis,0.04147058823529412
+aleatorio_v2,26,2019,Theoretical Computer Science,0.012941176470588235
+aleatorio_v2,26,2019,Computational Mathematics,0.003235294117647059
+aleatorio_v2,26,2020,Applied Mathematics,0.26323529411764707
+aleatorio_v2,26,2020,Statistics and Probability,0.16264705882352942
+aleatorio_v2,26,2020,Modeling and Simulation,0.1561764705882353
+aleatorio_v2,26,2020,Geometry and Topology,0.13470588235294118
+aleatorio_v2,26,2020,Mathematical Physics,0.10970588235294118
+aleatorio_v2,26,2020,Discrete Mathematics and Combinatorics,0.06382352941176471
+aleatorio_v2,26,2020,Algebra and Number Theory,0.058529411764705885
+aleatorio_v2,26,2020,Numerical Analysis,0.03323529411764706
+aleatorio_v2,26,2020,Theoretical Computer Science,0.014411764705882353
+aleatorio_v2,26,2020,Computational Mathematics,0.0035294117647058825
+aleatorio_v2,26,2021,Applied Mathematics,0.2411764705882353
+aleatorio_v2,26,2021,Statistics and Probability,0.17882352941176471
+aleatorio_v2,26,2021,Modeling and Simulation,0.17823529411764705
+aleatorio_v2,26,2021,Geometry and Topology,0.12911764705882353
+aleatorio_v2,26,2021,Mathematical Physics,0.09294117647058824
+aleatorio_v2,26,2021,Algebra and Number Theory,0.06382352941176471
+aleatorio_v2,26,2021,Discrete Mathematics and Combinatorics,0.0611764705882353
+aleatorio_v2,26,2021,Numerical Analysis,0.03823529411764706
+aleatorio_v2,26,2021,Computational Mathematics,0.00823529411764706
+aleatorio_v2,26,2021,Theoretical Computer Science,0.00823529411764706
+aleatorio_v2,26,2022,Applied Mathematics,0.2605882352941176
+aleatorio_v2,26,2022,Statistics and Probability,0.17352941176470588
+aleatorio_v2,26,2022,Modeling and Simulation,0.14176470588235293
+aleatorio_v2,26,2022,Geometry and Topology,0.13264705882352942
+aleatorio_v2,26,2022,Mathematical Physics,0.11
+aleatorio_v2,26,2022,Discrete Mathematics and Combinatorics,0.07294117647058823
+aleatorio_v2,26,2022,Algebra and Number Theory,0.05970588235294118
+aleatorio_v2,26,2022,Numerical Analysis,0.03529411764705882
+aleatorio_v2,26,2022,Theoretical Computer Science,0.007058823529411765
+aleatorio_v2,26,2022,Computational Mathematics,0.006470588235294118
+aleatorio_v2,28,2013,Cognitive Neuroscience,0.45647058823529413
+aleatorio_v2,28,2013,Cellular and Molecular Neuroscience,0.2641176470588235
+aleatorio_v2,28,2013,Neurology,0.08676470588235294
+aleatorio_v2,28,2013,Endocrine and Autonomic Systems,0.07323529411764707
+aleatorio_v2,28,2013,Sensory Systems,0.06264705882352942
+aleatorio_v2,28,2013,Developmental Neuroscience,0.033529411764705884
+aleatorio_v2,28,2013,Behavioral Neuroscience,0.01647058823529412
+aleatorio_v2,28,2013,Biological Psychiatry,0.006764705882352941
+aleatorio_v2,28,2014,Cognitive Neuroscience,0.46058823529411763
+aleatorio_v2,28,2014,Cellular and Molecular Neuroscience,0.25794117647058823
+aleatorio_v2,28,2014,Neurology,0.08735294117647059
+aleatorio_v2,28,2014,Endocrine and Autonomic Systems,0.07558823529411765
+aleatorio_v2,28,2014,Sensory Systems,0.05764705882352941
+aleatorio_v2,28,2014,Developmental Neuroscience,0.03735294117647059
+aleatorio_v2,28,2014,Behavioral Neuroscience,0.019411764705882354
+aleatorio_v2,28,2014,Biological Psychiatry,0.00411764705882353
+aleatorio_v2,28,2015,Cognitive Neuroscience,0.4667647058823529
+aleatorio_v2,28,2015,Cellular and Molecular Neuroscience,0.23970588235294119
+aleatorio_v2,28,2015,Neurology,0.10529411764705883
+aleatorio_v2,28,2015,Endocrine and Autonomic Systems,0.06558823529411764
+aleatorio_v2,28,2015,Sensory Systems,0.05911764705882353
+aleatorio_v2,28,2015,Developmental Neuroscience,0.03764705882352941
+aleatorio_v2,28,2015,Behavioral Neuroscience,0.017941176470588235
+aleatorio_v2,28,2015,Biological Psychiatry,0.007941176470588234
+aleatorio_v2,28,2016,Cognitive Neuroscience,0.45941176470588235
+aleatorio_v2,28,2016,Cellular and Molecular Neuroscience,0.26294117647058823
+aleatorio_v2,28,2016,Neurology,0.08794117647058823
+aleatorio_v2,28,2016,Sensory Systems,0.06529411764705882
+aleatorio_v2,28,2016,Endocrine and Autonomic Systems,0.06323529411764706
+aleatorio_v2,28,2016,Developmental Neuroscience,0.036176470588235296
+aleatorio_v2,28,2016,Behavioral Neuroscience,0.01764705882352941
+aleatorio_v2,28,2016,Biological Psychiatry,0.007352941176470588
+aleatorio_v2,28,2017,Cognitive Neuroscience,0.4638235294117647
+aleatorio_v2,28,2017,Cellular and Molecular Neuroscience,0.2538235294117647
+aleatorio_v2,28,2017,Neurology,0.0988235294117647
+aleatorio_v2,28,2017,Endocrine and Autonomic Systems,0.06705882352941177
+aleatorio_v2,28,2017,Sensory Systems,0.04852941176470588
+aleatorio_v2,28,2017,Developmental Neuroscience,0.040882352941176474
+aleatorio_v2,28,2017,Behavioral Neuroscience,0.018823529411764704
+aleatorio_v2,28,2017,Biological Psychiatry,0.00823529411764706
+aleatorio_v2,28,2018,Cognitive Neuroscience,0.4364705882352941
+aleatorio_v2,28,2018,Cellular and Molecular Neuroscience,0.2655882352941176
+aleatorio_v2,28,2018,Neurology,0.10852941176470589
+aleatorio_v2,28,2018,Endocrine and Autonomic Systems,0.06529411764705882
+aleatorio_v2,28,2018,Sensory Systems,0.06147058823529412
+aleatorio_v2,28,2018,Developmental Neuroscience,0.033823529411764704
+aleatorio_v2,28,2018,Behavioral Neuroscience,0.01911764705882353
+aleatorio_v2,28,2018,Biological Psychiatry,0.009705882352941177
+aleatorio_v2,28,2019,Cognitive Neuroscience,0.47
+aleatorio_v2,28,2019,Cellular and Molecular Neuroscience,0.23323529411764707
+aleatorio_v2,28,2019,Neurology,0.11588235294117646
+aleatorio_v2,28,2019,Endocrine and Autonomic Systems,0.06441176470588235
+aleatorio_v2,28,2019,Sensory Systems,0.062058823529411763
+aleatorio_v2,28,2019,Developmental Neuroscience,0.027352941176470587
+aleatorio_v2,28,2019,Behavioral Neuroscience,0.01911764705882353
+aleatorio_v2,28,2019,Biological Psychiatry,0.007941176470588234
+aleatorio_v2,28,2020,Cognitive Neuroscience,0.4667647058823529
+aleatorio_v2,28,2020,Cellular and Molecular Neuroscience,0.21911764705882353
+aleatorio_v2,28,2020,Neurology,0.12264705882352941
+aleatorio_v2,28,2020,Sensory Systems,0.06735294117647059
+aleatorio_v2,28,2020,Endocrine and Autonomic Systems,0.06441176470588235
+aleatorio_v2,28,2020,Developmental Neuroscience,0.03
+aleatorio_v2,28,2020,Behavioral Neuroscience,0.017941176470588235
+aleatorio_v2,28,2020,Biological Psychiatry,0.011764705882352941
+aleatorio_v2,28,2021,Cognitive Neuroscience,0.4673529411764706
+aleatorio_v2,28,2021,Cellular and Molecular Neuroscience,0.21558823529411764
+aleatorio_v2,28,2021,Neurology,0.1302941176470588
+aleatorio_v2,28,2021,Sensory Systems,0.07058823529411765
+aleatorio_v2,28,2021,Endocrine and Autonomic Systems,0.058823529411764705
+aleatorio_v2,28,2021,Developmental Neuroscience,0.025588235294117648
+aleatorio_v2,28,2021,Behavioral Neuroscience,0.02176470588235294
+aleatorio_v2,28,2021,Biological Psychiatry,0.01
+aleatorio_v2,28,2022,Cognitive Neuroscience,0.4673529411764706
+aleatorio_v2,28,2022,Cellular and Molecular Neuroscience,0.23029411764705882
+aleatorio_v2,28,2022,Neurology,0.13205882352941176
+aleatorio_v2,28,2022,Sensory Systems,0.0611764705882353
+aleatorio_v2,28,2022,Endocrine and Autonomic Systems,0.05794117647058823
+aleatorio_v2,28,2022,Developmental Neuroscience,0.025588235294117648
+aleatorio_v2,28,2022,Behavioral Neuroscience,0.016176470588235296
+aleatorio_v2,28,2022,Biological Psychiatry,0.009411764705882352
+aleatorio_v2,31,2013,"Atomic and Molecular Physics, and Optics",0.29911764705882354
+aleatorio_v2,31,2013,Astronomy and Astrophysics,0.1773529411764706
+aleatorio_v2,31,2013,Nuclear and High Energy Physics,0.17058823529411765
+aleatorio_v2,31,2013,Condensed Matter Physics,0.1535294117647059
+aleatorio_v2,31,2013,Statistical and Nonlinear Physics,0.08029411764705882
+aleatorio_v2,31,2013,Radiation,0.07029411764705883
+aleatorio_v2,31,2013,Instrumentation,0.025588235294117648
+aleatorio_v2,31,2013,Acoustics and Ultrasonics,0.02323529411764706
+aleatorio_v2,31,2014,"Atomic and Molecular Physics, and Optics",0.27205882352941174
+aleatorio_v2,31,2014,Nuclear and High Energy Physics,0.1864705882352941
+aleatorio_v2,31,2014,Astronomy and Astrophysics,0.18235294117647058
+aleatorio_v2,31,2014,Condensed Matter Physics,0.15823529411764706
+aleatorio_v2,31,2014,Radiation,0.08088235294117647
+aleatorio_v2,31,2014,Statistical and Nonlinear Physics,0.07411764705882352
+aleatorio_v2,31,2014,Acoustics and Ultrasonics,0.02411764705882353
+aleatorio_v2,31,2014,Instrumentation,0.02176470588235294
+aleatorio_v2,31,2015,"Atomic and Molecular Physics, and Optics",0.2641176470588235
+aleatorio_v2,31,2015,Astronomy and Astrophysics,0.19294117647058823
+aleatorio_v2,31,2015,Nuclear and High Energy Physics,0.1923529411764706
+aleatorio_v2,31,2015,Condensed Matter Physics,0.14852941176470588
+aleatorio_v2,31,2015,Radiation,0.08705882352941176
+aleatorio_v2,31,2015,Statistical and Nonlinear Physics,0.07735294117647058
+aleatorio_v2,31,2015,Instrumentation,0.01911764705882353
+aleatorio_v2,31,2015,Acoustics and Ultrasonics,0.01852941176470588
+aleatorio_v2,31,2016,"Atomic and Molecular Physics, and Optics",0.2788235294117647
+aleatorio_v2,31,2016,Nuclear and High Energy Physics,0.2
+aleatorio_v2,31,2016,Astronomy and Astrophysics,0.1773529411764706
+aleatorio_v2,31,2016,Condensed Matter Physics,0.14911764705882352
+aleatorio_v2,31,2016,Radiation,0.08352941176470588
+aleatorio_v2,31,2016,Statistical and Nonlinear Physics,0.07
+aleatorio_v2,31,2016,Acoustics and Ultrasonics,0.02088235294117647
+aleatorio_v2,31,2016,Instrumentation,0.020294117647058824
+aleatorio_v2,31,2017,"Atomic and Molecular Physics, and Optics",0.2852941176470588
+aleatorio_v2,31,2017,Nuclear and High Energy Physics,0.20088235294117648
+aleatorio_v2,31,2017,Astronomy and Astrophysics,0.18441176470588236
+aleatorio_v2,31,2017,Condensed Matter Physics,0.14441176470588235
+aleatorio_v2,31,2017,Statistical and Nonlinear Physics,0.07529411764705882
+aleatorio_v2,31,2017,Radiation,0.07
+aleatorio_v2,31,2017,Instrumentation,0.022941176470588236
+aleatorio_v2,31,2017,Acoustics and Ultrasonics,0.016764705882352942
+aleatorio_v2,31,2018,"Atomic and Molecular Physics, and Optics",0.29294117647058826
+aleatorio_v2,31,2018,Astronomy and Astrophysics,0.18382352941176472
+aleatorio_v2,31,2018,Nuclear and High Energy Physics,0.1811764705882353
+aleatorio_v2,31,2018,Condensed Matter Physics,0.155
+aleatorio_v2,31,2018,Statistical and Nonlinear Physics,0.07705882352941176
+aleatorio_v2,31,2018,Radiation,0.06529411764705882
+aleatorio_v2,31,2018,Acoustics and Ultrasonics,0.02235294117647059
+aleatorio_v2,31,2018,Instrumentation,0.02235294117647059
+aleatorio_v2,31,2019,"Atomic and Molecular Physics, and Optics",0.2811764705882353
+aleatorio_v2,31,2019,Astronomy and Astrophysics,0.19823529411764707
+aleatorio_v2,31,2019,Nuclear and High Energy Physics,0.18235294117647058
+aleatorio_v2,31,2019,Condensed Matter Physics,0.14823529411764705
+aleatorio_v2,31,2019,Statistical and Nonlinear Physics,0.07617647058823529
+aleatorio_v2,31,2019,Radiation,0.06352941176470588
+aleatorio_v2,31,2019,Instrumentation,0.027352941176470587
+aleatorio_v2,31,2019,Acoustics and Ultrasonics,0.022941176470588236
+aleatorio_v2,31,2020,"Atomic and Molecular Physics, and Optics",0.2826470588235294
+aleatorio_v2,31,2020,Astronomy and Astrophysics,0.18735294117647058
+aleatorio_v2,31,2020,Nuclear and High Energy Physics,0.1797058823529412
+aleatorio_v2,31,2020,Condensed Matter Physics,0.1538235294117647
+aleatorio_v2,31,2020,Statistical and Nonlinear Physics,0.08147058823529411
+aleatorio_v2,31,2020,Radiation,0.06823529411764706
+aleatorio_v2,31,2020,Instrumentation,0.02411764705882353
+aleatorio_v2,31,2020,Acoustics and Ultrasonics,0.022647058823529412
+aleatorio_v2,31,2021,"Atomic and Molecular Physics, and Optics",0.2752941176470588
+aleatorio_v2,31,2021,Nuclear and High Energy Physics,0.18970588235294117
+aleatorio_v2,31,2021,Astronomy and Astrophysics,0.18176470588235294
+aleatorio_v2,31,2021,Condensed Matter Physics,0.1426470588235294
+aleatorio_v2,31,2021,Statistical and Nonlinear Physics,0.08970588235294118
+aleatorio_v2,31,2021,Radiation,0.06852941176470588
+aleatorio_v2,31,2021,Instrumentation,0.027647058823529413
+aleatorio_v2,31,2021,Acoustics and Ultrasonics,0.024705882352941175
+aleatorio_v2,31,2022,"Atomic and Molecular Physics, and Optics",0.285
+aleatorio_v2,31,2022,Astronomy and Astrophysics,0.1888235294117647
+aleatorio_v2,31,2022,Nuclear and High Energy Physics,0.17647058823529413
+aleatorio_v2,31,2022,Condensed Matter Physics,0.15735294117647058
+aleatorio_v2,31,2022,Statistical and Nonlinear Physics,0.08323529411764706
+aleatorio_v2,31,2022,Radiation,0.06764705882352941
+aleatorio_v2,31,2022,Instrumentation,0.02176470588235294
+aleatorio_v2,31,2022,Acoustics and Ultrasonics,0.019705882352941177
+exploratorio_v1,26,2013,Applied Mathematics,0.30941176470588233
+exploratorio_v1,26,2013,Statistics and Probability,0.15294117647058825
+exploratorio_v1,26,2013,Geometry and Topology,0.1411764705882353
+exploratorio_v1,26,2013,Mathematical Physics,0.13352941176470587
+exploratorio_v1,26,2013,Modeling and Simulation,0.08323529411764706
+exploratorio_v1,26,2013,Discrete Mathematics and Combinatorics,0.06088235294117647
+exploratorio_v1,26,2013,Numerical Analysis,0.05676470588235294
+exploratorio_v1,26,2013,Algebra and Number Theory,0.04058823529411765
+exploratorio_v1,26,2013,Theoretical Computer Science,0.013235294117647059
+exploratorio_v1,26,2013,Computational Mathematics,0.00823529411764706
+exploratorio_v1,26,2014,Applied Mathematics,0.3270588235294118
+exploratorio_v1,26,2014,Statistics and Probability,0.1635294117647059
+exploratorio_v1,26,2014,Geometry and Topology,0.1438235294117647
+exploratorio_v1,26,2014,Mathematical Physics,0.12911764705882353
+exploratorio_v1,26,2014,Modeling and Simulation,0.06235294117647059
+exploratorio_v1,26,2014,Discrete Mathematics and Combinatorics,0.057058823529411766
+exploratorio_v1,26,2014,Numerical Analysis,0.05529411764705883
+exploratorio_v1,26,2014,Algebra and Number Theory,0.04441176470588235
+exploratorio_v1,26,2014,Theoretical Computer Science,0.011470588235294118
+exploratorio_v1,26,2014,Computational Mathematics,0.0058823529411764705
+exploratorio_v1,26,2015,Applied Mathematics,0.3176470588235294
+exploratorio_v1,26,2015,Mathematical Physics,0.15470588235294117
+exploratorio_v1,26,2015,Statistics and Probability,0.1514705882352941
+exploratorio_v1,26,2015,Geometry and Topology,0.135
+exploratorio_v1,26,2015,Discrete Mathematics and Combinatorics,0.06264705882352942
+exploratorio_v1,26,2015,Modeling and Simulation,0.0611764705882353
+exploratorio_v1,26,2015,Numerical Analysis,0.057058823529411766
+exploratorio_v1,26,2015,Algebra and Number Theory,0.04264705882352941
+exploratorio_v1,26,2015,Theoretical Computer Science,0.011470588235294118
+exploratorio_v1,26,2015,Computational Mathematics,0.006176470588235294
+exploratorio_v1,26,2016,Applied Mathematics,0.3247058823529412
+exploratorio_v1,26,2016,Statistics and Probability,0.15911764705882353
+exploratorio_v1,26,2016,Mathematical Physics,0.14029411764705882
+exploratorio_v1,26,2016,Geometry and Topology,0.12264705882352941
+exploratorio_v1,26,2016,Numerical Analysis,0.05970588235294118
+exploratorio_v1,26,2016,Discrete Mathematics and Combinatorics,0.058529411764705885
+exploratorio_v1,26,2016,Modeling and Simulation,0.05794117647058823
+exploratorio_v1,26,2016,Algebra and Number Theory,0.04852941176470588
+exploratorio_v1,26,2016,Theoretical Computer Science,0.016764705882352942
+exploratorio_v1,26,2016,Computational Mathematics,0.011764705882352941
+exploratorio_v1,26,2017,Applied Mathematics,0.3173529411764706
+exploratorio_v1,26,2017,Statistics and Probability,0.15735294117647058
+exploratorio_v1,26,2017,Mathematical Physics,0.15176470588235294
+exploratorio_v1,26,2017,Geometry and Topology,0.13205882352941176
+exploratorio_v1,26,2017,Discrete Mathematics and Combinatorics,0.05823529411764706
+exploratorio_v1,26,2017,Algebra and Number Theory,0.05617647058823529
+exploratorio_v1,26,2017,Modeling and Simulation,0.05617647058823529
+exploratorio_v1,26,2017,Numerical Analysis,0.045294117647058825
+exploratorio_v1,26,2017,Theoretical Computer Science,0.019411764705882354
+exploratorio_v1,26,2017,Computational Mathematics,0.006176470588235294
+exploratorio_v1,26,2018,Applied Mathematics,0.3214705882352941
+exploratorio_v1,26,2018,Mathematical Physics,0.16
+exploratorio_v1,26,2018,Statistics and Probability,0.15941176470588236
+exploratorio_v1,26,2018,Geometry and Topology,0.12176470588235294
+exploratorio_v1,26,2018,Discrete Mathematics and Combinatorics,0.05647058823529412
+exploratorio_v1,26,2018,Numerical Analysis,0.05235294117647059
+exploratorio_v1,26,2018,Modeling and Simulation,0.05
+exploratorio_v1,26,2018,Algebra and Number Theory,0.045294117647058825
+exploratorio_v1,26,2018,Theoretical Computer Science,0.02441176470588235
+exploratorio_v1,26,2018,Computational Mathematics,0.008823529411764706
+exploratorio_v1,26,2019,Applied Mathematics,0.3352941176470588
+exploratorio_v1,26,2019,Mathematical Physics,0.16058823529411764
+exploratorio_v1,26,2019,Statistics and Probability,0.13470588235294118
+exploratorio_v1,26,2019,Geometry and Topology,0.13411764705882354
+exploratorio_v1,26,2019,Modeling and Simulation,0.05764705882352941
+exploratorio_v1,26,2019,Discrete Mathematics and Combinatorics,0.057352941176470586
+exploratorio_v1,26,2019,Numerical Analysis,0.05
+exploratorio_v1,26,2019,Algebra and Number Theory,0.04
+exploratorio_v1,26,2019,Theoretical Computer Science,0.02176470588235294
+exploratorio_v1,26,2019,Computational Mathematics,0.008529411764705883
+exploratorio_v1,26,2020,Applied Mathematics,0.32088235294117645
+exploratorio_v1,26,2020,Modeling and Simulation,0.15205882352941177
+exploratorio_v1,26,2020,Mathematical Physics,0.13588235294117648
+exploratorio_v1,26,2020,Statistics and Probability,0.12411764705882353
+exploratorio_v1,26,2020,Geometry and Topology,0.10647058823529412
+exploratorio_v1,26,2020,Discrete Mathematics and Combinatorics,0.04911764705882353
+exploratorio_v1,26,2020,Numerical Analysis,0.046764705882352944
+exploratorio_v1,26,2020,Algebra and Number Theory,0.030294117647058822
+exploratorio_v1,26,2020,Theoretical Computer Science,0.020294117647058824
+exploratorio_v1,26,2020,Computational Mathematics,0.01411764705882353
+exploratorio_v1,26,2021,Applied Mathematics,0.28558823529411764
+exploratorio_v1,26,2021,Statistics and Probability,0.1588235294117647
+exploratorio_v1,26,2021,Modeling and Simulation,0.1373529411764706
+exploratorio_v1,26,2021,Mathematical Physics,0.13294117647058823
+exploratorio_v1,26,2021,Geometry and Topology,0.10941176470588235
+exploratorio_v1,26,2021,Discrete Mathematics and Combinatorics,0.05647058823529412
+exploratorio_v1,26,2021,Numerical Analysis,0.05176470588235294
+exploratorio_v1,26,2021,Algebra and Number Theory,0.03588235294117647
+exploratorio_v1,26,2021,Theoretical Computer Science,0.017941176470588235
+exploratorio_v1,26,2021,Computational Mathematics,0.013823529411764707
+exploratorio_v1,26,2022,Applied Mathematics,0.33176470588235296
+exploratorio_v1,26,2022,Mathematical Physics,0.13941176470588235
+exploratorio_v1,26,2022,Geometry and Topology,0.13676470588235295
+exploratorio_v1,26,2022,Statistics and Probability,0.13676470588235295
+exploratorio_v1,26,2022,Modeling and Simulation,0.10617647058823529
+exploratorio_v1,26,2022,Discrete Mathematics and Combinatorics,0.05764705882352941
+exploratorio_v1,26,2022,Algebra and Number Theory,0.04411764705882353
+exploratorio_v1,26,2022,Numerical Analysis,0.023529411764705882
+exploratorio_v1,26,2022,Computational Mathematics,0.012647058823529412
+exploratorio_v1,26,2022,Theoretical Computer Science,0.011176470588235295
+exploratorio_v1,28,2013,Cognitive Neuroscience,0.5594117647058824
+exploratorio_v1,28,2013,Cellular and Molecular Neuroscience,0.20794117647058824
+exploratorio_v1,28,2013,Neurology,0.07470588235294118
+exploratorio_v1,28,2013,Endocrine and Autonomic Systems,0.05588235294117647
+exploratorio_v1,28,2013,Sensory Systems,0.04764705882352941
+exploratorio_v1,28,2013,Developmental Neuroscience,0.03176470588235294
+exploratorio_v1,28,2013,Behavioral Neuroscience,0.01588235294117647
+exploratorio_v1,28,2013,Biological Psychiatry,0.006764705882352941
+exploratorio_v1,28,2014,Cognitive Neuroscience,0.5141176470588236
+exploratorio_v1,28,2014,Cellular and Molecular Neuroscience,0.20058823529411765
+exploratorio_v1,28,2014,Neurology,0.09588235294117647
+exploratorio_v1,28,2014,Endocrine and Autonomic Systems,0.0661764705882353
+exploratorio_v1,28,2014,Sensory Systems,0.06558823529411764
+exploratorio_v1,28,2014,Developmental Neuroscience,0.028823529411764706
+exploratorio_v1,28,2014,Behavioral Neuroscience,0.02235294117647059
+exploratorio_v1,28,2014,Biological Psychiatry,0.006470588235294118
+exploratorio_v1,28,2015,Cognitive Neuroscience,0.4726470588235294
+exploratorio_v1,28,2015,Cellular and Molecular Neuroscience,0.18970588235294117
+exploratorio_v1,28,2015,Neurology,0.12176470588235294
+exploratorio_v1,28,2015,Sensory Systems,0.07411764705882352
+exploratorio_v1,28,2015,Endocrine and Autonomic Systems,0.06735294117647059
+exploratorio_v1,28,2015,Developmental Neuroscience,0.03911764705882353
+exploratorio_v1,28,2015,Behavioral Neuroscience,0.02823529411764706
+exploratorio_v1,28,2015,Biological Psychiatry,0.007058823529411765
+exploratorio_v1,28,2016,Cognitive Neuroscience,0.45441176470588235
+exploratorio_v1,28,2016,Cellular and Molecular Neuroscience,0.23058823529411765
+exploratorio_v1,28,2016,Neurology,0.11294117647058824
+exploratorio_v1,28,2016,Sensory Systems,0.07088235294117647
+exploratorio_v1,28,2016,Endocrine and Autonomic Systems,0.06411764705882353
+exploratorio_v1,28,2016,Developmental Neuroscience,0.03294117647058824
+exploratorio_v1,28,2016,Behavioral Neuroscience,0.023823529411764705
+exploratorio_v1,28,2016,Biological Psychiatry,0.010294117647058823
+exploratorio_v1,28,2017,Cognitive Neuroscience,0.48970588235294116
+exploratorio_v1,28,2017,Cellular and Molecular Neuroscience,0.1923529411764706
+exploratorio_v1,28,2017,Neurology,0.1285294117647059
+exploratorio_v1,28,2017,Endocrine and Autonomic Systems,0.06529411764705882
+exploratorio_v1,28,2017,Sensory Systems,0.06352941176470588
+exploratorio_v1,28,2017,Developmental Neuroscience,0.03058823529411765
+exploratorio_v1,28,2017,Behavioral Neuroscience,0.021470588235294116
+exploratorio_v1,28,2017,Biological Psychiatry,0.008529411764705883
+exploratorio_v1,28,2018,Cognitive Neuroscience,0.5005882352941177
+exploratorio_v1,28,2018,Cellular and Molecular Neuroscience,0.22
+exploratorio_v1,28,2018,Neurology,0.10470588235294118
+exploratorio_v1,28,2018,Sensory Systems,0.0688235294117647
+exploratorio_v1,28,2018,Endocrine and Autonomic Systems,0.054705882352941174
+exploratorio_v1,28,2018,Developmental Neuroscience,0.026176470588235294
+exploratorio_v1,28,2018,Behavioral Neuroscience,0.01735294117647059
+exploratorio_v1,28,2018,Biological Psychiatry,0.007647058823529412
+exploratorio_v1,28,2019,Cognitive Neuroscience,0.533235294117647
+exploratorio_v1,28,2019,Cellular and Molecular Neuroscience,0.1814705882352941
+exploratorio_v1,28,2019,Neurology,0.10441176470588236
+exploratorio_v1,28,2019,Sensory Systems,0.07294117647058823
+exploratorio_v1,28,2019,Endocrine and Autonomic Systems,0.05029411764705882
+exploratorio_v1,28,2019,Developmental Neuroscience,0.02911764705882353
+exploratorio_v1,28,2019,Behavioral Neuroscience,0.019705882352941177
+exploratorio_v1,28,2019,Biological Psychiatry,0.008823529411764706
+exploratorio_v1,28,2020,Cognitive Neuroscience,0.4682352941176471
+exploratorio_v1,28,2020,Cellular and Molecular Neuroscience,0.20352941176470588
+exploratorio_v1,28,2020,Neurology,0.125
+exploratorio_v1,28,2020,Sensory Systems,0.07735294117647058
+exploratorio_v1,28,2020,Endocrine and Autonomic Systems,0.055
+exploratorio_v1,28,2020,Developmental Neuroscience,0.03264705882352941
+exploratorio_v1,28,2020,Behavioral Neuroscience,0.026470588235294117
+exploratorio_v1,28,2020,Biological Psychiatry,0.011764705882352941
+exploratorio_v1,28,2021,Cognitive Neuroscience,0.48558823529411765
+exploratorio_v1,28,2021,Cellular and Molecular Neuroscience,0.18411764705882352
+exploratorio_v1,28,2021,Neurology,0.12294117647058823
+exploratorio_v1,28,2021,Sensory Systems,0.08941176470588236
+exploratorio_v1,28,2021,Endocrine and Autonomic Systems,0.06147058823529412
+exploratorio_v1,28,2021,Developmental Neuroscience,0.02176470588235294
+exploratorio_v1,28,2021,Behavioral Neuroscience,0.018823529411764704
+exploratorio_v1,28,2021,Biological Psychiatry,0.01588235294117647
+exploratorio_v1,28,2022,Cognitive Neuroscience,0.45794117647058824
+exploratorio_v1,28,2022,Cellular and Molecular Neuroscience,0.1976470588235294
+exploratorio_v1,28,2022,Neurology,0.14352941176470588
+exploratorio_v1,28,2022,Sensory Systems,0.07558823529411765
+exploratorio_v1,28,2022,Endocrine and Autonomic Systems,0.05941176470588235
+exploratorio_v1,28,2022,Developmental Neuroscience,0.030882352941176472
+exploratorio_v1,28,2022,Behavioral Neuroscience,0.02235294117647059
+exploratorio_v1,28,2022,Biological Psychiatry,0.012647058823529412
+exploratorio_v1,31,2013,"Atomic and Molecular Physics, and Optics",0.26794117647058824
+exploratorio_v1,31,2013,Nuclear and High Energy Physics,0.20294117647058824
+exploratorio_v1,31,2013,Statistical and Nonlinear Physics,0.18058823529411766
+exploratorio_v1,31,2013,Radiation,0.09852941176470588
+exploratorio_v1,31,2013,Condensed Matter Physics,0.09235294117647058
+exploratorio_v1,31,2013,Astronomy and Astrophysics,0.09
+exploratorio_v1,31,2013,Acoustics and Ultrasonics,0.04294117647058823
+exploratorio_v1,31,2013,Instrumentation,0.024705882352941175
+exploratorio_v1,31,2014,"Atomic and Molecular Physics, and Optics",0.24794117647058825
+exploratorio_v1,31,2014,Nuclear and High Energy Physics,0.21441176470588236
+exploratorio_v1,31,2014,Statistical and Nonlinear Physics,0.1638235294117647
+exploratorio_v1,31,2014,Radiation,0.10529411764705883
+exploratorio_v1,31,2014,Astronomy and Astrophysics,0.10088235294117646
+exploratorio_v1,31,2014,Condensed Matter Physics,0.08411764705882353
+exploratorio_v1,31,2014,Acoustics and Ultrasonics,0.04735294117647059
+exploratorio_v1,31,2014,Instrumentation,0.036176470588235296
+exploratorio_v1,31,2015,"Atomic and Molecular Physics, and Optics",0.2523529411764706
+exploratorio_v1,31,2015,Nuclear and High Energy Physics,0.21941176470588236
+exploratorio_v1,31,2015,Statistical and Nonlinear Physics,0.15794117647058822
+exploratorio_v1,31,2015,Condensed Matter Physics,0.10941176470588235
+exploratorio_v1,31,2015,Radiation,0.10911764705882353
+exploratorio_v1,31,2015,Astronomy and Astrophysics,0.08088235294117647
+exploratorio_v1,31,2015,Acoustics and Ultrasonics,0.04264705882352941
+exploratorio_v1,31,2015,Instrumentation,0.02823529411764706
+exploratorio_v1,31,2016,"Atomic and Molecular Physics, and Optics",0.2655882352941176
+exploratorio_v1,31,2016,Nuclear and High Energy Physics,0.21911764705882353
+exploratorio_v1,31,2016,Statistical and Nonlinear Physics,0.14911764705882352
+exploratorio_v1,31,2016,Astronomy and Astrophysics,0.10529411764705883
+exploratorio_v1,31,2016,Radiation,0.09823529411764706
+exploratorio_v1,31,2016,Condensed Matter Physics,0.09382352941176471
+exploratorio_v1,31,2016,Instrumentation,0.03470588235294118
+exploratorio_v1,31,2016,Acoustics and Ultrasonics,0.03411764705882353
+exploratorio_v1,31,2017,"Atomic and Molecular Physics, and Optics",0.24411764705882352
+exploratorio_v1,31,2017,Nuclear and High Energy Physics,0.215
+exploratorio_v1,31,2017,Statistical and Nonlinear Physics,0.1723529411764706
+exploratorio_v1,31,2017,Astronomy and Astrophysics,0.10588235294117647
+exploratorio_v1,31,2017,Radiation,0.10558823529411765
+exploratorio_v1,31,2017,Condensed Matter Physics,0.08058823529411764
+exploratorio_v1,31,2017,Acoustics and Ultrasonics,0.039411764705882354
+exploratorio_v1,31,2017,Instrumentation,0.03705882352941176
+exploratorio_v1,31,2018,"Atomic and Molecular Physics, and Optics",0.24970588235294117
+exploratorio_v1,31,2018,Statistical and Nonlinear Physics,0.19794117647058823
+exploratorio_v1,31,2018,Nuclear and High Energy Physics,0.1826470588235294
+exploratorio_v1,31,2018,Astronomy and Astrophysics,0.12529411764705883
+exploratorio_v1,31,2018,Radiation,0.10029411764705883
+exploratorio_v1,31,2018,Condensed Matter Physics,0.08323529411764706
+exploratorio_v1,31,2018,Instrumentation,0.03058823529411765
+exploratorio_v1,31,2018,Acoustics and Ultrasonics,0.030294117647058822
+exploratorio_v1,31,2019,"Atomic and Molecular Physics, and Optics",0.2511764705882353
+exploratorio_v1,31,2019,Statistical and Nonlinear Physics,0.19970588235294118
+exploratorio_v1,31,2019,Nuclear and High Energy Physics,0.18705882352941178
+exploratorio_v1,31,2019,Astronomy and Astrophysics,0.12588235294117647
+exploratorio_v1,31,2019,Radiation,0.085
+exploratorio_v1,31,2019,Condensed Matter Physics,0.07941176470588235
+exploratorio_v1,31,2019,Instrumentation,0.03705882352941176
+exploratorio_v1,31,2019,Acoustics and Ultrasonics,0.03470588235294118
+exploratorio_v1,31,2020,"Atomic and Molecular Physics, and Optics",0.2832352941176471
+exploratorio_v1,31,2020,Statistical and Nonlinear Physics,0.19294117647058823
+exploratorio_v1,31,2020,Nuclear and High Energy Physics,0.12117647058823529
+exploratorio_v1,31,2020,Astronomy and Astrophysics,0.11941176470588236
+exploratorio_v1,31,2020,Condensed Matter Physics,0.10411764705882352
+exploratorio_v1,31,2020,Radiation,0.09382352941176471
+exploratorio_v1,31,2020,Instrumentation,0.04941176470588235
+exploratorio_v1,31,2020,Acoustics and Ultrasonics,0.03588235294117647
+exploratorio_v1,31,2021,"Atomic and Molecular Physics, and Optics",0.24794117647058825
+exploratorio_v1,31,2021,Statistical and Nonlinear Physics,0.225
+exploratorio_v1,31,2021,Astronomy and Astrophysics,0.1526470588235294
+exploratorio_v1,31,2021,Nuclear and High Energy Physics,0.13176470588235295
+exploratorio_v1,31,2021,Radiation,0.08147058823529411
+exploratorio_v1,31,2021,Condensed Matter Physics,0.07852941176470589
+exploratorio_v1,31,2021,Instrumentation,0.04823529411764706
+exploratorio_v1,31,2021,Acoustics and Ultrasonics,0.03441176470588235
+exploratorio_v1,31,2022,"Atomic and Molecular Physics, and Optics",0.2661764705882353
+exploratorio_v1,31,2022,Astronomy and Astrophysics,0.17529411764705882
+exploratorio_v1,31,2022,Nuclear and High Energy Physics,0.17176470588235293
+exploratorio_v1,31,2022,Statistical and Nonlinear Physics,0.15588235294117647
+exploratorio_v1,31,2022,Condensed Matter Physics,0.08647058823529412
+exploratorio_v1,31,2022,Radiation,0.06941176470588235
+exploratorio_v1,31,2022,Instrumentation,0.04764705882352941
+exploratorio_v1,31,2022,Acoustics and Ultrasonics,0.027352941176470587

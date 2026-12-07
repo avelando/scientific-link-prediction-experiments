@@ -1,0 +1,49 @@
+{
+  "run_name": "fapesp_v2_ablation",
+  "run_id": "448cbe5d2c4f426aad27b473cba92113",
+  "status": "completed",
+  "seconds_elapsed": 0.103,
+  "config": {
+    "step": "all",
+    "fields": [
+      31,
+      26,
+      28
+    ],
+    "per_stratum": 8,
+    "seed": 20261207
+  },
+  "identifiers": {
+    "raw_sha256": "59e9ded21f07cf0f8b550617a3853844b0785fb291fc46cee83d61171762acac"
+  },
+  "run_utc": "2026-12-07T11:20:47.203951+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {},
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "05f2ba37272c9a7a54104fb90213847d99af4f37",
+  "code_sha256": "504992f590209e004f54fc36603bb02ba1fb373ce90f8e642849b2cbd9f2b737",
+  "config_sha256": "327a9e3b487ca52df2a37136b90b165f089412cd2ece3618e2e50e12302b1eb5",
+  "artifact_hashes": {
+    "amostra_decisoes_ablacao.csv": "37298cad089410dd748080403a9a96cd27f5222300536fac64766e7d82140978",
+    "casos_citados.csv": "28f5ae7c21ee21c844e0f9cc51cec200e244ce6294f98d44c5f70de5e9b35216",
+    "ablacao_regras.csv": "242755086b2ca71dd2ad3b577f603c50c4fa5ceb14f7048cbf6d3fb977fe9b94",
+    "ablacao_dimensoes.csv": "91d06cdc90fface65431fecd88542c53c8c3f92b8027c998d4443daf3b1ed0f9"
+  },
+  "errors": []
+}

@@ -44,5 +44,57 @@ conhecimento geral do inglês científico.
   `tabelas/`.
 - Sinônimos, grafias britânica/americana e acrônimos sem definição local continuam
   separados.
-- A inspeção manual de `inspecao/amostra_conceitos.csv` ainda precisa ser feita por
-  um avaliador; a coluna `manual_judgement` está vazia.
+- A regra de fragmentos remove também termos científicos válidos, e decide de forma
+  diferente entre documentos para o mesmo conceito (ver a ablação abaixo).
+- As colunas `manual_judgement` das amostras em `inspecao/` ainda precisam ser
+  preenchidas por um avaliador.
+
+## Ablação da regra de contenção
+
+| Configuração | Regras |
+|---|---|
+| `original` | Primeira versão do normalizador |
+| `corrigida` | Todas as regras acima |
+| `conservadora` | `corrigida` sem o descarte por contenção; nada mais muda |
+| `conservadora_limpa` | `conservadora` mais as regras de `src/slpe/concepts/cleanup.py` |
+
+`original` e `corrigida` não foram alteradas, nem seus índices e resultados. As novas
+configurações usam o mesmo `conceitos/principal-bruto.sqlite`, sem nova execução do
+YAKE nem consultas ao OpenAlex.
+
+A `conservadora` também volta a admitir fragmentos de fato (por exemplo, uma palavra
+que só aparece dentro do nome composto). A ablação mede o efeito da regra; ela não
+mostra que uma configuração é melhor.
+
+### Limpeza (separada da ablação)
+
+| Regra | Efeito |
+|---|---|
+| `latex_residue` | Descarta expressão com nome de comando LaTeX (`leqslant`, `overline`, `mathbb`). Letras gregas e palavras matemáticas comuns não estão na lista |
+| `discourse` | Descarta expressão com `we`/`our` ou terminada em verbo de pesquisa flexionado (`paper we determine`) |
+| `head_not_singularized` | Preserva o "s" final de substantivo invariável (`hydrops`, `pancreas`) e de acrônimo de até 5 maiúsculas |
+
+Falso positivo conhecido: palavra curta em maiúsculas que não é acrônimo (`RISKS`,
+`COSTS` isoladas) mantém o plural.
+
+### Independência
+
+Os exemplos que motivaram a ablação e a limpeza foram observados na inspeção dos
+domínios principais. As regras de limpeza são gerais e foram verificadas em Ciência da
+Computação, mas a escolha do que investigar não é independente dos domínios avaliados.
+Nenhuma regra foi definida a partir de métricas de previsão, e a normalização não deve
+ser escolhida pelo desempenho nos cortes finais. O hash das regras de limpeza está em
+`conceitos/regras_limpeza.sha256`.
+
+### Como reproduzir
+
+```
+python -m slpe.cli.fapesp_v2_index build --configuration conservadora --configuration conservadora_limpa
+python -m slpe.cli.fapesp_v2_ablation
+python -m slpe.cli.fapesp_v2_linkpred ablation --configuration conservadora   # opcional
+```
+
+Saídas descritivas: `inspecao/amostra_decisoes_ablacao.csv` (expressão, decisão por
+configuração, expressões maiores, publicação e motivo), `inspecao/casos_citados.csv`,
+`tabelas/ablacao_regras.csv` e `tabelas/ablacao_dimensoes.csv`. A previsão de links das
+novas configurações, se executada, grava em `ablacao/<configuração>/`.

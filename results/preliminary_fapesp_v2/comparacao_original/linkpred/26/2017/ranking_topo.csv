@@ -1,0 +1,601 @@
+method,position,a,b,score,label
+common_neighbors,1,banach space,function,75.0,0
+common_neighbors,2,number,space,58.0,1
+common_neighbors,3,alpha,function,57.0,0
+common_neighbors,4,differential equation,space,55.0,0
+common_neighbors,5,equation,fixed point theorem,53.0,0
+common_neighbors,6,function,hilbert space,53.0,1
+common_neighbors,7,equation,number,52.0,0
+common_neighbors,8,formula,polynomial,51.0,0
+common_neighbors,9,boundary value problem,periodic solution,50.0,0
+common_neighbors,10,mathbb,order,50.0,1
+common_neighbors,11,function,lambda,49.0,0
+common_neighbors,12,fixed point,metric,48.0,0
+common_neighbors,13,frac,function,48.0,1
+common_neighbors,14,function,integral,47.0,1
+common_neighbors,15,abstract,mathbb,46.0,0
+common_neighbors,16,function,prime,46.0,0
+common_neighbors,17,function,solution,45.0,0
+common_neighbors,18,ring,space,45.0,0
+common_neighbors,19,differential equation,omega,44.0,0
+common_neighbors,20,finite,mathbb,44.0,0
+common_neighbors,21,mathbb,operator,44.0,0
+common_neighbors,22,mathcal,text,44.0,0
+common_neighbors,23,algebra,formula,43.0,1
+common_neighbors,24,finite group,mathbb,43.0,0
+common_neighbors,25,formula,mathcal,43.0,0
+common_neighbors,26,banach space,boundary condition,42.0,0
+common_neighbors,27,boundary value problem,integral equation,42.0,1
+common_neighbors,28,differential equation,integro-differential equation,42.0,0
+common_neighbors,29,differential equation,operator,42.0,0
+common_neighbors,30,polynomial,text,42.0,0
+common_neighbors,31,space,system,42.0,0
+common_neighbors,32,banach,mathbb,41.0,0
+common_neighbors,33,boundary condition,cauchy problem,41.0,0
+common_neighbors,34,differential equation,integral,41.0,0
+common_neighbors,35,fixed point theorem,mathbb,41.0,0
+common_neighbors,36,function,metric space,41.0,0
+common_neighbors,37,function,sum,41.0,1
+common_neighbors,38,mathbb,type,41.0,0
+common_neighbors,39,equation,formula,40.0,0
+common_neighbors,40,mathbb,partial differential equation,40.0,0
+common_neighbors,41,differential equation,diffusion equation,39.0,0
+common_neighbors,42,differential equation,paper we study,39.0,0
+common_neighbors,43,equation,fixed point,39.0,1
+common_neighbors,44,equation,gamma,39.0,0
+common_neighbors,45,finite group,function,39.0,0
+common_neighbors,46,function,time,39.0,0
+common_neighbors,47,hilbert space,mathbb,39.0,1
+common_neighbors,48,inequality,mathbb,39.0,0
+common_neighbors,49,mathbb,positive integer,39.0,0
+common_neighbors,50,number,property,39.0,0
+common_neighbors,51,paper we introduce,space,39.0,0
+common_neighbors,52,boundary condition,solution,38.0,0
+common_neighbors,53,boundary value problem,omega,38.0,0
+common_neighbors,54,common fixed point,coupled fixed point,38.0,0
+common_neighbors,55,differential equation,paper is devoted,38.0,0
+common_neighbors,56,operator,polynomial,38.0,0
+common_neighbors,57,boundary value problem,space,37.0,0
+common_neighbors,58,differential equation,parabolic equation,37.0,0
+common_neighbors,59,equation,group,37.0,0
+common_neighbors,60,equation,theorem,37.0,0
+common_neighbors,61,formula,sufficient condition,37.0,0
+common_neighbors,62,banach algebra,space,36.0,0
+common_neighbors,63,boundary condition,dirichlet problem,36.0,0
+common_neighbors,64,fixed point,mathcal,36.0,0
+common_neighbors,65,linear,mathbb,36.0,0
+common_neighbors,66,mathcal,number,36.0,0
+common_neighbors,67,mathcal,operator,36.0,0
+common_neighbors,68,order,space,36.0,0
+common_neighbors,69,positive solution,system,36.0,0
+common_neighbors,70,application,mathbb,35.0,0
+common_neighbors,71,boundary condition,function,35.0,0
+common_neighbors,72,boundary condition,weak solution,35.0,0
+common_neighbors,73,class,mathcal,35.0,0
+common_neighbors,74,dirichlet boundary,equation,35.0,0
+common_neighbors,75,equation,operator,35.0,0
+common_neighbors,76,equation,paper deal,35.0,1
+common_neighbors,77,fixed point,system,35.0,0
+common_neighbors,78,formula,gamma,35.0,0
+common_neighbors,79,frac,space,35.0,0
+common_neighbors,80,mathbb,metric space,35.0,0
+common_neighbors,81,banach,differential equation,34.0,0
+common_neighbors,82,banach space,group,34.0,0
+common_neighbors,83,boundary condition,fixed point theorem,34.0,0
+common_neighbors,84,differential,sufficient condition,34.0,0
+common_neighbors,85,differential equation,heat equation,34.0,1
+common_neighbors,86,differential equation,polynomial,34.0,0
+common_neighbors,87,differential equation,wave equation,34.0,0
+common_neighbors,88,existence and uniqueness,mathbb,34.0,0
+common_neighbors,89,graph,positive integer,34.0,0
+common_neighbors,90,integral equation,partial differential equation,34.0,0
+common_neighbors,91,mathbb,ring,34.0,0
+common_neighbors,92,algebra,function,33.0,0
+common_neighbors,93,algebra,text,33.0,1
+common_neighbors,94,banach,function,33.0,0
+common_neighbors,95,banach space,polynomial,33.0,0
+common_neighbors,96,boundary condition,system,33.0,0
+common_neighbors,97,condition,equation,33.0,1
+common_neighbors,98,curve,function,33.0,0
+common_neighbors,99,differential equation,time,33.0,0
+common_neighbors,100,dirichlet boundary condition,equation,33.0,0
+jaccard,1,mapping in dislocated,space and establish,0.3333333333333333,0
+jaccard,2,dislocated metric,space and establish,0.3225806451612903,0
+jaccard,3,occasionally weakly,weakly compatible condition,0.32,0
+jaccard,4,compatible mapping satisfying,complete partial metric,0.3103448275862069,0
+jaccard,5,complete partial metric,mapping satisfying generalized,0.3,0
+jaccard,6,dislocated metric space,space and establish,0.29411764705882354,0
+jaccard,7,establish common fixed,prove common fixed,0.28205128205128205,0
+jaccard,8,occasionally weakly compatible,weakly compatible condition,0.275,0
+jaccard,9,prove common fixed,weakly compatible condition,0.2727272727272727,0
+jaccard,10,metric space satisfying,prove common fixed,0.2631578947368421,0
+jaccard,11,dislocated metric,weakly compatible condition,0.25806451612903225,0
+jaccard,12,mapping in dislocated,multiplicative metric,0.25806451612903225,0
+jaccard,13,multiplicative metric,space and establish,0.25806451612903225,0
+jaccard,14,ordered cone metric,prove common fixed,0.2571428571428571,0
+jaccard,15,complete partial metric,ordered partial metric,0.25,0
+jaccard,16,complete partial metric,type contractive mapping,0.25,0
+jaccard,17,complete partial metric,weakly compatible condition,0.25,0
+jaccard,18,differential equation boundary,singular fractional differential,0.25,0
+jaccard,19,dislocated metric,multiplicative metric,0.25,0
+jaccard,20,generalized closed sets,space is introduced,0.25,0
+jaccard,21,generalized contractive,ordered cone metric,0.25,0
+jaccard,22,contractive type mapping,mapping in dislocated,0.24324324324324326,0
+jaccard,23,contractive type mapping,ordered cone metric,0.24324324324324326,0
+jaccard,24,mapping satisfying generalized,prove common fixed,0.24324324324324326,0
+jaccard,25,compatible maps,weakly compatible condition,0.24242424242424243,0
+jaccard,26,weak compatibility,weakly compatible condition,0.24242424242424243,0
+jaccard,27,complete g-metric space,complete partial metric,0.2413793103448276,0
+jaccard,28,compatible maps,intuitionistic fuzzy metric,0.24,0
+jaccard,29,occasionally weakly compatible,prove common fixed,0.2391304347826087,0
+jaccard,30,compatible mapping satisfying,establish common fixed,0.23684210526315788,0
+jaccard,31,contractive type mapping,dislocated metric,0.23684210526315788,0
+jaccard,32,generalized contractive,mapping satisfying generalized,0.23684210526315788,0
+jaccard,33,complete partial metric,generalized contractive,0.23529411764705882,0
+jaccard,34,dislocated metric space,weakly compatible condition,0.23529411764705882,0
+jaccard,35,complete partial metric,mapping in dislocated,0.23333333333333334,0
+jaccard,36,complete partial metric,ordered cone metric,0.23333333333333334,0
+jaccard,37,complete partial metric,space and establish,0.23333333333333334,0
+jaccard,38,compatible mapping satisfying,generalized contractive mapping,0.23076923076923078,0
+jaccard,39,dislocated metric space,multiplicative metric,0.22857142857142856,0
+jaccard,40,general fixed,mapping satisfying generalized,0.22857142857142856,0
+jaccard,41,general fixed point,mapping satisfying generalized,0.22857142857142856,0
+jaccard,42,integral type,weakly compatible condition,0.22727272727272727,0
+jaccard,43,complete partial metric,dislocated metric,0.22580645161290322,0
+jaccard,44,mapping in dislocated,weakly compatible condition,0.22580645161290322,0
+jaccard,45,ordered cone metric,weakly compatible condition,0.22580645161290322,0
+jaccard,46,space and establish,weakly compatible condition,0.22580645161290322,0
+jaccard,47,bloch type space,weighted-type space,0.2222222222222222,0
+jaccard,48,contractive type mapping,dislocated metric space,0.21951219512195122,0
+jaccard,49,mapping in dislocated,multiplicative metric space,0.21951219512195122,0
+jaccard,50,multiplicative metric space,space and establish,0.21951219512195122,0
+jaccard,51,altering distance,complete partial metric,0.21875,0
+jaccard,52,compatible mapping satisfying,ordered partial metric,0.21875,0
+jaccard,53,compatible mapping satisfying,weakly compatible condition,0.21875,0
+jaccard,54,complete g-metric space,mapping in dislocated,0.21875,0
+jaccard,55,complete g-metric space,ordered cone metric,0.21875,0
+jaccard,56,complete g-metric space,space and establish,0.21875,0
+jaccard,57,occasionally weakly,prove common fixed,0.21875,0
+jaccard,58,complete cone metric,mapping in dislocated,0.21621621621621623,0
+jaccard,59,contractive type mapping,multiplicative metric,0.21621621621621623,0
+jaccard,60,contractive type mapping,generalized contractive,0.21428571428571427,0
+jaccard,61,dislocated metric,multiplicative metric space,0.21428571428571427,0
+jaccard,62,mapping of type,weak compatibility,0.21428571428571427,0
+jaccard,63,intuitionistic fuzzy metric,weakly compatible condition,0.2127659574468085,0
+jaccard,64,compatible mapping satisfying,complete g-metric space,0.21212121212121213,0
+jaccard,65,complete g-metric space,dislocated metric,0.21212121212121213,0
+jaccard,66,mapping in dislocated,ordered cone metric,0.21212121212121213,0
+jaccard,67,occasionally weakly compatible,unique common fixed,0.21212121212121213,0
+jaccard,68,ordered cone metric,space and establish,0.21212121212121213,0
+jaccard,69,complete cone metric,dislocated metric,0.21052631578947367,0
+jaccard,70,mapping of type,prove common fixed,0.20930232558139536,0
+jaccard,71,compatible mapping satisfying,mapping in dislocated,0.20588235294117646,0
+jaccard,72,compatible mapping satisfying,ordered cone metric,0.20588235294117646,0
+jaccard,73,compatible mapping satisfying,space and establish,0.20588235294117646,0
+jaccard,74,complete partial metric,dislocated metric space,0.20588235294117646,0
+jaccard,75,complete partial metric,prove common fixed,0.20588235294117646,0
+jaccard,76,dislocated metric,ordered cone metric,0.20588235294117646,0
+jaccard,77,non-linear partial differential,reduced differential,0.20588235294117646,0
+jaccard,78,analytic and bi-univalent,bi-univalent,0.20512820512820512,0
+jaccard,79,generalized contractive mapping,ordered cone metric,0.20512820512820512,0
+jaccard,80,prove common fixed,weak compatibility,0.20512820512820512,0
+jaccard,81,mapping in dislocated,occasionally weakly compatible,0.20454545454545456,0
+jaccard,82,prove common fixed,unique common fixed,0.2033898305084746,0
+jaccard,83,common limit range,weakly compatible condition,0.2,0
+jaccard,84,compatible mapping satisfying,dislocated metric,0.2,0
+jaccard,85,complete partial metric,multiplicative metric,0.2,0
+jaccard,86,defined by convolution,defined by differential,0.2,0
+jaccard,87,dislocated metric,occasionally weakly,0.2,0
+jaccard,88,dislocated metric space,multiplicative metric space,0.2,0
+jaccard,89,limit range property,weakly compatible condition,0.2,0
+jaccard,90,mapping in dislocated,mapping of type,0.2,0
+jaccard,91,mapping of type,space and establish,0.2,0
+jaccard,92,mapping satisfying generalized,ordered cone metric,0.2,0
+jaccard,93,metric space satisfying,weakly compatible condition,0.2,0
+jaccard,94,two-dimensional fredholm,two-dimensional volterra integral,0.2,0
+jaccard,95,compatible mapping satisfying,mapping of type,0.1951219512195122,0
+jaccard,96,complete cone metric,dislocated metric space,0.1951219512195122,0
+jaccard,97,dislocated metric,mapping of type,0.1951219512195122,0
+jaccard,98,generalized contractive,metric space satisfying,0.1951219512195122,0
+jaccard,99,generalized contractive,prove common fixed,0.1951219512195122,0
+jaccard,100,complete g-metric space,dislocated metric space,0.19444444444444445,0
+adamic_adar,1,banach space,function,14.8036677821,0
+adamic_adar,2,number,space,11.1204885261,1
+adamic_adar,3,formula,polynomial,10.8679685633,0
+adamic_adar,4,alpha,function,10.5132665487,0
+adamic_adar,5,fixed point,metric,10.490619198,0
+adamic_adar,6,equation,fixed point theorem,10.459863026,0
+adamic_adar,7,function,hilbert space,10.4312368828,1
+adamic_adar,8,differential equation,space,10.3525359812,0
+adamic_adar,9,boundary value problem,periodic solution,10.2747950701,0
+adamic_adar,10,equation,number,9.9338213682,0
+adamic_adar,11,function,lambda,9.65646368,0
+adamic_adar,12,common fixed point,coupled fixed point,9.5916307747,0
+adamic_adar,13,function,integral,9.5278834091,1
+adamic_adar,14,differential equation,integro-differential equation,9.4666333457,0
+adamic_adar,15,mathbb,order,9.4364573173,1
+adamic_adar,16,algebra,formula,9.3471817647,1
+adamic_adar,17,frac,function,9.1471975837,1
+adamic_adar,18,finite,mathbb,8.8935827621,0
+adamic_adar,19,ring,space,8.8857781852,0
+adamic_adar,20,function,prime,8.838963057,0
+adamic_adar,21,polynomial,text,8.7668997462,0
+adamic_adar,22,boundary value problem,integral equation,8.7425169355,1
+adamic_adar,23,mathcal,text,8.7122808329,0
+adamic_adar,24,function,solution,8.7065732582,0
+adamic_adar,25,formula,mathcal,8.5835715504,0
+adamic_adar,26,abstract,mathbb,8.5654633755,0
+adamic_adar,27,differential equation,operator,8.4598536245,0
+adamic_adar,28,boundary condition,cauchy problem,8.4442774092,0
+adamic_adar,29,finite group,mathbb,8.4100300595,0
+adamic_adar,30,banach,mathbb,8.3988067755,0
+adamic_adar,31,mathbb,partial differential equation,8.338647019,0
+adamic_adar,32,banach space,boundary condition,8.2773620395,0
+adamic_adar,33,differential equation,omega,8.2175077493,0
+adamic_adar,34,differential equation,diffusion equation,8.2090167825,0
+adamic_adar,35,differential equation,integral,8.1201512938,0
+adamic_adar,36,mathbb,operator,8.0983897023,0
+adamic_adar,37,fixed point theorem,mathbb,8.0595276903,0
+adamic_adar,38,space,system,7.9980444077,0
+adamic_adar,39,equation,formula,7.8363678194,0
+adamic_adar,40,function,metric space,7.7351521748,0
+adamic_adar,41,formula,sufficient condition,7.7200666932,0
+adamic_adar,42,function,sum,7.6949986194,1
+adamic_adar,43,differential equation,paper we study,7.6492099927,0
+adamic_adar,44,inequality,mathbb,7.6454092022,0
+adamic_adar,45,paper we introduce,space,7.5511160559,0
+adamic_adar,46,number,property,7.5344692548,0
+adamic_adar,47,differential equation,paper is devoted,7.5162947901,0
+adamic_adar,48,differential equation,parabolic equation,7.5110904168,0
+adamic_adar,49,function,time,7.5016026043,0
+adamic_adar,50,common fixed,coupled fixed point,7.4952708479,0
+adamic_adar,51,differential,sufficient condition,7.4250916043,0
+adamic_adar,52,mathbb,type,7.416202108,0
+adamic_adar,53,boundary condition,weak solution,7.4075314906,0
+adamic_adar,54,operator,polynomial,7.3998306162,0
+adamic_adar,55,boundary value problem,omega,7.3432086014,0
+adamic_adar,56,linear,mathbb,7.3053418984,0
+adamic_adar,57,hilbert space,mathbb,7.2715533386,1
+adamic_adar,58,boundary condition,dirichlet problem,7.2660571451,0
+adamic_adar,59,equation,group,7.2309224922,0
+adamic_adar,60,finite group,function,7.1673390882,0
+adamic_adar,61,mathbb,positive integer,7.1642826416,0
+adamic_adar,62,equation,fixed point,7.1055735066,1
+adamic_adar,63,equation,gamma,7.0453787439,0
+adamic_adar,64,analysis method,differential equation,7.0233484482,0
+adamic_adar,65,boundary condition,solution,6.9822623417,0
+adamic_adar,66,boundary condition,fixed point theorem,6.9456533098,0
+adamic_adar,67,algebra,text,6.941145494,1
+adamic_adar,68,differential equation,polynomial,6.9301538682,0
+adamic_adar,69,banach algebra,space,6.8823273522,0
+adamic_adar,70,mathcal,number,6.8798419041,0
+adamic_adar,71,differential equation,heat equation,6.7412270535,1
+adamic_adar,72,mathcal,operator,6.7083505857,0
+adamic_adar,73,equation,theorem,6.6997697185,0
+adamic_adar,74,formula,prime,6.698840339,1
+adamic_adar,75,fixed point,mathcal,6.696313264,0
+adamic_adar,76,boundary value problem,space,6.6882282501,0
+adamic_adar,77,equation,operator,6.6765682605,0
+adamic_adar,78,finite,formula,6.6748921093,0
+adamic_adar,79,positive solution,system,6.6541042291,0
+adamic_adar,80,fixed point,system,6.653594541,0
+adamic_adar,81,order,space,6.6312771141,0
+adamic_adar,82,dirichlet boundary condition,equation,6.6235554145,0
+adamic_adar,83,dirichlet boundary,equation,6.6062577431,0
+adamic_adar,84,algebra,graph,6.5830156352,1
+adamic_adar,85,differential equation,nonlinear equation,6.5719959282,0
+adamic_adar,86,formula,gamma,6.5637823775,0
+adamic_adar,87,mathbb,weak solution,6.5417225168,0
+adamic_adar,88,differential equation,wave equation,6.5208994717,0
+adamic_adar,89,omega,operator,6.5174193125,0
+adamic_adar,90,fractional differential,partial differential equation,6.5111443699,0
+adamic_adar,91,metric,point theorem,6.5098817042,0
+adamic_adar,92,mathbb,metric space,6.5062568602,0
+adamic_adar,93,integral equation,partial differential equation,6.5003671569,0
+adamic_adar,94,function,sigma,6.4930639552,0
+adamic_adar,95,equation,hilbert space,6.4913946273,1
+adamic_adar,96,application,mathbb,6.4408062563,0
+adamic_adar,97,banach,differential equation,6.4342293163,0
+adamic_adar,98,mathbb,ring,6.433794867,0
+adamic_adar,99,existence and uniqueness,positive solution,6.4326598901,1
+adamic_adar,100,equation,paper deal,6.4239584857,1
+resource_allocation,1,common fixed point,coupled fixed point,0.9230721564,0
+resource_allocation,2,fixed point,metric,0.7850316958,0
+resource_allocation,3,banach space,function,0.692226737,0
+resource_allocation,4,common fixed,coupled fixed point,0.6556740718,0
+resource_allocation,5,formula,polynomial,0.6529166018,0
+resource_allocation,6,differential equation,integro-differential equation,0.6080624354,0
+resource_allocation,7,bloch type space,weighted-type space,0.6069462386,0
+resource_allocation,8,differential,sufficient condition,0.570447324,0
+resource_allocation,9,algebra,formula,0.5651116539,1
+resource_allocation,10,boundary value problem,periodic solution,0.5411982531,0
+resource_allocation,11,analysis method,differential equation,0.5397387891,0
+resource_allocation,12,euclidean space,formula,0.5379168566,1
+resource_allocation,13,distribution,exponential distribution,0.5170303028,0
+resource_allocation,14,polynomial,text,0.5114816236,0
+resource_allocation,15,boundary value problem,integral equation,0.5089789298,1
+resource_allocation,16,health,introduction,0.5063289751,0
+resource_allocation,17,introduction,trial,0.5063289751,0
+resource_allocation,18,bertrand,vector field,0.5044764145,0
+resource_allocation,19,left,vector field,0.5044764145,0
+resource_allocation,20,hankel,transform,0.5019052912,0
+resource_allocation,21,function defined,integral operator,0.49523189,0
+resource_allocation,22,formula,sufficient condition,0.48941993,0
+resource_allocation,23,mathbb,partial differential equation,0.4888499889,0
+resource_allocation,24,banach,mathbb,0.4879862996,0
+resource_allocation,25,euclidean space,text,0.4872698892,1
+resource_allocation,26,asymptotic behavior,omega,0.4768241112,1
+resource_allocation,27,function,integral,0.4757594079,1
+resource_allocation,28,equation,fixed point theorem,0.4740278264,0
+resource_allocation,29,formula,prime,0.4712171425,1
+resource_allocation,30,common coupled fixed,common fixed point,0.4689023968,0
+resource_allocation,31,quantile,random variable,0.4620630748,0
+resource_allocation,32,function,hilbert space,0.4607611781,1
+resource_allocation,33,differential equation,operator,0.4575794924,0
+resource_allocation,34,lie algebra,space,0.4524266529,0
+resource_allocation,35,characteristic,mathbb,0.4510945843,0
+resource_allocation,36,differential equation,integrodifferential equation,0.4456068585,0
+resource_allocation,37,contractive condition,fixed point theory,0.4443917528,0
+resource_allocation,38,differential equation,sigma,0.4439026825,0
+resource_allocation,39,connected graph,graph,0.4437414593,1
+resource_allocation,40,metric,point theorem,0.4410242133,0
+resource_allocation,41,boundary condition,cauchy problem,0.4400299107,0
+resource_allocation,42,finite,mathbb,0.4400248308,0
+resource_allocation,43,paper introduce,type,0.4399082001,0
+resource_allocation,44,generalized metric,point theorem,0.439507649,0
+resource_allocation,45,generalized metric space,point theorem,0.439507649,0
+resource_allocation,46,mathbb,weak solution,0.4387101628,0
+resource_allocation,47,linear combination,quantile,0.4382125069,0
+resource_allocation,48,differential equation,diffusion equation,0.4354675242,0
+resource_allocation,49,quantile,target distribution,0.4346153846,0
+resource_allocation,50,sufficient condition,text,0.4337563136,0
+resource_allocation,51,differential equation,distribution,0.4326549797,0
+resource_allocation,52,number,space,0.4302237279,1
+resource_allocation,53,integral equation,integro-differential equation,0.4296933676,0
+resource_allocation,54,decay rate,gas,0.4282828283,0
+resource_allocation,55,complete intersection,del pezzo,0.42760181,0
+resource_allocation,56,complete intersection,del pezzo surface,0.42760181,0
+resource_allocation,57,complete intersection,pezzo surface,0.42760181,0
+resource_allocation,58,common fixed,weakly compatible maps,0.4272389546,1
+resource_allocation,59,open unit disc,open unit disk,0.4250176562,0
+resource_allocation,60,boundary condition,weak solution,0.4234767946,0
+resource_allocation,61,mathcal,text,0.4228444841,0
+resource_allocation,62,asymptotic behavior,mathbb,0.4211103562,0
+resource_allocation,63,common fixed point,coupled fixed,0.418400516,0
+resource_allocation,64,critical exponent,omega,0.4148287956,0
+resource_allocation,65,function,lambda,0.4145586856,0
+resource_allocation,66,index,vertex set,0.4139103485,0
+resource_allocation,67,lightlike hypersurface,lightlike submanifold,0.4116407034,0
+resource_allocation,68,boundary value problem,nonlinear differential equation,0.4114497292,0
+resource_allocation,69,linear,mathbb,0.4110341063,0
+resource_allocation,70,differential equation,paper is devoted,0.405276134,0
+resource_allocation,71,ring,space,0.4045154292,0
+resource_allocation,72,fixed point result,metric,0.4030736261,0
+resource_allocation,73,sasakian,structure vector field,0.4023614101,0
+resource_allocation,74,banach space,boundary condition,0.4017989073,0
+resource_allocation,75,order,sufficient condition,0.4009799504,1
+resource_allocation,76,boundary condition,dirichlet problem,0.4006404909,0
+resource_allocation,77,iterative method proposed,obtain approximate solution,0.3989010989,0
+resource_allocation,78,iterative method proposed,taylor collocation method,0.3989010989,0
+resource_allocation,79,finite,text,0.3974956135,0
+resource_allocation,80,boundary value problem,neumann boundary condition,0.3974430995,0
+resource_allocation,81,health,size,0.395165303,0
+resource_allocation,82,boundary condition,differential inclusion,0.3927097663,0
+resource_allocation,83,intervention,size,0.3914888324,0
+resource_allocation,84,boundary value problem,weak solution,0.3899274733,0
+resource_allocation,85,differential equation,stability analysis,0.3897961345,0
+resource_allocation,86,property,topological space,0.3894725246,0
+resource_allocation,87,introduction,size,0.3883928571,0
+resource_allocation,88,fractional differential equation,integro-differential equation,0.3874333784,0
+resource_allocation,89,formula,mathcal,0.3862130192,0
+resource_allocation,90,fixed point theorem,mathbb,0.3855635719,0
+resource_allocation,91,cone metric space,fuzzy metric space,0.3850196242,0
+resource_allocation,92,fuzzy metric space,hybrid pair,0.3848198687,0
+resource_allocation,93,fixed point result,partial metric,0.3847543417,0
+resource_allocation,94,auxiliary variable,ratio,0.3843497566,0
+resource_allocation,95,equation,nonlinear differential,0.3822665691,0
+resource_allocation,96,global convergence,optimization problem,0.3789326178,0
+resource_allocation,97,differential equation,space,0.377733807,0
+resource_allocation,98,existence and multiplicity,positive solution,0.3758968863,0
+resource_allocation,99,formula,left,0.3745186571,1
+resource_allocation,100,integral operator,open unit disc,0.3739869428,0
+preferential_attachment,1,differential equation,space,3500280.0,0
+preferential_attachment,2,differential equation,group,2978640.0,0
+preferential_attachment,3,banach space,function,2290782.0,0
+preferential_attachment,4,differential equation,graph,2157120.0,0
+preferential_attachment,5,fixed point theorem,function,2136498.0,0
+preferential_attachment,6,differential equation,distribution,2013480.0,0
+preferential_attachment,7,differential equation,operator,1852200.0,0
+preferential_attachment,8,differential equation,mathcal,1844640.0,0
+preferential_attachment,9,fixed point theorem,mathbb,1832012.0,0
+preferential_attachment,10,equation,fixed point,1786686.0,1
+preferential_attachment,11,function,metric space,1757496.0,0
+preferential_attachment,12,differential equation,polynomial,1723680.0,0
+preferential_attachment,13,banach space,formula,1674716.0,0
+preferential_attachment,14,boundary condition,function,1648491.0,0
+preferential_attachment,15,banach space,group,1614612.0,0
+preferential_attachment,16,fixed point theorem,formula,1561924.0,0
+preferential_attachment,17,algebra,differential equation,1552320.0,0
+preferential_attachment,18,differential equation,random variable,1522080.0,0
+preferential_attachment,19,mathbb,metric space,1507024.0,0
+preferential_attachment,20,fixed point theorem,group,1505868.0,0
+preferential_attachment,21,equation,fixed point theorem,1499498.0,0
+preferential_attachment,22,function,partial differential equation,1494207.0,0
+preferential_attachment,23,boundary condition,fixed point,1492194.0,0
+preferential_attachment,24,differential equation,omega,1491840.0,0
+preferential_attachment,25,equation,formula,1443002.0,0
+preferential_attachment,26,differential equation,generalized,1433880.0,0
+preferential_attachment,27,differential equation,regression model,1418760.0,0
+preferential_attachment,28,function,ordinary differential equation,1410357.0,0
+preferential_attachment,29,fixed point,system,1393524.0,0
+preferential_attachment,30,equation,group,1391214.0,0
+preferential_attachment,31,boundary condition,space,1365387.0,0
+preferential_attachment,32,differential equation,finite group,1360800.0,0
+preferential_attachment,33,differential equation,inequality,1348200.0,0
+preferential_attachment,34,banach space,boundary condition,1342778.0,0
+preferential_attachment,35,differential equation,property,1315440.0,0
+preferential_attachment,36,differential equation,paper we study,1292760.0,0
+preferential_attachment,37,formula,metric space,1284848.0,0
+preferential_attachment,38,mathbb,partial differential equation,1281258.0,0
+preferential_attachment,39,space,system,1275102.0,0
+preferential_attachment,40,differential equation,topological space,1270080.0,0
+preferential_attachment,41,function,hilbert space,1254396.0,1
+preferential_attachment,42,boundary condition,fixed point theorem,1252342.0,0
+preferential_attachment,43,group,metric space,1238736.0,0
+preferential_attachment,44,partial differential equation,space,1237599.0,0
+preferential_attachment,45,differential equation,point,1222200.0,0
+preferential_attachment,46,distribution,fixed point,1212882.0,0
+preferential_attachment,47,differential equation,ring,1212120.0,0
+preferential_attachment,48,mathbb,ordinary differential equation,1209358.0,0
+preferential_attachment,49,class,differential equation,1202040.0,1
+preferential_attachment,50,differential equation,gamma,1194480.0,1
+preferential_attachment,51,differential equation,euclidean space,1186920.0,0
+preferential_attachment,52,clinical trial,differential equation,1176840.0,0
+preferential_attachment,53,function,point theorem,1168869.0,0
+preferential_attachment,54,number,space,1168149.0,1
+preferential_attachment,55,ordinary differential equation,space,1168149.0,0
+preferential_attachment,56,boundary condition,group,1161906.0,0
+preferential_attachment,57,differential equation,linear,1159200.0,0
+preferential_attachment,58,differential equation,riemannian manifold,1151640.0,1
+preferential_attachment,59,distribution,mathbb,1148962.0,0
+preferential_attachment,60,banach space,number,1148806.0,0
+preferential_attachment,61,banach space,ordinary differential equation,1148806.0,0
+preferential_attachment,62,boundary value problem,space,1141758.0,0
+preferential_attachment,63,common fixed point,differential equation,1136520.0,0
+preferential_attachment,64,differential equation,set,1134000.0,0
+preferential_attachment,65,formula,system,1125468.0,1
+preferential_attachment,66,differential equation,finite,1116360.0,0
+preferential_attachment,67,differential equation,time,1116360.0,0
+preferential_attachment,68,differential equation,schrödinger equation,1111320.0,0
+preferential_attachment,69,fixed point,mathcal,1111176.0,0
+preferential_attachment,70,distribution,space,1109811.0,0
+preferential_attachment,71,analytic function,differential equation,1106280.0,0
+preferential_attachment,72,differential equation,lambda,1098720.0,0
+preferential_attachment,73,formula,partial differential equation,1092366.0,0
+preferential_attachment,74,banach space,distribution,1091434.0,0
+preferential_attachment,75,fixed point theorem,graph,1090544.0,0
+preferential_attachment,76,group,system,1085076.0,0
+preferential_attachment,77,fixed point theorem,text,1076530.0,0
+preferential_attachment,78,hilbert space,mathbb,1075624.0,1
+preferential_attachment,79,fixed point theorem,number,1071434.0,1
+preferential_attachment,80,differential equation,positive integer,1068480.0,0
+preferential_attachment,81,function,mathematical model,1066572.0,0
+preferential_attachment,82,banach,differential equation,1058400.0,0
+preferential_attachment,83,mathbb,operator,1056930.0,0
+preferential_attachment,84,group,partial differential equation,1053162.0,0
+preferential_attachment,85,fixed point,polynomial,1038312.0,0
+preferential_attachment,86,differential equation,random,1038240.0,0
+preferential_attachment,87,function,lie algebra,1036386.0,0
+preferential_attachment,88,algebra,function,1033032.0,0
+preferential_attachment,89,boundary condition,metric space,1030184.0,0
+preferential_attachment,90,cauchy problem,function,1029678.0,0
+preferential_attachment,91,distribution,fixed point theorem,1017926.0,0
+preferential_attachment,92,boundary value problem,formula,1007772.0,0
+preferential_attachment,93,mathbb,point theorem,1002286.0,0
+preferential_attachment,94,differential equation,finite field,995400.0,0
+preferential_attachment,95,group,ordinary differential equation,994062.0,0
+preferential_attachment,96,equation,number,989857.0,0
+preferential_attachment,97,differential equation,lie,982800.0,0
+preferential_attachment,98,boundary value problem,group,971604.0,0
+preferential_attachment,99,fixed point,mathematical model,965448.0,0
+preferential_attachment,100,metric space,system,962064.0,0
+popularity,1,differential equation,space,85932.0,0
+popularity,2,differential equation,group,74214.0,0
+popularity,3,fixed point theorem,function,65604.0,0
+popularity,4,differential equation,graph,53382.0,0
+popularity,5,equation,fixed point,53181.0,1
+popularity,6,fixed point theorem,mathbb,52540.0,0
+popularity,7,common fixed point,differential equation,51212.0,0
+popularity,8,function,metric space,49665.0,0
+popularity,9,equation,fixed point theorem,48564.0,0
+popularity,10,fixed point theorem,group,48564.0,0
+popularity,11,fixed point theorem,formula,45724.0,0
+popularity,12,banach space,function,45507.0,0
+popularity,13,differential equation,distribution,44702.0,0
+popularity,14,boundary condition,fixed point,43229.0,0
+popularity,15,differential equation,operator,40796.0,0
+popularity,16,mathbb,metric space,39775.0,0
+popularity,17,boundary condition,fixed point theorem,39476.0,0
+popularity,18,differential equation,mathcal,39060.0,0
+popularity,19,differential equation,polynomial,38626.0,0
+popularity,20,group,metric space,36765.0,0
+popularity,21,differential equation,finite group,36022.0,0
+popularity,22,differential equation,regression model,36022.0,0
+popularity,23,fixed point,system,35765.0,0
+popularity,24,function,point theorem,35343.0,0
+popularity,25,differential equation,random variable,35154.0,0
+popularity,26,fixed point theorem,graph,34932.0,0
+popularity,27,formula,metric space,34615.0,0
+popularity,28,algebra,differential equation,33852.0,0
+popularity,29,differential equation,omega,33852.0,0
+popularity,30,banach space,group,33687.0,0
+popularity,31,differential equation,topological space,32984.0,0
+popularity,32,fixed point theorem,text,32660.0,0
+popularity,33,boundary condition,function,32109.0,0
+popularity,34,fixed point theorem,number,32092.0,1
+popularity,35,distribution,fixed point,32033.0,0
+popularity,36,banach space,formula,31717.0,0
+popularity,37,differential equation,ring,30814.0,0
+popularity,38,function,partial differential equation,30723.0,0
+popularity,39,differential equation,generalized,30380.0,0
+popularity,40,differential equation,inequality,29946.0,0
+popularity,41,boundary condition,metric space,29885.0,0
+popularity,42,differential equation,finite,29512.0,0
+popularity,43,distribution,fixed point theorem,29252.0,0
+popularity,44,equation,group,29241.0,0
+popularity,45,metric space,partial differential equation,28595.0,0
+popularity,46,mathbb,point theorem,28305.0,0
+popularity,47,analytic function,differential equation,28210.0,0
+popularity,48,differential equation,point,28210.0,0
+popularity,49,fixed point,mathcal,27990.0,0
+popularity,50,function,ordinary differential equation,27951.0,0
+popularity,51,differential equation,property,27776.0,0
+popularity,52,fixed point,polynomial,27679.0,0
+popularity,53,equation,formula,27531.0,0
+popularity,54,boundary condition,space,27522.0,0
+popularity,55,banach space,boundary condition,27383.0,0
+popularity,56,banach,differential equation,27342.0,0
+popularity,57,differential equation,schrödinger equation,27342.0,0
+popularity,58,common fixed point,function,27258.0,0
+popularity,59,fixed point,lie algebra,27057.0,0
+popularity,60,differential equation,riemannian manifold,26908.0,1
+popularity,61,fixed point theorem,operator,26696.0,0
+popularity,62,common fixed,differential equation,26474.0,0
+popularity,63,differential equation,euclidean space,26474.0,0
+popularity,64,differential equation,linear,26474.0,0
+popularity,65,graph,metric space,26445.0,0
+popularity,66,partial differential equation,space,26334.0,0
+popularity,67,equation,point theorem,26163.0,0
+popularity,68,group,point theorem,26163.0,0
+popularity,69,class,differential equation,26040.0,1
+popularity,70,clinical trial,differential equation,26040.0,0
+popularity,71,differential equation,gamma,26040.0,1
+popularity,72,differential equation,paper we study,26040.0,0
+popularity,73,differential equation,set,26040.0,0
+popularity,74,metric space,ordinary differential equation,26015.0,0
+popularity,75,fixed point,regression model,25813.0,0
+popularity,76,differential equation,fixed point result,25606.0,0
+popularity,77,fixed point theorem,mathcal,25560.0,0
+popularity,78,fixed point,monte carlo,25502.0,0
+popularity,79,fixed point theorem,polynomial,25276.0,0
+popularity,80,cauchy problem,fixed point,25191.0,0
+popularity,81,fixed point,integral equation,25191.0,0
+popularity,82,fixed point,random variable,25191.0,0
+popularity,83,differential equation,time,25172.0,0
+popularity,84,boundary value problem,space,24948.0,0
+popularity,85,metric space,system,24725.0,0
+popularity,86,metric space,text,24725.0,0
+popularity,87,fixed point theorem,lie algebra,24708.0,0
+popularity,88,formula,point theorem,24633.0,0
+popularity,89,mathbb,partial differential equation,24605.0,0
+popularity,90,differential equation,functional equation,24304.0,0
+popularity,91,differential equation,positive integer,24304.0,0
+popularity,92,algebra,fixed point,24258.0,0
+popularity,93,difference equation,fixed point,24258.0,0
+popularity,94,fixed point,fractional differential,24258.0,0
+popularity,95,fixed point,omega,24258.0,0
+popularity,96,fractional differential equation,function,24255.0,0
+popularity,97,function,hilbert space,24255.0,1
+popularity,98,ordinary differential equation,space,23958.0,0
+popularity,99,fixed point,mathematical model,23947.0,0
+popularity,100,differential equation,lie,23870.0,0

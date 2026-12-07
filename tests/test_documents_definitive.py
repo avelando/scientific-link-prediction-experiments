@@ -139,7 +139,10 @@ def test_source_policy_and_dedup_do_not_use_secrets_or_bulk_arxiv():
     )
     assert repeats == 1
     assert choices[0].mechanism == "pmc_oai_jats"
-    assert [c.source for c in choices if c.decision == "allowed"] == ["pmc", "zenodo"]
+    assert [
+        c.source for c in choices
+        if c.decision == "allowed"
+    ] == ["pmc", "europe_pmc", "zenodo"]
     assert any(c.source == "unknown" and c.decision == "pending" for c in choices)
     assert any(c.source == "arxiv" and c.repository_id == "2012.01234v2" for c in choices)
     assert not any("secret" in (c.url or "") for c in choices)

@@ -30,6 +30,7 @@ from slpe.config import load_config
 from slpe.manifest import RunManifest, file_sha256, stable_sha256
 from slpe.openalex.budget import BudgetStop
 from slpe.openalex.client import OpenAlexClient, OpenAlexError
+from slpe.sqlite_publish import publish_database, temporary_database
 
 FIELDS = (31, 26, 28)
 YEARS = tuple(range(2013, 2023))
@@ -137,8 +138,7 @@ def choose(found, field, year, size=TARGET, seed=SEED):
 def select(args):
     frames = json.loads((args.output / "quadros.json").read_text(encoding="utf-8"))
     target = args.output / "corpus.sqlite"
-    temporary = target.with_suffix(".tmp")
-    temporary.unlink(missing_ok=True)
+    temporary = temporary_database(target)
     cells, rows = [], []
     with closing(sqlite3.connect(temporary)) as out:
         out.executescript("""
@@ -183,7 +183,7 @@ def select(args):
                 })
                 out.commit()
                 print(field, year, len(chosen), flush=True)
-    temporary.replace(target)
+    publish_database(temporary, target)
     write_table(args.output / "celulas.csv", cells)
     rows.sort(key=lambda r: (r["field"], r["year"], r["id"]))
     write_table(args.output / "publicacoes.csv", rows)

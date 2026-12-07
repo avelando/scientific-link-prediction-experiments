@@ -1,0 +1,82 @@
+{
+  "run_name": "fapesp_v2_index",
+  "run_id": "fae9e9b3b13646bd8191b122148a2487",
+  "status": "completed",
+  "seconds_elapsed": 107.528,
+  "config": {
+    "configurations": [
+      "conservadora",
+      "conservadora_limpa"
+    ],
+    "fields": [
+      31,
+      26,
+      28
+    ]
+  },
+  "identifiers": {
+    "raw_sha256": "59e9ded21f07cf0f8b550617a3853844b0785fb291fc46cee83d61171762acac",
+    "normalize_v2_sha256": "1a7f0d8569b92b492c59c3ec511f82b08c60b16f9bdb6f19253416827eb5c10c",
+    "extract_sha256": "c70014ed19b2dd076ca3e6493f6648be89a28a45e09576ed929d8cb109977575",
+    "cleanup_sha256": "a396077cd96f38748d853f5002a7ddf10705ee9ef7503e9d19e7e8cda2694aee"
+  },
+  "run_utc": "2026-12-07T11:14:12.463131+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "rules_31": {
+      "conservadora:kept": 334296,
+      "conservadora:generic_or_short": 4783,
+      "conservadora:acronym": 918,
+      "conservadora_limpa:kept": 332399,
+      "conservadora_limpa:generic_or_short": 4783,
+      "conservadora_limpa:latex_residue": 691,
+      "conservadora_limpa:head_not_singularized": 204,
+      "conservadora_limpa:discourse": 1002,
+      "conservadora_limpa:acronym": 918
+    },
+    "rules_26": {
+      "conservadora:kept": 332901,
+      "conservadora:generic_or_short": 6736,
+      "conservadora:acronym": 358,
+      "conservadora_limpa:kept": 330039,
+      "conservadora_limpa:discourse": 1545,
+      "conservadora_limpa:generic_or_short": 6736,
+      "conservadora_limpa:acronym": 358,
+      "conservadora_limpa:head_not_singularized": 142,
+      "conservadora_limpa:latex_residue": 1175
+    },
+    "rules_28": {
+      "conservadora:kept": 331951,
+      "conservadora:acronym": 3015,
+      "conservadora:generic_or_short": 5034,
+      "conservadora_limpa:kept": 330688,
+      "conservadora_limpa:acronym": 3015,
+      "conservadora_limpa:generic_or_short": 5034,
+      "conservadora_limpa:discourse": 1076,
+      "conservadora_limpa:head_not_singularized": 185,
+      "conservadora_limpa:latex_residue": 2
+    }
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "05f2ba37272c9a7a54104fb90213847d99af4f37",
+  "code_sha256": "04c06feaa3082eb92f8ca1999cfcc1d8d9a22c7d4d878e076e9e3321cfd1ab52",
+  "config_sha256": "dad4864c48ccd7b30a2c3249b3387c21bb0fe66dd095c95caa947963e9026acf",
+  "artifact_hashes": {},
+  "errors": []
+}

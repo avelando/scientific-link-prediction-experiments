@@ -1,0 +1,9 @@
+{
+ "definitive": true,
+ "strata_expected": 30,
+ "strata_found": 30,
+ "missing_strata": [],
+ "deficits": [],
+ "target": 3400,
+ "corpus_sha256": "ae6c2892debfa192a79b354c9850f7f88a78fbf2c17479b1c0471621c87721c1"
+}

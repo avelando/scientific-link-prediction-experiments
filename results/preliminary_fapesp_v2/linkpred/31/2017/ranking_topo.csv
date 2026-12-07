@@ -1,0 +1,601 @@
+method,position,a,b,score,label
+common_neighbors,1,ensuremath,formula,34.0,0
+common_neighbors,2,ensuremath,magnetic field,28.0,0
+common_neighbors,3,density functional theory,ensuremath,23.0,0
+common_neighbors,4,formula,mathrm,23.0,0
+common_neighbors,5,large hadron collider,lhc,23.0,0
+common_neighbors,6,mathrm,standard model,22.0,0
+common_neighbors,7,cross section,text,21.0,0
+common_neighbors,8,lhc,mathrm,20.0,0
+common_neighbors,9,energy,text,19.0,0
+common_neighbors,10,large hadron collider,text,19.0,1
+common_neighbors,11,standard model,text,19.0,0
+common_neighbors,12,large hadron collider,tev,18.0,0
+common_neighbors,13,mathrm,quantum,18.0,0
+common_neighbors,14,cms experiment,standard model,17.0,0
+common_neighbors,15,differential cross section,mathrm,17.0,0
+common_neighbors,16,ensuremath,quantum,17.0,0
+common_neighbors,17,ensuremath,tev,17.0,0
+common_neighbors,18,branching fraction,text,16.0,0
+common_neighbors,19,differential cross section,ensuremath,16.0,0
+common_neighbors,20,dose,proton therapy,16.0,0
+common_neighbors,21,higgs boson,mathrm,16.0,0
+common_neighbors,22,mathrm,system,16.0,0
+common_neighbors,23,mathrm,topological,16.0,0
+common_neighbors,24,measurement,text,16.0,0
+common_neighbors,25,atlas detector,ensuremath,15.0,0
+common_neighbors,26,atlas detector,mathrm,15.0,0
+common_neighbors,27,boson,ensuremath,15.0,0
+common_neighbors,28,cross section,integrated luminosity,15.0,0
+common_neighbors,29,dark matter,formula,15.0,1
+common_neighbors,30,ensuremath,measurement,15.0,0
+common_neighbors,31,ensuremath,proton proton collision,15.0,0
+common_neighbors,32,ensuremath,state,15.0,0
+common_neighbors,33,higgs boson,integrated luminosity,15.0,0
+common_neighbors,34,integrated luminosity,psi,15.0,0
+common_neighbors,35,large hadron collider,rightarrow,15.0,0
+common_neighbors,36,active galactic nucleus,x ray,14.0,1
+common_neighbors,37,atlas and cms,ensuremath,14.0,0
+common_neighbors,38,atlas detector,cms experiment,14.0,0
+common_neighbors,39,cms experiment,cross section,14.0,0
+common_neighbors,40,ensuremath,mev,14.0,0
+common_neighbors,41,ensuremath,neutron star,14.0,0
+common_neighbors,42,ensuremath,supersymmetric standard model,14.0,1
+common_neighbors,43,integrated luminosity,standard model,14.0,0
+common_neighbors,44,rightarrow,tev,14.0,0
+common_neighbors,45,boson,large hadron collider,13.0,0
+common_neighbors,46,boson,mathrm,13.0,0
+common_neighbors,47,collision,rightarrow,13.0,0
+common_neighbors,48,cross section measurement,text,13.0,0
+common_neighbors,49,decay,large hadron collider,13.0,0
+common_neighbors,50,decay,lhc,13.0,0
+common_neighbors,51,effective field theory,ensuremath,13.0,0
+common_neighbors,52,energy,formula,13.0,0
+common_neighbors,53,final state,higgs boson,13.0,0
+common_neighbors,54,galaxy,star formation rate,13.0,1
+common_neighbors,55,higgs boson,measurement,13.0,0
+common_neighbors,56,integrated luminosity,lhc,13.0,0
+common_neighbors,57,large hadron collider,proton proton collision,13.0,0
+common_neighbors,58,lhc,proton proton collision,13.0,0
+common_neighbors,59,atlas detector,collision,12.0,0
+common_neighbors,60,atlas detector,standard model,12.0,0
+common_neighbors,61,boson,text,12.0,0
+common_neighbors,62,branching fraction,decay,12.0,0
+common_neighbors,63,collision,decay,12.0,0
+common_neighbors,64,cross section,energy,12.0,0
+common_neighbors,65,cross section,ifmmode,12.0,0
+common_neighbors,66,cross section,psi,12.0,0
+common_neighbors,67,decay,proton proton collision,12.0,0
+common_neighbors,68,differential cross section,text,12.0,0
+common_neighbors,69,ensuremath,field,12.0,1
+common_neighbors,70,ensuremath,ground state,12.0,0
+common_neighbors,71,ensuremath,sqrt,12.0,0
+common_neighbors,72,final state,text,12.0,1
+common_neighbors,73,formula,measurement,12.0,0
+common_neighbors,74,galaxy,hubble space telescope,12.0,0
+common_neighbors,75,gamma,standard model,12.0,0
+common_neighbors,76,integrated luminosity,meson,12.0,0
+common_neighbors,77,lambda,text,12.0,0
+common_neighbors,78,mathrm,optical property,12.0,0
+common_neighbors,79,mathrm,sqrt,12.0,1
+common_neighbors,80,phys rev lett,quantum,12.0,0
+common_neighbors,81,active galactic nucleus,dark matter,11.0,1
+common_neighbors,82,atlas detector,lhc,11.0,0
+common_neighbors,83,black hole,mathrm,11.0,0
+common_neighbors,84,branching fraction,cross section,11.0,0
+common_neighbors,85,branching fraction,standard model,11.0,0
+common_neighbors,86,chi,gev,11.0,0
+common_neighbors,87,cms experiment,decay,11.0,0
+common_neighbors,88,cms experiment,differential cross section,11.0,0
+common_neighbors,89,collision,large hadron collider,11.0,0
+common_neighbors,90,cross section,standard model,11.0,0
+common_neighbors,91,dark matter,higgs boson,11.0,0
+common_neighbors,92,dark matter candidate,standard model,11.0,0
+common_neighbors,93,decay,gamma,11.0,0
+common_neighbors,94,decay,tev,11.0,0
+common_neighbors,95,digital sky survey,star,11.0,0
+common_neighbors,96,energy,large hadron collider,11.0,0
+common_neighbors,97,energy,quantum dot,11.0,0
+common_neighbors,98,ensuremath,film,11.0,0
+common_neighbors,99,eta,gamma,11.0,1
+common_neighbors,100,galaxy,magnetic field,11.0,0
+jaccard,1,data release,sdss iii baryon oscillation,0.20833333333333334,0
+jaccard,2,baryonic oscillation spectroscopic,sky survey iii,0.16666666666666666,0
+jaccard,3,baryonic oscillation spectroscopic,sdss iii baryon oscillation,0.15789473684210525,0
+jaccard,4,alamos neutron science,neutron capture reaction,0.15625,0
+jaccard,5,los alamos neutron,neutron capture reaction,0.15625,0
+jaccard,6,neutron capture reaction,neutron science center,0.15625,0
+jaccard,7,apache point observatory,sdss iii baryon oscillation,0.15151515151515152,0
+jaccard,8,dark matter experiment,dark matter interaction,0.14285714285714285,0
+jaccard,9,principal component analysis,statistical study,0.14285714285714285,0
+jaccard,10,massive quiescent galaxy,sdss iii baryon oscillation,0.12903225806451613,0
+jaccard,11,apache point observatory,data release,0.125,0
+jaccard,12,astrophysical terahertz large,baryonic oscillation spectroscopic,0.125,0
+jaccard,13,astrophysical terahertz large,sdss iii baryon oscillation,0.125,0
+jaccard,14,baryonic oscillation spectroscopic,terahertz large area,0.125,0
+jaccard,15,sdss iii baryon oscillation,terahertz large area,0.125,0
+jaccard,16,boson production,top quark pair,0.12195121951219512,0
+jaccard,17,angular analysis,collision data recorded,0.12121212121212122,0
+jaccard,18,dark matter interaction,direct detection experiment,0.12,0
+jaccard,19,fluence,fluka monte carlo,0.12,0
+jaccard,20,sky survey iii,smoothed particle hydrodynamics,0.11764705882352941,0
+jaccard,21,present hubble space,space telescope spectroscopy,0.11538461538461539,0
+jaccard,22,amplitude analysis,ckm angle,0.11428571428571428,0
+jaccard,23,atmospheric plasma jet,plasma enhanced chemical,0.11428571428571428,0
+jaccard,24,black hole growth,central black hole,0.11428571428571428,0
+jaccard,25,angular analysis,pseudoscalar meson,0.1111111111111111,0
+jaccard,26,black hole growth,x ray source,0.1111111111111111,0
+jaccard,27,boson production,production,0.1111111111111111,0
+jaccard,28,charged higgs boson,standard model prediction,0.1111111111111111,0
+jaccard,29,interferometer gravitational wave observatory,merger,0.1111111111111111,0
+jaccard,30,laser interferometer gravitational wave,merger,0.1111111111111111,0
+jaccard,31,cross section measurement,production,0.109375,0
+jaccard,32,psi,textpm,0.10891089108910891,0
+jaccard,33,black hole growth,galactic nucleus,0.10869565217391304,0
+jaccard,34,high temporal resolution,highly desirable,0.10810810810810811,0
+jaccard,35,massive quiescent galaxy,sky survey iii,0.10810810810810811,0
+jaccard,36,meson,production,0.10810810810810811,0
+jaccard,37,thermally assisted magnetic,torque magnetic random,0.10810810810810811,0
+jaccard,38,besiii detector,omega,0.10606060606060606,0
+jaccard,39,amplitude analysis,particle data group,0.10526315789473684,0
+jaccard,40,class i methanol,doi,0.10526315789473684,0
+jaccard,41,class i methanol,vol,0.10526315789473684,0
+jaccard,42,cms collaboration,extra dimension,0.10526315789473684,0
+jaccard,43,data release,massive quiescent galaxy,0.10526315789473684,0
+jaccard,44,lung cancer treatment,respiratory,0.10526315789473684,0
+jaccard,45,recent measurement,tree level,0.10526315789473684,0
+jaccard,46,sdss iii baryon oscillation,survey data release,0.10526315789473684,0
+jaccard,47,energy gap,first principles density functional,0.10344827586206896,0
+jaccard,48,eclipse treatment planning,objective to compare,0.10256410256410256,0
+jaccard,49,objective to explore,response,0.10204081632653061,0
+jaccard,50,four dimensional computed tomography,tumor,0.1016949152542373,0
+jaccard,51,advanced neutron capture,fast neutron,0.1,0
+jaccard,52,arc therapy plan,objective to compare,0.1,0
+jaccard,53,astrophysical terahertz large,galaxy evolution explorer,0.1,0
+jaccard,54,building material,soil sample,0.1,0
+jaccard,55,fast neutron,neutron capture experiment,0.1,0
+jaccard,56,galactic evolution experiment,sdss iii baryon oscillation,0.1,0
+jaccard,57,galactic nucleus,intermediate mass black hole,0.1,0
+jaccard,58,galaxy evolution explorer,terahertz large area,0.1,0
+jaccard,59,massive galaxy cluster,spinning black hole,0.1,0
+jaccard,60,observatory galactic evolution,sdss iii baryon oscillation,0.1,0
+jaccard,61,point observatory galactic,sdss iii baryon oscillation,0.1,0
+jaccard,62,shape coexistence,structural characterization,0.1,0
+jaccard,63,cross section measurement,tev,0.09900990099009901,0
+jaccard,64,high electron mobility transistor,thermal property,0.09803921568627451,0
+jaccard,65,class i methanol,neutron star low mass,0.0975609756097561,0
+jaccard,66,class i methanol,star low mass x ray,0.0975609756097561,0
+jaccard,67,cms collaboration,heavy higgs boson,0.0975609756097561,0
+jaccard,68,methanol maser,nobeyama radio observatory,0.0975609756097561,0
+jaccard,69,eta,sigma,0.0970873786407767,0
+jaccard,70,barrier discharge plasma,nonequilibrium atmospheric pressure,0.0967741935483871,0
+jaccard,71,collective excitation,sim,0.0967741935483871,0
+jaccard,72,mobility transistor structure,ohmic contact,0.0967741935483871,0
+jaccard,73,space telescope observation,starburst galaxy ngc,0.0967741935483871,0
+jaccard,74,omega,textpm,0.0963855421686747,0
+jaccard,75,baryonic oscillation spectroscopic,mass assembly,0.09523809523809523,0
+jaccard,76,heavy higgs boson,higgs boson decay,0.09523809523809523,0
+jaccard,77,mass assembly,sdss iii baryon oscillation,0.09523809523809523,0
+jaccard,78,magnetic flux tube,type iii,0.09433962264150944,0
+jaccard,79,baryonic oscillation spectroscopic,massive quiescent galaxy,0.09375,0
+jaccard,80,dark matter interaction,thermal dark matter,0.09375,0
+jaccard,81,inverse beta decay,neutrino mass matrix,0.09375,0
+jaccard,82,many body system,quantum spin system,0.09375,0
+jaccard,83,negative ion source,rapid cycling synchrotron,0.09375,0
+jaccard,84,principal component analysis,spatial distribution,0.09375,0
+jaccard,85,angular analysis,observation,0.09302325581395349,0
+jaccard,86,low lying state,reaction rate,0.09302325581395349,0
+jaccard,87,lung cancer treatment,objective to explore,0.09302325581395349,0
+jaccard,88,normal metal,systematically studied,0.09302325581395349,0
+jaccard,89,angular analysis,textpm,0.09259259259259259,0
+jaccard,90,angular analysis,eta,0.09090909090909091,0
+jaccard,91,angular analysis,fraction,0.09090909090909091,0
+jaccard,92,astrophysical terahertz large,sky survey iii,0.09090909090909091,0
+jaccard,93,baryon acoustic oscillation,sky survey iii,0.09090909090909091,0
+jaccard,94,baryonic oscillation spectroscopic,large area survey,0.09090909090909091,0
+jaccard,95,besiii detector,particle data group,0.09090909090909091,0
+jaccard,96,collision data recorded,cross section measurement,0.09090909090909091,0
+jaccard,97,dark matter density,dark matter experiment,0.09090909090909091,0
+jaccard,98,dark matter density,dark matter interaction,0.09090909090909091,0
+jaccard,99,emission line galaxy,sdss iii baryon oscillation,0.09090909090909091,0
+jaccard,100,galaxy evolution explorer,massive galaxy cluster,0.09090909090909091,0
+adamic_adar,1,ensuremath,formula,8.1424061236,0
+adamic_adar,2,ensuremath,magnetic field,6.4197365122,0
+adamic_adar,3,large hadron collider,lhc,5.7289526313,0
+adamic_adar,4,density functional theory,ensuremath,5.5048390431,0
+adamic_adar,5,formula,mathrm,5.3963218967,0
+adamic_adar,6,mathrm,standard model,5.3768257802,0
+adamic_adar,7,cross section,text,4.7036098789,0
+adamic_adar,8,lhc,mathrm,4.6891328208,0
+adamic_adar,9,standard model,text,4.3579015999,0
+adamic_adar,10,large hadron collider,text,4.2971896424,1
+adamic_adar,11,large hadron collider,tev,4.2377730114,0
+adamic_adar,12,cms experiment,standard model,4.0145847026,0
+adamic_adar,13,differential cross section,mathrm,3.9805605961,0
+adamic_adar,14,active galactic nucleus,x ray,3.9446230228,1
+adamic_adar,15,dose,proton therapy,3.933636779,0
+adamic_adar,16,energy,text,3.9207436489,0
+adamic_adar,17,mathrm,quantum,3.8945211998,0
+adamic_adar,18,differential cross section,ensuremath,3.7452864615,0
+adamic_adar,19,mathrm,topological,3.7396743714,0
+adamic_adar,20,ensuremath,supersymmetric standard model,3.722426423,1
+adamic_adar,21,higgs boson,mathrm,3.637334888,0
+adamic_adar,22,measurement,text,3.6332568187,0
+adamic_adar,23,ensuremath,quantum,3.6037574217,0
+adamic_adar,24,branching fraction,text,3.5995561401,0
+adamic_adar,25,ensuremath,tev,3.5510286226,0
+adamic_adar,26,atlas detector,mathrm,3.5030594279,0
+adamic_adar,27,atlas detector,ensuremath,3.437493631,0
+adamic_adar,28,network,quantum,3.3524945384,0
+adamic_adar,29,atlas detector,cms experiment,3.3502112422,0
+adamic_adar,30,ensuremath,proton proton collision,3.3392340552,0
+adamic_adar,31,ensuremath,state,3.3138990942,0
+adamic_adar,32,higgs boson,integrated luminosity,3.3041071282,0
+adamic_adar,33,ensuremath,mev,3.2725604543,0
+adamic_adar,34,galaxy,star formation rate,3.2626292226,1
+adamic_adar,35,boson,ensuremath,3.2590442849,0
+adamic_adar,36,mathrm,system,3.2408521588,0
+adamic_adar,37,large hadron collider,rightarrow,3.2033017463,0
+adamic_adar,38,cross section,integrated luminosity,3.2020986071,0
+adamic_adar,39,integrated luminosity,psi,3.1990819506,0
+adamic_adar,40,ensuremath,measurement,3.1946331434,0
+adamic_adar,41,lhc,proton proton collision,3.1881958159,0
+adamic_adar,42,dark matter,formula,3.1677800746,1
+adamic_adar,43,effective field theory,ensuremath,3.1600329048,0
+adamic_adar,44,integrated luminosity,standard model,3.1222444582,0
+adamic_adar,45,ensuremath,neutron star,3.0684035569,0
+adamic_adar,46,final state,higgs boson,3.0100907417,0
+adamic_adar,47,ensuremath,sqrt,3.0065856628,0
+adamic_adar,48,atlas and cms,ensuremath,3.0044832445,0
+adamic_adar,49,cms experiment,cross section,2.983227472,0
+adamic_adar,50,integrated luminosity,lhc,2.9761098564,0
+adamic_adar,51,boson,large hadron collider,2.9751631307,0
+adamic_adar,52,differential cross section,text,2.9271384661,0
+adamic_adar,53,mathrm,sqrt,2.8871038411,1
+adamic_adar,54,quantum mechanics,theoretical study,2.886075255,0
+adamic_adar,55,decay,large hadron collider,2.8716270853,0
+adamic_adar,56,cross section measurement,text,2.8391829537,0
+adamic_adar,57,branching fraction,decay,2.831827695,0
+adamic_adar,58,boson,mathrm,2.8292793228,0
+adamic_adar,59,phys rev lett,quantum,2.8113165593,0
+adamic_adar,60,rightarrow,tev,2.7738086113,0
+adamic_adar,61,atlas detector,standard model,2.7732908417,0
+adamic_adar,62,formula,measurement,2.7690582658,0
+adamic_adar,63,atlas detector,collision,2.7464382811,0
+adamic_adar,64,large hadron collider,proton proton collision,2.7452683726,0
+adamic_adar,65,higgs boson,measurement,2.7422892563,0
+adamic_adar,66,energy,large hadron collider,2.7393999649,0
+adamic_adar,67,sqrt,text,2.7307061328,0
+adamic_adar,68,boson,text,2.7021013364,0
+adamic_adar,69,cross section,ifmmode,2.6971134848,0
+adamic_adar,70,cross section,psi,2.6838498585,0
+adamic_adar,71,lambda,text,2.6808098409,0
+adamic_adar,72,energy,formula,2.6728840343,0
+adamic_adar,73,mathrm,optical property,2.6657260162,0
+adamic_adar,74,collision,rightarrow,2.6590790992,0
+adamic_adar,75,cross section,energy,2.6514927954,0
+adamic_adar,76,decay,lhc,2.6398490821,0
+adamic_adar,77,cms experiment,differential cross section,2.6315898658,0
+adamic_adar,78,modulated arc therapy,radiation therapy,2.6222463874,0
+adamic_adar,79,decay,proton proton collision,2.6138239922,0
+adamic_adar,80,gamma,standard model,2.6104328383,0
+adamic_adar,81,galaxy,hubble space telescope,2.6002711431,0
+adamic_adar,82,ensuremath,field,2.567099117,1
+adamic_adar,83,rightarrow,supersymmetric standard model,2.548213814,0
+adamic_adar,84,final state,text,2.5282501342,1
+adamic_adar,85,digital sky survey,star,2.5273657374,0
+adamic_adar,86,integrated luminosity,meson,2.5208165333,0
+adamic_adar,87,inelastic neutron scattering,mathrm,2.5134973511,1
+adamic_adar,88,entanglement,quantum,2.5047387114,0
+adamic_adar,89,density functional theory,text,2.504507007,0
+adamic_adar,90,collision,decay,2.5006836885,0
+adamic_adar,91,dark matter candidate,standard model,2.5000081126,0
+adamic_adar,92,multiple stellar population,star,2.4902876635,0
+adamic_adar,93,magnetic field,spin,2.4901089703,0
+adamic_adar,94,large hadron collider,particle physics,2.48887008,0
+adamic_adar,95,formula,psi,2.4881122959,0
+adamic_adar,96,atlas detector,lhc,2.4778695342,0
+adamic_adar,97,magnetic field,plasma,2.4775143287,0
+adamic_adar,98,dose,modulated arc therapy,2.4675310549,0
+adamic_adar,99,dose,volumetric modulated arc,2.4675310549,0
+adamic_adar,100,psi,textpm,2.4566243078,0
+resource_allocation,1,ensuremath,formula,0.6489871373,0
+resource_allocation,2,large hadron collider,lhc,0.5367631379,0
+resource_allocation,3,quantum mechanics,theoretical study,0.5249819956,0
+resource_allocation,4,active galactic nucleus,x ray,0.4748656606,1
+resource_allocation,5,ensuremath,magnetic field,0.4720350977,0
+resource_allocation,6,ensuremath,supersymmetric standard model,0.4706562233,1
+resource_allocation,7,mathrm,standard model,0.4696889046,0
+resource_allocation,8,network,quantum,0.4600466018,0
+resource_allocation,9,galaxy ngc,integral field spectroscopy,0.4444444444,0
+resource_allocation,10,density functional theory,ensuremath,0.4327490632,0
+resource_allocation,11,rightarrow,supersymmetric standard model,0.4230035346,0
+resource_allocation,12,formula,mathrm,0.4078896597,0
+resource_allocation,13,high spectral resolution,hubble space telescope,0.4,0
+resource_allocation,14,high spectral resolution,space telescope imaging,0.4,0
+resource_allocation,15,high spectral resolution,telescope imaging spectrograph,0.4,0
+resource_allocation,16,quantum mechanics,rate constant,0.364379085,0
+resource_allocation,17,nonlinear partial differential,nonlinear schrödinger equation,0.3641414141,0
+resource_allocation,18,nonlinear schrödinger equation,partial differential equation,0.3641414141,0
+resource_allocation,19,lhc,mathrm,0.355634465,0
+resource_allocation,20,quantum,single photon,0.3526014402,0
+resource_allocation,21,large hadron collider,tev,0.3491785796,0
+resource_allocation,22,dose,proton therapy,0.3352302017,0
+resource_allocation,23,cms experiment,standard model,0.329206261,0
+resource_allocation,24,active galactic nucleus,star forming galaxy,0.327382476,0
+resource_allocation,25,cosmic microwave background,scattering,0.3230632651,0
+resource_allocation,26,galaxy,star formation rate,0.3225971818,1
+resource_allocation,27,large array,telescope compact array,0.3181615428,0
+resource_allocation,28,modulated arc therapy,radiation therapy,0.3163448721,0
+resource_allocation,29,australia telescope compact,karl g jansky,0.3153760275,0
+resource_allocation,30,australia telescope compact,large array,0.3153760275,0
+resource_allocation,31,karl g jansky,telescope compact array,0.3153760275,0
+resource_allocation,32,standard model,text,0.3149977094,0
+resource_allocation,33,carbon ion beam,monte carlo,0.3125,0
+resource_allocation,34,carbon ion beam,monte carlo code,0.3125,0
+resource_allocation,35,dark matter,dark matter direct,0.3110119048,0
+resource_allocation,36,dark matter,matter direct detection,0.3110119048,0
+resource_allocation,37,cosmic microwave background,search,0.3024768047,0
+resource_allocation,38,cross section,text,0.2997962055,0
+resource_allocation,39,differential cross section,ensuremath,0.2993684711,0
+resource_allocation,40,mathrm,topological,0.2933876931,0
+resource_allocation,41,differential cross section,mathrm,0.2932982873,0
+resource_allocation,42,arizona radio observatory,dense core,0.2857142857,0
+resource_allocation,43,arizona radio observatory,perseus molecular cloud,0.2857142857,0
+resource_allocation,44,chem phy,renormalization group,0.2847222222,0
+resource_allocation,45,black hole,massless scalar field,0.2835233009,0
+resource_allocation,46,black hole,charged scalar field,0.2828409907,0
+resource_allocation,47,energy,large hadron collider,0.2813432753,0
+resource_allocation,48,large hadron collider,text,0.2809602594,1
+resource_allocation,49,binary neutron star,black hole,0.2788641258,0
+resource_allocation,50,lhc,proton proton collision,0.2783371705,0
+resource_allocation,51,atlas detector,mathrm,0.2722282717,0
+resource_allocation,52,cosmic microwave background,universe,0.2722222222,0
+resource_allocation,53,effective field theory,ensuremath,0.2689329689,0
+resource_allocation,54,liquid scintillation counter,national metrology institute,0.2682714111,0
+resource_allocation,55,atlas detector,cms experiment,0.2649098719,0
+resource_allocation,56,heavy ion collision,nuclear matter,0.2627705628,1
+resource_allocation,57,final state,higgs boson,0.2599003639,0
+resource_allocation,58,chaotic system,hyperchaotic system,0.2566204643,0
+resource_allocation,59,monte carlo simulation,strong magnetic field,0.255601558,0
+resource_allocation,60,electronic structure calculation,optimally doped,0.2554054054,0
+resource_allocation,61,ensuremath,mev,0.2548998519,0
+resource_allocation,62,alamos neutron science,neutron capture reaction,0.2545518207,0
+resource_allocation,63,los alamos neutron,neutron capture reaction,0.2545518207,0
+resource_allocation,64,neutron capture reaction,neutron science center,0.2545518207,0
+resource_allocation,65,branching fraction,decay,0.2539964432,0
+resource_allocation,66,binary neutron star,gravitational wave,0.2533868093,1
+resource_allocation,67,milky,ngc,0.2529925566,0
+resource_allocation,68,galactic black hole,low mass x ray binary,0.2521680217,0
+resource_allocation,69,low mass x ray binary,swift observation,0.2521680217,0
+resource_allocation,70,higgs boson,mathrm,0.2510897102,0
+resource_allocation,71,bragg peak,graphite,0.25,0
+resource_allocation,72,bragg peak,monte carlo,0.25,0
+resource_allocation,73,bragg peak,monte carlo code,0.25,0
+resource_allocation,74,carbon ion beam,graphite,0.25,0
+resource_allocation,75,communication,single photon,0.25,0
+resource_allocation,76,ensuremath,sqrt,0.2479599839,0
+resource_allocation,77,active galactic nucleus,space telescope observation,0.2471359558,0
+resource_allocation,78,density functional theory,text,0.2469518143,0
+resource_allocation,79,branching fraction,text,0.2456423854,0
+resource_allocation,80,density functional theory,ifmmode,0.243660204,0
+resource_allocation,81,density functional theory,texttime,0.243660204,0
+resource_allocation,82,amplitude analysis,gamma,0.2427567557,0
+resource_allocation,83,dose,single,0.2425074925,0
+resource_allocation,84,active galactic nucleus,molecular gas,0.2416345796,0
+resource_allocation,85,cancer,dose,0.2414736401,0
+resource_allocation,86,differential cross section,text,0.2405042888,0
+resource_allocation,87,dirac fermion,two dimensional electron gas,0.2397932707,0
+resource_allocation,88,hubble space telescope,young massive cluster,0.2397129312,0
+resource_allocation,89,fermi large area telescope,x ray,0.2394230769,0
+resource_allocation,90,atlas detector,ensuremath,0.239119602,0
+resource_allocation,91,cosmic microwave background,point source catalog,0.2384615385,0
+resource_allocation,92,entanglement,quantum,0.2381039249,0
+resource_allocation,93,formula,psi,0.2377497526,0
+resource_allocation,94,digital sky survey,x ray,0.2362496011,1
+resource_allocation,95,sloan digital sky,x ray,0.2362496011,1
+resource_allocation,96,edge localized mode,j text tokamak,0.2337662338,0
+resource_allocation,97,absolute ground state,electronic ground state,0.2333333333,0
+resource_allocation,98,density functional theory,der waals interaction,0.2322222222,0
+resource_allocation,99,der waals interaction,external electric field,0.2322222222,0
+resource_allocation,100,ensuremath,state,0.2313559558,0
+preferential_attachment,1,ensuremath,magnetic field,1330272.0,0
+preferential_attachment,2,ensuremath,quantum,1217184.0,0
+preferential_attachment,3,density functional theory,ensuremath,1168080.0,0
+preferential_attachment,4,mathrm,quantum,972602.0,0
+preferential_attachment,5,black hole,mathrm,847757.0,0
+preferential_attachment,6,ensuremath,monte carlo simulation,819888.0,0
+preferential_attachment,7,magnetic field,quantum,731292.0,0
+preferential_attachment,8,density functional theory,magnetic field,701790.0,0
+preferential_attachment,9,mathrm,monte carlo simulation,655139.0,0
+preferential_attachment,10,density functional theory,quantum,642130.0,0
+preferential_attachment,11,ensuremath,network,621984.0,0
+preferential_attachment,12,dose,ensuremath,593712.0,0
+preferential_attachment,13,ensuremath,star,577344.0,0
+preferential_attachment,14,active galactic nucleus,ensuremath,574368.0,0
+preferential_attachment,15,black hole,density functional theory,559705.0,0
+preferential_attachment,16,ensuremath,plasma,558000.0,0
+preferential_attachment,17,mathrm,standard model,557641.0,0
+preferential_attachment,18,ensuremath,formula,538656.0,0
+preferential_attachment,19,ensuremath,galaxy,534192.0,0
+preferential_attachment,20,dark matter,magnetic field,528354.0,0
+preferential_attachment,21,mathrm,system,504136.0,0
+preferential_attachment,22,ensuremath,noise,501456.0,0
+preferential_attachment,23,mathrm,network,497002.0,0
+preferential_attachment,24,mathrm,quantum dot,488679.0,0
+preferential_attachment,25,ensuremath,light emitting diode,486576.0,0
+preferential_attachment,26,dark matter,quantum,483438.0,0
+preferential_attachment,27,ensuremath,optical property,482112.0,0
+preferential_attachment,28,dose,mathrm,474411.0,0
+preferential_attachment,29,atomic force microscopy,ensuremath,473184.0,0
+preferential_attachment,30,dark matter,density functional theory,463935.0,0
+preferential_attachment,31,mathrm,star,461332.0,0
+preferential_attachment,32,active galactic nucleus,mathrm,458954.0,0
+preferential_attachment,33,monte carlo simulation,quantum,450718.0,0
+preferential_attachment,34,digital sky survey,ensuremath,447888.0,0
+preferential_attachment,35,mathrm,plasma,445875.0,0
+preferential_attachment,36,ensuremath,sloan digital sky,444912.0,0
+preferential_attachment,37,ensuremath,state,440448.0,0
+preferential_attachment,38,formula,mathrm,430418.0,0
+preferential_attachment,39,galaxy,mathrm,426851.0,0
+preferential_attachment,40,magnetic field,standard model,419286.0,0
+preferential_attachment,41,ensuremath,surface,418128.0,0
+preferential_attachment,42,ensuremath,field,409200.0,1
+preferential_attachment,43,quantum,text,407364.0,0
+preferential_attachment,44,mathrm,noise,400693.0,0
+preferential_attachment,45,ensuremath,theoretical study,398784.0,0
+preferential_attachment,46,black hole,monte carlo simulation,392863.0,0
+preferential_attachment,47,density functional theory,text,390930.0,0
+preferential_attachment,48,light emitting diode,mathrm,388803.0,0
+preferential_attachment,49,mathrm,optical property,385236.0,0
+preferential_attachment,50,quantum,standard model,383642.0,0
+preferential_attachment,51,ensuremath,quantum mechanics,380928.0,0
+preferential_attachment,52,ensuremath,neutron star,379440.0,0
+preferential_attachment,53,magnetic field,system,379056.0,0
+preferential_attachment,54,atomic force microscopy,mathrm,378102.0,0
+preferential_attachment,55,large hadron collider,magnetic field,376374.0,0
+preferential_attachment,56,hubble space telescope,mathrm,374535.0,0
+preferential_attachment,57,magnetic field,network,373692.0,0
+preferential_attachment,58,ensuremath,external magnetic field,370512.0,0
+preferential_attachment,59,ensuremath,general relativity,370512.0,0
+preferential_attachment,60,density functional theory,standard model,368165.0,0
+preferential_attachment,61,digital sky survey,mathrm,357889.0,0
+preferential_attachment,62,ensuremath,supermassive black hole,357120.0,0
+preferential_attachment,63,dose,magnetic field,356706.0,0
+preferential_attachment,64,ensuremath,measurement,355632.0,0
+preferential_attachment,65,mathrm,sloan digital sky,355511.0,0
+preferential_attachment,66,large hadron collider,quantum,344378.0,0
+preferential_attachment,67,network,quantum,341924.0,0
+preferential_attachment,68,magnetic field,plasma,335250.0,0
+preferential_attachment,69,black hole,standard model,334397.0,0
+preferential_attachment,70,mathrm,x ray,332920.0,0
+preferential_attachment,71,density functional theory,system,332840.0,0
+preferential_attachment,72,density functional theory,large hadron collider,330485.0,0
+preferential_attachment,73,density functional theory,network,328130.0,0
+preferential_attachment,74,field,mathrm,326975.0,0
+preferential_attachment,75,dose,quantum,326382.0,0
+preferential_attachment,76,dark matter,monte carlo simulation,325641.0,0
+preferential_attachment,77,formula,magnetic field,323628.0,0
+preferential_attachment,78,density functional theory,quantum dot,322635.0,0
+preferential_attachment,79,magnetic,quantum,321474.0,0
+preferential_attachment,80,galaxy,magnetic field,320946.0,0
+preferential_attachment,81,quantum,star,317384.0,0
+preferential_attachment,82,active galactic nucleus,quantum,315748.0,0
+preferential_attachment,83,density functional theory,dose,313215.0,0
+preferential_attachment,84,ensuremath,ground state,312480.0,0
+preferential_attachment,85,ensuremath,laser,312480.0,0
+preferential_attachment,86,density functional theory,phys rev,310860.0,0
+preferential_attachment,87,density functional theory,magnetic,308505.0,0
+preferential_attachment,88,plasma,quantum,306750.0,0
+preferential_attachment,89,density functional theory,star,304580.0,0
+preferential_attachment,90,mathrm,quantum mechanics,304384.0,0
+preferential_attachment,91,ensuremath,molecular beam epitaxy,303552.0,0
+preferential_attachment,92,mathrm,neutron star,303195.0,0
+preferential_attachment,93,active galactic nucleus,density functional theory,303010.0,0
+preferential_attachment,94,magnetic field,noise,301278.0,0
+preferential_attachment,95,mathrm,star formation,300817.0,0
+preferential_attachment,96,ensuremath,surface plasmon polariton,300576.0,0
+preferential_attachment,97,black hole,large hadron collider,300173.0,0
+preferential_attachment,98,black hole,network,298034.0,0
+preferential_attachment,99,complex network,ensuremath,297600.0,0
+preferential_attachment,100,ensuremath,wave,297600.0,0
+popularity,1,ensuremath,magnetic field,37410.0,0
+popularity,2,density functional theory,ensuremath,36378.0,0
+popularity,3,ensuremath,quantum,34830.0,0
+popularity,4,mathrm,quantum,27000.0,0
+popularity,5,ensuremath,monte carlo simulation,24252.0,0
+popularity,6,black hole,mathrm,24200.0,0
+popularity,7,density functional theory,magnetic field,20445.0,0
+popularity,8,magnetic field,quantum,19575.0,0
+popularity,9,density functional theory,quantum,19035.0,0
+popularity,10,mathrm,monte carlo simulation,18800.0,0
+popularity,11,digital sky survey,ensuremath,18060.0,0
+popularity,12,ensuremath,sloan digital sky,18060.0,0
+popularity,13,active galactic nucleus,ensuremath,17802.0,0
+popularity,14,ensuremath,network,17286.0,0
+popularity,15,black hole,density functional theory,17061.0,0
+popularity,16,ensuremath,star,16254.0,0
+popularity,17,ensuremath,formula,15996.0,0
+popularity,18,dose,ensuremath,15480.0,0
+popularity,19,mathrm,standard model,15000.0,0
+popularity,20,ensuremath,galaxy,14964.0,0
+popularity,21,dark matter,magnetic field,14935.0,0
+popularity,22,dark matter,density functional theory,14523.0,0
+popularity,23,atomic force microscopy,ensuremath,14448.0,0
+popularity,24,ensuremath,light emitting diode,14448.0,0
+popularity,25,ensuremath,plasma,14190.0,0
+popularity,26,digital sky survey,mathrm,14000.0,0
+popularity,27,mathrm,sloan digital sky,14000.0,0
+popularity,28,dark matter,quantum,13905.0,0
+popularity,29,active galactic nucleus,mathrm,13800.0,0
+popularity,30,ensuremath,noise,13416.0,0
+popularity,31,mathrm,network,13400.0,0
+popularity,32,mathrm,quantum dot,13000.0,0
+popularity,33,mathrm,system,13000.0,0
+popularity,34,density functional theory,text,12690.0,0
+popularity,35,monte carlo simulation,quantum,12690.0,0
+popularity,36,mathrm,star,12600.0,0
+popularity,37,formula,mathrm,12400.0,0
+popularity,38,ensuremath,optical property,12384.0,0
+popularity,39,hubble space telescope,mathrm,12200.0,0
+popularity,40,quantum,text,12150.0,0
+popularity,41,dose,mathrm,12000.0,0
+popularity,42,ensuremath,state,11868.0,0
+popularity,43,galaxy,mathrm,11600.0,0
+popularity,44,large hadron collider,magnetic field,11455.0,0
+popularity,45,black hole,monte carlo simulation,11374.0,0
+popularity,46,ensuremath,field,11352.0,1
+popularity,47,ensuremath,supermassive black hole,11352.0,0
+popularity,48,atomic force microscopy,mathrm,11200.0,0
+popularity,49,light emitting diode,mathrm,11200.0,0
+popularity,50,density functional theory,large hadron collider,11139.0,0
+popularity,51,ensuremath,surface,11094.0,0
+popularity,52,mathrm,plasma,11000.0,0
+popularity,53,magnetic field,standard model,10875.0,0
+popularity,54,large hadron collider,quantum,10665.0,0
+popularity,55,ensuremath,theoretical study,10578.0,0
+popularity,56,density functional theory,standard model,10575.0,0
+popularity,57,mathrm,noise,10400.0,0
+popularity,58,ensuremath,external magnetic field,10320.0,0
+popularity,59,ensuremath,neutron star,10320.0,0
+popularity,60,digital sky survey,magnetic field,10150.0,0
+popularity,61,magnetic field,sloan digital sky,10150.0,0
+popularity,62,quantum,standard model,10125.0,0
+popularity,63,density functional theory,digital sky survey,9870.0,0
+popularity,64,density functional theory,sloan digital sky,9870.0,0
+popularity,65,ensuremath,quantum mechanics,9804.0,0
+popularity,66,active galactic nucleus,density functional theory,9729.0,0
+popularity,67,magnetic field,network,9715.0,0
+popularity,68,dark matter,monte carlo simulation,9682.0,0
+popularity,69,mathrm,optical property,9600.0,0
+popularity,70,black hole,large hadron collider,9559.0,0
+popularity,71,ensuremath,general relativity,9546.0,0
+popularity,72,digital sky survey,quantum,9450.0,0
+popularity,73,quantum,sloan digital sky,9450.0,0
+popularity,74,density functional theory,network,9447.0,0
+popularity,75,magnetic field,system,9425.0,0
+popularity,76,active galactic nucleus,quantum,9315.0,0
+popularity,77,chemical vapor deposition,ensuremath,9288.0,0
+popularity,78,ensuremath,molecular beam epitaxy,9288.0,0
+popularity,79,ensuremath,nonlinear schrödinger equation,9288.0,0
+popularity,80,density functional theory,quantum dot,9165.0,0
+popularity,81,density functional theory,system,9165.0,0
+popularity,82,black hole,standard model,9075.0,0
+popularity,83,network,quantum,9045.0,0
+popularity,84,formula,magnetic field,8990.0,0
+popularity,85,density functional theory,magnetic,8883.0,0
+popularity,86,density functional theory,star,8883.0,0
+popularity,87,hubble space telescope,magnetic field,8845.0,0
+popularity,88,field,mathrm,8800.0,0
+popularity,89,higgs boson,mathrm,8800.0,0
+popularity,90,mathrm,supermassive black hole,8800.0,0
+popularity,91,dielectric barrier discharge,ensuremath,8772.0,0
+popularity,92,ensuremath,measurement,8772.0,0
+popularity,93,ensuremath,surface plasmon resonance,8772.0,0
+popularity,94,density functional theory,formula,8742.0,0
+popularity,95,density functional theory,phys rev,8742.0,0
+popularity,96,dose,magnetic field,8700.0,0
+popularity,97,density functional theory,hubble space telescope,8601.0,0
+popularity,98,mathrm,x ray,8600.0,0
+popularity,99,ensuremath,monte carlo method,8514.0,0
+popularity,100,ensuremath,ngc,8514.0,0

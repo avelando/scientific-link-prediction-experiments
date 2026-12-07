@@ -1,0 +1,20 @@
+{
+ "calls": 5,
+ "daily_used_before": "0.1994",
+ "daily_used_after": "0.1994",
+ "difference_usd": "0.0000",
+ "credits_reported_by_headers": 0,
+ "row_fields": [
+  "raw_doi",
+  "raw_reference_string",
+  "work_id"
+ ],
+ "lines": 306,
+ "linked": 242,
+ "daily_remaining": "0.8006",
+ "prices": {
+  "singleton": "0",
+  "list": "0.0001",
+  "search": "0.001"
+ }
+}

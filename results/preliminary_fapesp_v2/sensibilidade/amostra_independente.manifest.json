@@ -1,0 +1,55 @@
+{
+  "run_name": "fapesp_v2_independent",
+  "run_id": "e5ca4f4ab1b9467fa0c5f1e261efaee7",
+  "status": "completed",
+  "seconds_elapsed": 0.035,
+  "config": {
+    "runs": [
+      [
+        1.0,
+        0,
+        "independent_draw"
+      ]
+    ],
+    "fields": [
+      31,
+      26,
+      28
+    ],
+    "cuts": [
+      2017,
+      2019,
+      2021
+    ],
+    "min_concept_docs": 3,
+    "normalization": "corrigida"
+  },
+  "identifiers": {},
+  "run_utc": "2026-12-07T10:11:36.898032+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {},
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "0500d9343df91755afcb1b3e7496f69470d2aa00",
+  "code_sha256": "1568388eee3b285d8aad142cff990eb5c374295eb2374437719e0d8fe9a37d73",
+  "config_sha256": "a90656d31e71b6051abc6d83076847bcaabeeebc7ed7cddbc1a2cfade71ba06a",
+  "artifact_hashes": {
+    "amostra_independente.csv": "e3f61ee0e2b5c563a7c6c9779be1407f22de4270abd5c22eaea64a13247cf245"
+  },
+  "errors": []
+}

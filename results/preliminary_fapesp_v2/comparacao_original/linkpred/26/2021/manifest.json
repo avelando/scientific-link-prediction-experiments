@@ -1,0 +1,113 @@
+{
+  "run_name": "fapesp_linkpred",
+  "run_id": "242c70d6ca984cbcbd7951cf9e40ac06",
+  "status": "completed",
+  "seconds_elapsed": 117.088,
+  "config": {
+    "field": 26,
+    "cut": 2021,
+    "history_start": 2013,
+    "window_years": 5,
+    "horizon_years": 1,
+    "min_concept_docs": 3,
+    "distance_cutoff": 5,
+    "ks": [
+      10,
+      50,
+      100,
+      500,
+      1000
+    ],
+    "negative_draw": 2000,
+    "seed": 20260101,
+    "methods": [
+      "common_neighbors",
+      "jaccard",
+      "adamic_adar",
+      "resource_allocation",
+      "preferential_attachment",
+      "popularity"
+    ],
+    "evaluation": "exhaustive_universe"
+  },
+  "identifiers": {
+    "concept_index_sha256": "78c1d44e1c655df975a66e5c876e16290b7bdc8578bc752eeb8e65d52bbe51f4"
+  },
+  "run_utc": "2026-12-07T11:11:36.304939+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "network": {
+      "nodes": 112608,
+      "edges": 694006,
+      "density": 0.00010946079226927971,
+      "mean_degree": 12.32605143506678,
+      "max_degree": 2399,
+      "components": 790,
+      "giant_component_fraction": 0.9286995595339586,
+      "communities": 6950,
+      "largest_community_fraction": 0.06053743961352657,
+      "modularity": 0.6610336307691405,
+      "field": 26,
+      "cut": 2021,
+      "window_start": 2017,
+      "eligible_concepts": 12948,
+      "absent_eligible_concepts": 655,
+      "universe": 83662913,
+      "positives": 9868,
+      "prevalence": 0.00011794951485851324,
+      "positives_with_common_neighbor": 5019,
+      "history_documents": 17000,
+      "emergence_documents": 3400
+    },
+    "positive_distance_classes": {
+      "absent": 304,
+      "2": 5019,
+      "3": 3673,
+      "4": 746,
+      "disconnected": 57,
+      "5": 62,
+      ">5": 7
+    },
+    "negative_sample_distance_classes": {
+      "3": 740,
+      "5": 121,
+      ">5": 12,
+      "4": 779,
+      "absent": 203,
+      "2": 105,
+      "disconnected": 40
+    },
+    "negative_inclusion_probability": 2.3908274946835467e-05,
+    "matches_previous_universe": null
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "05f2ba37272c9a7a54104fb90213847d99af4f37",
+  "code_sha256": "9e63580b5923982c86f41de28bcdc8f2ebe032b5f038797c8a3518eee784cd5d",
+  "config_sha256": "f76a67972ca3e7b540c596f2c7e3a9cad321ad14e52e427bda4f042402b28750",
+  "artifact_hashes": {
+    "conexoes_emergentes.csv.gz": "69ef4e7445a5cb1e60b1029569623792d3b6e0b5171d155258eebc9faf56047a",
+    "metricas.csv": "f34e490173bd74920f927596678d58b2169c59fb544c75ebb7ef7d8a96d0cc58",
+    "pontuacoes_individuais.csv.gz": "c1e96c198612ea282c77c243e1e0418ca4e1d27229ee22ac6d8a7d71cb8aaca4",
+    "ranking_topo.csv": "558356615778d3f55b0968e7bf172ac3467962b69b4c21460766ddcd045e69cf",
+    "rede.graphml.gz": "612ae272fce4c992659f0421f9c9bb9a6f040d050b0456ab76e9ae73ce8f3c2e",
+    "rede_arestas.csv.gz": "b62dddb3977114bdcc9ad50e59d913a288a99468afc54d93769c6f6e04b623a9",
+    "rede_nos.csv.gz": "52c3ebe2846a16b4a6817a93e36c96ea55ac699c698d43773c05d4bb0fd94991"
+  },
+  "errors": []
+}
