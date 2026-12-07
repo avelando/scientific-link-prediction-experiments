@@ -15,6 +15,7 @@ from contextlib import closing
 from pathlib import Path
 
 from slpe.cli import fapesp_linkpred as exact_run
+from slpe.cli.fapesp_v2_corpus import require_definitive
 from slpe.cli.fapesp_v2_index import index_path, raw_documents, terms_of, write_index
 from slpe.cli.preliminary_experiments import priority
 from slpe.linkpred.exact import ExactScorer
@@ -93,6 +94,7 @@ def main(argv=None):
     parser.add_argument("--cut", type=int, action="append", choices=exact_run.CUTS)
     args = parser.parse_args(argv)
     fields, cuts = args.field or FIELDS, args.cut or exact_run.CUTS
+    require_definitive(args.root, args.raw)
 
     if args.step in ("main", "original"):
         configuration = "corrigida" if args.step == "main" else "original"

@@ -71,6 +71,12 @@ def operation(path, params):
         "sort", "cursor", "sample", "seed", "search", "rerank", "include_pulled",
     }:
         raise BudgetStop("OpenAlex operation has no supported price classification")
+    # Reference rows of one work. Its price is not documented, so it is reserved at the
+    # list price, an upper bound over the free singleton.
+    if root == "works" and re.fullmatch(r"W[0-9]+/references", tail):
+        if params.keys() <= {"api_key", "mailto"}:
+            return "list"
+        raise BudgetStop("The references endpoint takes no query options")
     if sep:
         identifier = re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_:-]*", tail)
         doi = root == "works" and re.match(r"^(?:https?://doi\.org/|doi:)?10\.\d{4,9}/", tail)

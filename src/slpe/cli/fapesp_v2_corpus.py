@@ -188,12 +188,42 @@ def select(args):
     rows.sort(key=lambda r: (r["field"], r["year"], r["id"]))
     write_table(args.output / "publicacoes.csv", rows)
     manifest = RunManifest("fapesp_v2_select", config={"target": TARGET, "seed": SEED})
-    manifest.status = "completed"
-    manifest.stats.update(publications=len(rows), deficit=sum(c["deficit"] for c in cells))
-    manifest.identifiers["corpus_sha256"] = file_sha256(target)
+    corpus_hash = file_sha256(target)
+    status = strata_status(cells, args.field)
+    (args.output / "estratos.json").write_text(
+        json.dumps({**status, "corpus_sha256": corpus_hash}, indent=1), encoding="utf-8")
+    manifest.status = "completed" if status["definitive"] else "incomplete"
+    manifest.stats.update(publications=len(rows), **status)
+    manifest.identifiers["corpus_sha256"] = corpus_hash
     manifest.hash_artifacts({name: args.output / name for name in ("celulas.csv", "publicacoes.csv")})
     manifest.write(args.output / "selecao.manifest.json")
     return 0
+
+
+def strata_status(cells, fields):
+    """A corpus is definitive only with all 30 field-year strata at the target."""
+    expected = {(f, y) for f in FIELDS for y in YEARS}
+    found = {(c["field"], c["year"]) for c in cells}
+    deficits = [{"field": c["field"], "year": c["year"], "deficit": c["deficit"]}
+                for c in cells if c["deficit"] > 0]
+    missing = sorted(expected - found)
+    return {"definitive": not deficits and not missing and set(fields) == set(FIELDS),
+            "strata_expected": len(expected), "strata_found": len(found),
+            "missing_strata": missing, "deficits": deficits, "target": TARGET}
+
+
+def require_definitive(root, raw=None):
+    """Refuse to treat an incomplete corpus or extraction as a definitive configuration."""
+    path = root / "corpus" / "estratos.json"
+    if not path.exists() or not json.loads(path.read_text(encoding="utf-8"))["definitive"]:
+        raise SystemExit(f"Corpus is not definitive (see {path}); run select, or complete collection")
+    if raw is not None:
+        with closing(sqlite3.connect(raw.resolve().as_uri() + "?mode=ro", uri=True)) as db:
+            counts = {(f, y): n for f, y, n in
+                      db.execute("SELECT field,year,count(*) FROM raw GROUP BY field,year")}
+        short = [(f, y) for f in FIELDS for y in YEARS if counts.get((f, y)) != TARGET]
+        if short:
+            raise SystemExit(f"Concept extraction is incomplete for strata {short}")
 
 
 def describe(record, field, year, round_number):

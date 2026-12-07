@@ -22,7 +22,8 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
 from slpe.cli.fapesp_figures import CUTS, FIELDS, METHODS, save
-from slpe.cli.fapesp_v2_index import index_path, raw_documents, terms_of
+from slpe.cli.fapesp_v2_corpus import require_definitive
+from slpe.cli.fapesp_v2_index import raw_documents
 from slpe.cli.preliminary_experiments import priority
 from slpe.concepts import normalize_v2
 from slpe.manifest import RunManifest
@@ -339,7 +340,7 @@ def stability(pubs, links, tables):
     for factor, labels in groups.items():
         for level, part in data.groupby(labels, observed=True):
             both = part.dropna(subset=["di1_h5"])
-            late = part.dropna(subset=["di1_h3_late_date"]) if "di1_h3_late_date" in part else part.iloc[:0]
+            late = part.dropna(subset=["di1_h3_late"]) if "di1_h3_late" in part else part.iloc[:0]
             pair = part.dropna(subset=["di5_h3"])
             rows.append({
                 "factor": factor, "level": level, "publications": len(part),
@@ -349,7 +350,7 @@ def stability(pubs, links, tables):
                 if len(both) else None,
                 "sign_agreement_di1_di5": ((pair.di1_h3 > 0) == (pair.di5_h3 > 0)).mean() if len(pair) else None,
                 "january_first_publications": int(late.shape[0]),
-                "late_date_share_change_over_0_05": ((late.di1_h3_late_date - late.di1_h3).abs() > 0.05).mean()
+                "late_date_share_change_over_0_05": ((late.di1_h3_late - late.di1_h3).abs() > 0.05).mean()
                 if len(late) else None,
             })
     pd.DataFrame(rows).to_csv(tables / "disrupcao_estabilidade.csv", index=False)
@@ -470,6 +471,7 @@ def main(argv=None):
     parser.add_argument("--raw", type=Path, default=ROOT / "conceitos" / "principal-bruto.sqlite")
     args = parser.parse_args(argv)
     root = args.root
+    require_definitive(root, args.raw)
     figures, tables = root / "figuras", root / "tabelas"
     figures.mkdir(exist_ok=True)
     tables.mkdir(exist_ok=True)
