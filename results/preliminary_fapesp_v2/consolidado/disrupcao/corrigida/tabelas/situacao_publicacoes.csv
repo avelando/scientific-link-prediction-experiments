@@ -1,0 +1,14 @@
+field,outcome,quality,status,publications
+26,not_measurable_coverage,not_measurable,no_references,17
+26,not_measurable_coverage,not_measurable,references_unresolved,2
+26,retrieval_complete,complete,measured,63
+26,retrieval_complete,incomplete,some_references_unresolved,13
+28,not_measurable_coverage,not_measurable,no_references,13
+28,partial_budget,complete,n_r_pending_large_bibliography,1
+28,partial_budget,incomplete,n_r_pending_large_bibliography,2
+28,retrieval_complete,complete,measured,73
+28,retrieval_complete,incomplete,some_references_unresolved,7
+31,not_measurable_coverage,not_measurable,no_references,5
+31,not_measurable_coverage,not_measurable,references_unresolved,1
+31,retrieval_complete,complete,measured,76
+31,retrieval_complete,incomplete,some_references_unresolved,13

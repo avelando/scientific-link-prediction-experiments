@@ -1,0 +1,62 @@
+a,b,papel
+alzheimer,alzheimer disease,historica
+alzheimer,alzheimer s disease,historica
+alzheimer,disease,historica
+alzheimer,mice,historica
+alzheimer disease,alzheimer s disease,historica
+alzheimer disease,brain,historica
+alzheimer disease,cell,historica
+alzheimer disease,central nervous system,historica
+alzheimer disease,disease,historica
+alzheimer disease,expression,historica
+alzheimer disease,magnetic resonance imaging,historica
+alzheimer disease,memory,historica
+alzheimer disease,mice,historica
+alzheimer disease,parkinson disease,historica
+alzheimer disease,patient,historica
+alzheimer disease,rat,historica
+alzheimer disease,transcranial magnetic stimulation,historica
+autism,autism spectrum disorder,historica
+autism,child,historica
+autism spectrum disorder,child,historica
+autism spectrum disorder,learning,historica
+brain,brain computer interface,historica
+brain,cell,historica
+brain,disease,historica
+brain,eeg,historica
+brain,neuron,historica
+brain computer interface,eeg,historica
+cell,central nervous system,historica
+cell,huntington disease,historica
+child,visual,historica
+disease,huntington disease,historica
+disease,parkinson disease,historica
+disease,patient,historica
+eeg,sleep,historica
+expression,face,historica
+expression,rat,historica
+face,visual,historica
+functional magnetic resonance,magnetic resonance imaging,historica
+functional magnetic resonance,parkinson disease,historica
+hearing loss,patient,historica
+hearing loss,sensorineural hearing loss,historica
+learning,memory,historica
+memory,sleep,historica
+memory,stress,historica
+memory,visual,historica
+mice,neuron,historica
+mice,stress,historica
+patient,sensorineural hearing loss,historica
+patient,transcranial magnetic stimulation,historica
+alzheimer disease,visual,garantida
+central nervous system,memory,garantida
+eeg,functional magnetic resonance,garantida
+eeg,magnetic resonance imaging,garantida
+expression,patient,garantida
+mice,parkinson disease,garantida
+parkinson disease,transcranial magnetic stimulation,garantida
+cell,face,excluida
+central nervous system,visual,excluida
+functional magnetic resonance,learning,excluida
+learning,magnetic resonance imaging,excluida
+parkinson disease,rat,excluida

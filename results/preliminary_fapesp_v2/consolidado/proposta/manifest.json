@@ -1,0 +1,41 @@
+{
+  "run_name": "fapesp_v2_proposal_table",
+  "run_id": "44cc33f2cfeb402f8caede1dc0a5e9e3",
+  "status": "completed",
+  "seconds_elapsed": 0.006,
+  "config": {
+    "configuration": "corrigida"
+  },
+  "identifiers": {
+    "metrics_sha256": "c24fe6128a12058414ed96c793740e4a5e7ff9dafd802700234567590cb32283",
+    "coverage_sha256": "d050b6a25a9908fbeb1e12f733e43af3c78c5acd19ea4f0a6ccda17d1bec9859"
+  },
+  "run_utc": "2026-12-07T14:32:36.211670+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {},
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "fccdbe7586790848b94a48e26a8a10bdf4028531",
+  "code_sha256": "7acec7b7ceaba44649d18c4ff300c00953c5f8c99107ef1994eeb6aa949f55db",
+  "config_sha256": "db121eb8f6a6b891c6f0b05870f63809cf801618b0a84e0bdb706aa537c11d02",
+  "artifact_hashes": {
+    "tabela_resultados_preliminares.csv": "546dcbc9282d54bdcca2dc97b1e62d49938bda2da772cac27bd71fb61995b2a2",
+    "tabela_resultados_preliminares.md": "e14bdfb377e8b579da6f984774f5af02d2e5d429419a132953b3b09d6b4611be"
+  },
+  "errors": []
+}

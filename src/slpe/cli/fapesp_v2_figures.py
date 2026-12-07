@@ -1,4 +1,13 @@
-"""Tables, inspection samples and Portuguese figures of version 2, from exported results only."""
+"""Tables and Portuguese figures of version 2 link prediction, from exported results only.
+
+Each normalization writes to ``consolidado/<configuration>/``; the comparison of the
+four goes to ``consolidado/comparacao/``. Only cuts that pass verification are read.
+Bibliometric results are consolidated by ``fapesp_v2_bibliometrics``.
+
+Ratios, never to be mixed: ``ap_over_prevalence`` = AP / (positives / candidates);
+``ap_over_expected_random`` = AP / expected AP of a uniformly random ranking;
+``ap_over_popularity`` = AP / AP of the popularity baseline.
+"""
 
 from __future__ import annotations
 
@@ -7,8 +16,6 @@ import csv
 import gzip
 import json
 import math
-import sqlite3
-from contextlib import closing
 from itertools import combinations
 from pathlib import Path
 
@@ -19,19 +26,30 @@ import matplotlib.pyplot as plt
 import networkx as nx
 import pandas as pd
 from matplotlib.lines import Line2D
-from matplotlib.patches import Patch
 
 from slpe.cli.fapesp_figures import CUTS, FIELDS, METHODS, save
 from slpe.cli.fapesp_v2_corpus import require_definitive
-from slpe.cli.fapesp_v2_index import raw_documents
+from slpe.cli.fapesp_v2_index import (
+    ABLATIONS,
+    CONFIGURATIONS,
+    decisions,
+    index_path,
+    raw_documents,
+)
+from slpe.cli.fapesp_v2_linkpred import cut_problems, linkpred_root
 from slpe.cli.preliminary_experiments import priority
-from slpe.concepts import normalize_v2
-from slpe.manifest import RunManifest
+from slpe.concepts import cleanup, extract, normalize_v2
+from slpe.manifest import RunManifest, file_sha256
 
 ROOT = Path("results/preliminary_fapesp_v2")
 V1 = Path("results/preliminary_fapesp_v1")
 NODES, EDGES_PER_NODE, MATCH_METHOD, MATCH_K, SEED = 30, 2, "adamic_adar", 1000, 41
-VARIANTS = {"di1": "DI1", "di5": "DI5", "di1_nor": "DI1noR", "di5_nor": "DI5noR"}
+ALL = ("original", "corrigida", "conservadora", "conservadora_limpa")
+assert set(ALL) == set(CONFIGURATIONS + ABLATIONS)
+STYLES = {"original": ("original", "#999999", "x"), "corrigida": ("corrigida", "#0072B2", "o"),
+          "conservadora": ("conservadora", "#E69F00", "s"),
+          "conservadora_limpa": ("conservadora limpa (exploratória)", "#009E73", "^")}
+KS = (10, 50, 100, 500, 1000)
 
 
 def top_k_status(best_rank, worst_rank, k=MATCH_K):
@@ -60,8 +78,8 @@ def circular_layout(graph):
     return layout, group
 
 
-def semantic_network(root, field, folder, cut=2017):
-    base = root / "linkpred" / str(field) / str(cut)
+def semantic_network(root, field, folder, cut=2017, configuration="corrigida"):
+    base = linkpred_root(root, configuration) / "linkpred" / str(field) / str(cut)
     nodes = pd.read_csv(base / "rede_nos.csv.gz", keep_default_na=False)
     chosen = (nodes[nodes.eligible == 1]
               .sort_values(["doc_freq_history", "concept"], ascending=[False, True]).head(NODES))
@@ -89,7 +107,7 @@ def semantic_network(root, field, folder, cut=2017):
     layout, community = circular_layout(historical)
     largest = max(chosen.doc_freq_history)
     frequency = dict(zip(chosen.concept, chosen.doc_freq_history))
-    figure, axes = plt.subplots(1, 2, figsize=(16, 8.6))
+    figure, axes = plt.subplots(1, 2, figsize=(16, 9.4))
     for axis in axes:
         for node, (x, y) in layout.items():
             axis.scatter(x, y, s=25 + 220 * frequency[node] / largest,
@@ -98,8 +116,8 @@ def semantic_network(root, field, folder, cut=2017):
             flip = x < -1e-9
             axis.text(1.07 * x, 1.07 * y, node, fontsize=8.5, rotation=angle - 180 if flip else angle,
                       rotation_mode="anchor", ha="right" if flip else "left", va="center")
-        axis.set_xlim(-2.0, 2.0)
-        axis.set_ylim(-1.85, 1.85)
+        axis.set_xlim(-2.15, 2.15)
+        axis.set_ylim(-2.15, 2.15)
         axis.set_aspect("equal")
         axis.axis("off")
 
@@ -125,7 +143,8 @@ def semantic_network(root, field, folder, cut=2017):
                            for s in ("garantida", "desempate", "excluida")],
                   loc="lower center", ncol=3, frameon=False, title="Adamic-Adar",
                   bbox_to_anchor=(0.5, 0.055))
-    figure.suptitle(f"{FIELDS[field]}: os {NODES} conceitos elegíveis mais frequentes")
+    figure.suptitle(f"{FIELDS[field]}: os {NODES} conceitos elegíveis mais frequentes "
+                    f"(normalização {configuration.replace('_', ' ')})")
     figure.text(0.5, 0.012, (
         f"Seleção independente do desempenho: maior frequência documental em {cut - 4}–{cut}. "
         f"Arestas históricas: as {EDGES_PER_NODE} mais pesadas de cada nó. Posições e comunidades "
@@ -146,6 +165,20 @@ def semantic_network(root, field, folder, cut=2017):
             "emergent_observed": len(emergent), **{s: len(p) for s, p in groups.items()}}
 
 
+def add_ratios(table, keys):
+    """Unambiguous ratio names; ``lift_over_*`` of the raw exports are renamed."""
+    table = table.rename(columns={"lift_over_prevalence": "ap_over_prevalence",
+                                  "lift_over_random_expectation": "ap_over_expected_random"})
+    for reference in ("popularity", "preferential_attachment"):
+        part = table[table.method == reference]
+        base = {tuple(map(str, row[:-1])): row[-1]
+                for row in part[[*keys, "average_precision"]].itertuples(index=False, name=None)}
+        table[f"ap_over_{reference}"] = [
+            row[-1] / base[tuple(map(str, row[:-1]))]
+            for row in table[[*keys, "average_precision"]].itertuples(index=False, name=None)]
+    return table
+
+
 def load_results(root):
     metrics, networks, distances = [], [], []
     for field in FIELDS:
@@ -157,11 +190,7 @@ def load_results(root):
             for key in ("positive_distance_classes", "negative_sample_distance_classes"):
                 distances += [{"field": field, "cut": cut, "group": key, "distance_class": k, "pairs": v}
                               for k, v in stats[key].items()]
-    metrics = pd.concat(metrics, ignore_index=True)
-    for reference in ("popularity", "preferential_attachment"):
-        base = metrics[metrics.method == reference].set_index(["field", "cut"]).average_precision
-        metrics[f"ap_over_{reference}"] = [
-            row.average_precision / base[row.field, row.cut] for row in metrics.itertuples()]
+    metrics = add_ratios(pd.concat(metrics, ignore_index=True), ["field", "cut"])
     return metrics, pd.DataFrame(networks), pd.DataFrame(distances)
 
 
@@ -171,7 +200,7 @@ def cut_axes(axis):
 
 
 def comparison_figure(metrics, folder):
-    rows = (("lift_over_random_expectation", "AP / AP esperada\nde um ranking aleatório", True),
+    rows = (("ap_over_expected_random", "AP / AP esperada\nde um ranking aleatório", True),
             ("precision_at_100", "Precision@100", False),
             ("recall_at_1000", "Recall@1000", False))
     figure, axes = plt.subplots(3, 3, figsize=(11, 8.6), sharex=True, sharey="row")
@@ -194,49 +223,55 @@ def comparison_figure(metrics, folder):
 
 
 def size_figure(root, metrics, folder, tables):
+    """Sensitivity to the number of documents (corrected normalization only)."""
     subsets = pd.read_csv(root / "sensibilidade" / "subconjuntos.csv")
     full = metrics.assign(design="full", fraction=1.0, seed=0)
-    parts = [subsets, full]
+    parts = [subsets.assign(history_documents=float("nan")), full]
     independent_path = root / "sensibilidade" / "amostra_independente.csv"
-    independent = pd.read_csv(independent_path) if independent_path.exists() else None
-    if independent is not None:
-        parts.append(independent.assign(fraction=float("nan")))
-    table = pd.concat(parts, ignore_index=True)
+    if independent_path.exists():
+        parts.append(pd.read_csv(independent_path).assign(fraction=float("nan")))
     keys = ["design", "field", "cut", "fraction", "seed"]
-    popularity = table[table.method == "popularity"].set_index(keys, drop=False)
-    base = {tuple(map(str, k)): v for k, v in
-            zip(popularity[keys].itertuples(index=False, name=None), popularity.average_precision)}
-    table["ap_over_popularity"] = [
-        ap / base[tuple(map(str, key))]
-        for ap, key in zip(table.average_precision, table[keys].itertuples(index=False, name=None))]
+    columns = ["lift_over_prevalence", "lift_over_random_expectation"]
+    parts = [p.rename(columns={"ap_over_prevalence": columns[0],
+                               "ap_over_expected_random": columns[1]}) for p in parts]
+    table = add_ratios(pd.concat(parts, ignore_index=True), keys)
+    documents = {(r.field, r.cut): r.history_documents for r in full.itertuples()}
+    independent = table.design == "independent_draw"
+    table.loc[independent, "fraction"] = [
+        r.documents_window / documents[r.field, r.cut] for r in table[independent].itertuples()]
     table.to_csv(tables / "sensibilidade_tamanho.csv", index=False)
 
-    figure, axes = plt.subplots(1, 3, figsize=(11, 3.6), sharey=True)
+    rows = (("ap_over_expected_random", "AP / AP aleatória esperada"),
+            ("ap_over_popularity", "AP / AP da popularidade"),
+            ("positives", "conexões emergentes"))
+    figure, axes = plt.subplots(3, 3, figsize=(11, 8.2), sharex=True, sharey="row")
     colors = {2017: "#0072B2", 2019: "#009E73", 2021: "#D55E00"}
-    for axis, field in zip(axes, FIELDS):
-        data = table[(table.field == field) & (table.method == MATCH_METHOD)]
-        for cut, color in colors.items():
-            part = data[(data.cut == cut) & (data.design != "independent_draw")]
-            mean = part.groupby("fraction").ap_over_popularity.mean()
-            axis.plot(mean.index, mean.values, color=color, label=f"{cut}→{cut + 1}")
-            axis.scatter(part.fraction, part.ap_over_popularity, color=color, s=12)
-            other = data[(data.cut == cut) & (data.design == "independent_draw")]
-            if len(other):
-                share = other.documents_window.iloc[0] / full[
-                    (full.field == field) & (full.cut == cut)].history_documents.iloc[0] \
-                    if "history_documents" in full else 0.31
-                axis.scatter([share], other.ap_over_popularity, color=color, marker="D",
-                             facecolor="none", s=40)
-        axis.axhline(1, color="#000000", lw=0.8, ls=":")
-        axis.set_title(FIELDS[field])
-        axis.set_xticks([0.25, 0.5, 1.0], ["25%", "50%", "100%"])
-        axis.set_xlabel("fração dos artigos")
-        axis.grid(alpha=0.25)
-    axes[0].set_ylabel("AP Adamic-Adar / AP popularidade")
-    handles, labels = axes[0].get_legend_handles_labels()
+    for line, (column, label) in enumerate(rows):
+        for axis, field in zip(axes[line], FIELDS):
+            data = table[(table.field == field) & (table.method == MATCH_METHOD)]
+            for cut, color in colors.items():
+                part = data[(data.cut == cut) & (data.design != "independent_draw")]
+                mean = part.groupby("fraction")[column].mean()
+                axis.plot(mean.index, mean.values, color=color, label=f"{cut}→{cut + 1}")
+                axis.scatter(part.fraction, part[column], color=color, s=12)
+                other = data[(data.cut == cut) & (data.design == "independent_draw")]
+                axis.scatter(other.fraction, other[column], color=color, marker="D",
+                             facecolor="none", s=36)
+            if column == "ap_over_popularity":
+                axis.axhline(1, color="#000000", lw=0.8, ls=":")
+            if line == 0:
+                axis.set_title(FIELDS[field])
+            if line == 2:
+                axis.set_xticks([0.25, 0.5, 1.0], ["25%", "50%", "100%"])
+                axis.set_xlabel("fração dos artigos")
+            axis.grid(alpha=0.25)
+        axes[line][0].set_ylabel(label)
+    handles, labels = axes[0][0].get_legend_handles_labels()
     handles.append(Line2D([], [], marker="D", ls="", mfc="none", color="#555555"))
-    figure.legend(handles, [*labels, "sorteio independente"], loc="lower center", ncol=4, frameon=False)
-    figure.tight_layout(rect=(0, 0.09, 1, 1))
+    figure.legend(handles, [*labels, "amostra independente (outro sorteio)"], loc="lower center",
+                  ncol=4, frameon=False)
+    figure.suptitle("Adamic-Adar conforme o volume documental (normalização corrigida)")
+    figure.tight_layout(rect=(0, 0.05, 1, 0.97))
     save(figure, folder / "sensibilidade_tamanho")
     return table
 
@@ -267,110 +302,11 @@ def corpus_figure(root, folder):
     save(figure, folder / "auditoria_datas")
 
 
-def disruption_outputs(root, folder, tables):
-    pubs = pd.read_csv(root / "disrupcao" / "publicacoes_focais.csv")
-    links = pd.read_csv(root / "disrupcao" / "rotulos_conexoes.csv")
-    wider = pd.read_csv(root / "disrupcao" / "rotulos_conexoes_com_incompletos.csv")
-    coverage = []
-    for field in FIELDS:
-        p, c, w = (t[t.field == field] for t in (pubs, links, wider))
-        for horizon in (3, 5):
-            columns = [f"{v}_h{horizon}" for v in VARIANTS]
-            complete = p[p.quality == "complete"]
-            all_four = int(complete.reindex(columns=columns).notna().all(axis=1).sum())
-            for key, column in zip(VARIANTS, columns):
-                values = complete[column].dropna() if column in complete else pd.Series(dtype=float)
-                coverage.append({
-                    "field": field, "horizon": horizon, "variant": VARIANTS[key],
-                    "publications": len(p), "publications_measurable": len(values),
-                    "publications_with_all_four": all_four,
-                    "connections": len(c), "connections_labelled_median": int(c[column].notna().sum()),
-                    "connections_labelled_all_publications": int(c[f"{column}_all_publications"].notna().sum()),
-                    "connections_labelled_with_incomplete": int(w[column].notna().sum()),
-                    "mean_share_valid_publications": c[f"share_valid_{column}"].mean(),
-                    "median_value": values.median() if len(values) else None,
-                    "share_zero": (values == 0).mean() if len(values) else None,
-                    "share_positive": (values > 0).mean() if len(values) else None,
-                })
-    coverage = pd.DataFrame(coverage)
-    coverage.to_csv(tables / "disrupcao_cobertura.csv", index=False)
-    stability(pubs, links, tables)
-
-    figure, axes = plt.subplots(1, 2, figsize=(11, 3.8))
-    kinds = (("DI1 e demais variantes", "#0072B2",
-              lambda p: p.di1_h3.notna() & (p.quality == "complete")),
-             ("só variantes noR", "#56B4E9",
-              lambda p: p.di1_h3.isna() & p.di1_nor_h3.notna() & (p.quality == "complete")),
-             ("não mensurável ou incompleta", "#BBBBBB",
-              lambda p: ~((p.quality == "complete") & (p.di1_h3.notna() | p.di1_nor_h3.notna()))))
-    bottom = [0.0] * 3
-    for title, color, rule in kinds:
-        values = [rule(pubs[pubs.field == f]).mean() for f in FIELDS]
-        axes[0].bar(range(3), values, bottom=bottom, color=color, label=title)
-        bottom = [b + v for b, v in zip(bottom, values)]
-    axes[0].set_xticks(range(3), [f"{n.split(' ')[0]}\n(n={int((pubs.field == f).sum())})"
-                                  for f, n in FIELDS.items()])
-    axes[0].set_title("(a) Publicações focais, 3 anos")
-    axes[0].legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.18))
-    data = coverage[coverage.horizon == 3]
-    for offset, (column, title, color) in enumerate((
-            ("connections_labelled_median", "mediana (≥1 publicação)", "#009E73"),
-            ("connections_labelled_all_publications", "todas as publicações", "#999999"))):
-        totals = data.groupby("variant", sort=False)[[column, "connections"]].sum()
-        axes[1].bar([i + (offset - 0.5) * 0.4 for i in range(len(totals))],
-                    totals[column] / totals.connections, width=0.4, color=color, label=title)
-    axes[1].set_xticks(range(4), list(VARIANTS.values()))
-    axes[1].set_ylim(0, 1)
-    axes[1].set_title("(b) Conexões com rótulo, 3 anos")
-    axes[1].legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.18))
-    figure.tight_layout()
-    save(figure, folder / "cobertura_disrupcao")
-
-
-def stability(pubs, links, tables):
-    data = pubs[(pubs.quality == "complete") & pubs.di1_h3.notna()].copy()
-    rows = []
-    groups = {
-        "references": pd.cut(data.references_ids, [0, 10, 30, 60, 100],
-                             labels=["1-10", "11-30", "31-60", "61-100"]),
-        "direct_citers_h3": pd.cut(data.n_citers_h3, [-1, 0, 4, 19, 10**9],
-                                   labels=["0", "1-4", "5-19", "20+"]),
-    }
-    groups["all"] = pd.Series("all", index=data.index)
-    for factor, labels in groups.items():
-        for level, part in data.groupby(labels, observed=True):
-            both = part.dropna(subset=["di1_h5"])
-            late = part.dropna(subset=["di1_h3_late"]) if "di1_h3_late" in part else part.iloc[:0]
-            pair = part.dropna(subset=["di5_h3"])
-            rows.append({
-                "factor": factor, "level": level, "publications": len(part),
-                "median_di1_h3": part.di1_h3.median(), "share_di1_zero": (part.di1_h3 == 0).mean(),
-                "spearman_h3_h5": both.di1_h3.corr(both.di1_h5, method="spearman") if len(both) > 2 else None,
-                "share_change_over_0_05_h3_h5": ((both.di1_h5 - both.di1_h3).abs() > 0.05).mean()
-                if len(both) else None,
-                "sign_agreement_di1_di5": ((pair.di1_h3 > 0) == (pair.di5_h3 > 0)).mean() if len(pair) else None,
-                "january_first_publications": int(late.shape[0]),
-                "late_date_share_change_over_0_05": ((late.di1_h3_late - late.di1_h3).abs() > 0.05).mean()
-                if len(late) else None,
-            })
-    pd.DataFrame(rows).to_csv(tables / "disrupcao_estabilidade.csv", index=False)
-    measured = links[links.di1_h3.notna()]
-    by_size = []
-    for level, part in links.groupby(links.n_publications.clip(upper=3)):
-        valid = measured[measured.index.isin(part.index)]
-        by_size.append({
-            "materializing_publications": "3+" if level == 3 else str(level), "connections": len(part),
-            "labelled_di1_h3": len(valid), "median_label": valid.di1_h3.median(),
-            "median_range_between_publications": valid.range_di1_h3.median(),
-        })
-    pd.DataFrame(by_size).to_csv(tables / "disrupcao_por_conexao.csv", index=False)
-
-
-def inspection_connections(root, raw, per_stratum=8):
+def inspection_connections(root, raw, tables, configuration="corrigida", per_stratum=8):
     """Emergent pairs stratified by field and distance class, with their source expressions."""
     rows = []
     for field in FIELDS:
-        path = root / "linkpred" / str(field) / "2017" / "conexoes_emergentes.csv.gz"
+        path = linkpred_root(root, configuration) / "linkpred" / str(field) / "2017" / "conexoes_emergentes.csv.gz"
         with gzip.open(path, "rt", encoding="utf-8") as stream:
             emergent = list(csv.DictReader(stream))
         chosen = []
@@ -381,7 +317,7 @@ def inspection_connections(root, raw, per_stratum=8):
         expressions = {}
         for work, _, phrases, acronyms, inside in raw_documents(raw, field):
             if work in wanted:
-                for phrase, concept, _ in normalize_v2.document_concepts(phrases, acronyms, inside):
+                for phrase, concept, _ in decisions(configuration, phrases, acronyms, inside):
                     if concept:
                         expressions.setdefault((work, concept), phrase)
         for row in chosen:
@@ -395,9 +331,7 @@ def inspection_connections(root, raw, per_stratum=8):
                 "adamic_adar_worst_rank": row["worst_rank_adamic_adar"],
                 "manual_judgement": "",
             })
-    folder = root / "inspecao"
-    folder.mkdir(exist_ok=True)
-    pd.DataFrame(rows).to_csv(folder / "amostra_conexoes.csv", index=False, encoding="utf-8-sig")
+    pd.DataFrame(rows).to_csv(tables / "amostra_conexoes.csv", index=False, encoding="utf-8-sig")
 
 
 def lexical_overlap(root):
@@ -414,20 +348,15 @@ def lexical_overlap(root):
     return pd.DataFrame(rows)
 
 
-def compare_versions(metrics, networks, original_metrics, original_networks, v1_root, tables):
-    previous = pd.read_csv(v1_root / "tabelas" / "metricas_completas.csv")
-    previous_networks = pd.read_csv(v1_root / "tabelas" / "redes.csv")
-    setups = (("v1_coleta_ordenada_normalizacao_original", previous, previous_networks),
-              ("v2_sorteio_normalizacao_original", original_metrics, original_networks),
-              ("v2_sorteio_normalizacao_corrigida", metrics, networks))
-    pd.concat([m.assign(setup=name) for name, m, _ in setups], ignore_index=True).to_csv(
-        tables / "comparacao_metricas.csv", index=False)
-    pd.concat([n.assign(setup=name) for name, _, n in setups], ignore_index=True).to_csv(
-        tables / "comparacao_redes_candidatos.csv", index=False)
+def compare_versions(setups, tables):
+    """``setups``: ``[(name, metrics, networks)]``. Described side by side, never ranked."""
     summary = []
     for name, table, nets in setups:
+        table = table.rename(columns={"lift_over_prevalence": "ap_over_prevalence",
+                                      "lift_over_random_expectation": "ap_over_expected_random"})
         for field in FIELDS:
             part = table[table.field == field]
+            aa = part[part.method == "adamic_adar"]
             pivot = part.pivot(index="cut", columns="method", values="average_precision")
             net = nets[nets.field == field]
             summary.append({
@@ -436,14 +365,66 @@ def compare_versions(metrics, networks, original_metrics, original_networks, v1_
                 "universe_mean": net.universe.mean(), "positives_mean": net.positives.mean(),
                 "prevalence_mean": net.prevalence.mean(),
                 "ap_adamic_adar_mean": pivot.adamic_adar.mean(),
-                "lift_random_adamic_adar_mean": (
-                    part[part.method == "adamic_adar"].lift_over_prevalence.mean()),
-                "cuts_adamic_adar_over_popularity": int((pivot.adamic_adar > pivot.popularity).sum()),
-                "cuts_adamic_adar_over_common_neighbors": int((pivot.adamic_adar > pivot.common_neighbors).sum()),
-                "cuts_adamic_adar_over_resource_allocation": int(
-                    (pivot.adamic_adar > pivot.resource_allocation).sum()),
+                "ap_over_prevalence_adamic_adar_mean": aa.ap_over_prevalence.mean(),
+                "ap_over_expected_random_adamic_adar_mean": (
+                    aa.ap_over_expected_random.mean() if "ap_over_expected_random" in aa else None),
+                "ap_over_popularity_adamic_adar_mean": (pivot.adamic_adar / pivot.popularity).mean(),
+                **{f"precision_at_{k}_adamic_adar_mean": aa[f"precision_at_{k}"].mean() for k in KS},
+                **{f"recall_at_{k}_adamic_adar_mean": aa[f"recall_at_{k}"].mean() for k in KS},
+                "cuts_adamic_adar_highest_ap": int((pivot.idxmax(axis=1) == "adamic_adar").sum()),
             })
-    pd.DataFrame(summary).to_csv(tables / "comparacao_resumo.csv", index=False)
+    result = pd.DataFrame(summary)
+    result.to_csv(tables / "comparacao_resumo.csv", index=False)
+    return result
+
+
+def comparability(networks):
+    """Per field and cut: candidates and positives of each normalization."""
+    rows = []
+    for field in FIELDS:
+        for cut in CUTS:
+            row = {"field": field, "cut": cut}
+            sizes = set()
+            for name, table in networks.items():
+                net = table[(table.field == field) & (table.cut == cut)].iloc[0]
+                row |= {f"candidates_{name}": int(net.universe), f"positives_{name}": int(net.positives),
+                        f"prevalence_{name}": net.prevalence}
+                sizes.add((int(net.universe), int(net.positives)))
+            row["directly_comparable"] = int(len(sizes) == 1)
+            rows.append(row)
+    return pd.DataFrame(rows)
+
+
+def normalization_figure(metrics, networks, folder):
+    rows = (("ap_over_expected_random", "AP / AP aleatória\nesperada (Adamic-Adar)"),
+            ("precision_at_100", "Precision@100\n(Adamic-Adar)"),
+            ("universe", "pares candidatos\n(milhões)"),
+            ("positives", "conexões emergentes"))
+    figure, axes = plt.subplots(4, 3, figsize=(11, 10), sharex=True, sharey="row")
+    for line, (column, label) in enumerate(rows):
+        for axis, field in zip(axes[line], FIELDS):
+            for name in ALL:
+                if column in ("universe", "positives"):
+                    table = networks[name]
+                    scale = 1e6 if column == "universe" else 1
+                else:
+                    table = metrics[name][metrics[name].method == MATCH_METHOD]
+                    scale = 1
+                data = table[table.field == field].sort_values("cut")
+                title, color, marker = STYLES[name]
+                axis.plot(data.cut, data[column] / scale, color=color, marker=marker, ms=4, label=title)
+            if line == 0:
+                axis.set_title(FIELDS[field])
+            cut_axes(axis)
+        axes[line][0].autoscale(axis="y")
+        axes[line][0].set_ylim(bottom=0)  # after every field of the row was plotted
+        axes[line][0].set_ylabel(label)
+    figure.legend(*axes[0][0].get_legend_handles_labels(), loc="lower center", ncol=4, frameon=False)
+    figure.text(0.5, 0.045, (
+        "Cada normalização define outro conjunto de candidatos e de positivos: as curvas descrevem "
+        "a dependência das medidas, não uma disputa entre normalizações."), ha="center", fontsize=9)
+    figure.tight_layout(rect=(0, 0.065, 1, 1))
+    save(figure, folder / "comparacao_normalizacoes")
 
 
 def proposal_table(metrics, networks, tables):
@@ -456,12 +437,95 @@ def proposal_table(metrics, networks, tables):
             "Pares emergentes": net.positives, "Prevalência": net.prevalence,
             "AP Adamic-Adar": part.average_precision["adamic_adar"],
             "AP popularidade": part.average_precision["popularity"],
-            "AA / aleatório": part.lift_over_random_expectation["adamic_adar"],
+            "AA / aleatório esperado": part.ap_over_expected_random["adamic_adar"],
             "AA / popularidade": part.ap_over_popularity["adamic_adar"],
             "P@100 AA": part.precision_at_100["adamic_adar"],
             "R@1000 AA": part.recall_at_1000["adamic_adar"],
         })
-    pd.DataFrame(rows).to_csv(tables / "tabela_proposta.csv", index=False)
+    pd.DataFrame(rows).to_csv(tables / "tabela_por_corte.csv", index=False)
+
+
+def verified(root, configuration):
+    """Refuse to consolidate anything incomplete or altered; return input hashes."""
+    identifiers = {}
+    for field in FIELDS:
+        identifiers[f"index_{configuration}_{field}_sha256"] = file_sha256(
+            index_path(root, configuration, field))
+        for cut in CUTS:
+            problems = cut_problems(root, configuration, field, cut)
+            if problems:
+                raise SystemExit(f"{configuration}/{field}/{cut}: {'; '.join(problems)}")
+            identifiers[f"metrics_{configuration}_{field}_{cut}_sha256"] = file_sha256(
+                linkpred_root(root, configuration) / "linkpred" / str(field) / str(cut) / "metricas.csv")
+    return identifiers
+
+
+def finish(folder, name, config, identifiers):
+    manifest = RunManifest(name, config=config)
+    manifest.identifiers.update(identifiers)
+    manifest.status = "completed"
+    manifest.hash_artifacts({p.relative_to(folder).as_posix(): p for p in sorted(folder.rglob("*"))
+                             if p.is_file() and p.name != "manifest.json"})
+    manifest.write(folder / "manifest.json")
+
+
+def folders(base):
+    figures, tables = base / "figuras", base / "tabelas"
+    figures.mkdir(parents=True, exist_ok=True)
+    tables.mkdir(parents=True, exist_ok=True)
+    return figures, tables
+
+
+def consolidate_configuration(root, raw, configuration, identifiers):
+    base = root / "consolidado" / configuration
+    figures, tables = folders(base)
+    source = linkpred_root(root, configuration)
+    metrics, networks, distances = load_results(source)
+    metrics.to_csv(tables / "metricas_completas.csv", index=False)
+    networks.to_csv(tables / "redes.csv", index=False)
+    distances.to_csv(tables / "distancias.csv", index=False)
+    lexical_overlap(source).to_csv(tables / "sobreposicao_lexical.csv", index=False)
+    proposal_table(metrics, networks, tables)
+    pd.DataFrame([semantic_network(root, f, figures, configuration=configuration) for f in FIELDS]
+                 ).to_csv(tables / "subgrafos_figuras.csv", index=False)
+    comparison_figure(metrics, figures)
+    inspection_connections(root, raw, tables, configuration)
+    inputs = dict(identifiers)
+    if configuration == "corrigida" and (root / "sensibilidade" / "subconjuntos.csv").exists():
+        size_figure(root, metrics.merge(networks[["field", "cut", "history_documents"]]),
+                    figures, tables)
+        for name in ("subconjuntos.csv", "amostra_independente.csv"):
+            inputs[f"{name}_sha256"] = file_sha256(root / "sensibilidade" / name)
+    finish(base, "fapesp_v2_figures", {
+        "configuration": configuration, "subgraph_nodes": NODES, "edges_per_node": EDGES_PER_NODE,
+        "node_rule": "highest document frequency in the history, independent of any ranking",
+        "match_method": MATCH_METHOD, "match_k": MATCH_K,
+        "layout": "circular by historical Louvain communities", "seed": SEED}, inputs)
+
+
+def consolidate_comparison(root, previous, identifiers):
+    base = root / "consolidado" / "comparacao"
+    figures, tables = folders(base)
+    metrics, networks = {}, {}
+    for name in ALL:
+        metrics[name], networks[name], _ = load_results(linkpred_root(root, name))
+    long = pd.concat([
+        metrics[name].merge(networks[name][["field", "cut", "eligible_concepts"]])
+        .assign(configuration=name) for name in ALL], ignore_index=True)
+    long = long.rename(columns={"universe": "candidates"})
+    long.to_csv(tables / "metricas_36_experimentos.csv", index=False)
+    comparability(networks).to_csv(tables / "comparabilidade_universos.csv", index=False)
+    setups = [(name, metrics[name], networks[name]) for name in ALL]
+    first = previous / "tabelas" / "metricas_completas.csv"
+    if first.exists():
+        setups.insert(0, ("v1_coleta_ordenada", pd.read_csv(first),
+                          pd.read_csv(previous / "tabelas" / "redes.csv")))
+    compare_versions(setups, tables)
+    normalization_figure(metrics, networks, figures)
+    corpus_figure(root, figures)
+    finish(base, "fapesp_v2_comparison", {
+        "configurations": list(ALL), "experiments": len(ALL) * len(FIELDS) * len(CUTS),
+        "note": "candidate sets differ between normalizations; no ranking of them"}, identifiers)
 
 
 def main(argv=None):
@@ -469,38 +533,28 @@ def main(argv=None):
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--previous", type=Path, default=V1)
     parser.add_argument("--raw", type=Path, default=ROOT / "conceitos" / "principal-bruto.sqlite")
+    parser.add_argument("--configuration", action="append", choices=ALL,
+                        help="Repeat to select several; all four when omitted")
+    parser.add_argument("--skip-comparison", action="store_true")
     args = parser.parse_args(argv)
-    root = args.root
-    require_definitive(root, args.raw)
-    figures, tables = root / "figuras", root / "tabelas"
-    figures.mkdir(exist_ok=True)
-    tables.mkdir(exist_ok=True)
-    metrics, networks, distances = load_results(root)
-    original_metrics, original_networks, _ = load_results(root / "comparacao_original")
-    metrics.to_csv(tables / "metricas_completas.csv", index=False)
-    networks.to_csv(tables / "redes.csv", index=False)
-    distances.to_csv(tables / "distancias.csv", index=False)
-    lexical_overlap(root).to_csv(tables / "sobreposicao_lexical.csv", index=False)
-    compare_versions(metrics, networks, original_metrics, original_networks, args.previous, tables)
-    proposal_table(metrics, networks, tables)
-    pd.DataFrame([semantic_network(root, f, figures) for f in FIELDS]).to_csv(
-        tables / "subgrafos_figuras.csv", index=False)
-    comparison_figure(metrics, figures)
-    if (root / "sensibilidade" / "subconjuntos.csv").exists():
-        size_figure(root, metrics.merge(networks[["field", "cut", "history_documents"]]),
-                    figures, tables)
-    corpus_figure(root, figures)
-    inspection_connections(root, args.raw)
-    if (root / "disrupcao" / "publicacoes_focais.csv").exists():
-        disruption_outputs(root, figures, tables)
-    manifest = RunManifest("fapesp_v2_figures", config={
-        "subgraph_nodes": NODES, "edges_per_node": EDGES_PER_NODE, "match_method": MATCH_METHOD,
-        "match_k": MATCH_K, "layout": "circular by historical Louvain communities", "seed": SEED,
-        "compact_figure_field_rule": "first domain in the project order (31), fixed in advance"})
-    manifest.status = "completed"
-    manifest.hash_artifacts({f"{p.parent.name}/{p.name}": p
-                             for p in [*figures.iterdir(), *tables.iterdir()]})
-    manifest.write(root / "figuras.manifest.json")
+    require_definitive(args.root, args.raw)
+    common = {
+        "corpus_sha256": file_sha256(args.root / "corpus" / "corpus.sqlite"),
+        "raw_sha256": file_sha256(args.raw),
+        "extract_py_sha256": file_sha256(extract.__file__),
+        "normalize_v2_py_sha256": file_sha256(normalize_v2.__file__),
+        "cleanup_py_sha256": file_sha256(cleanup.__file__),
+    }
+    for configuration in args.configuration or ALL:
+        consolidate_configuration(args.root, args.raw, configuration,
+                                  common | verified(args.root, configuration))
+        print(configuration, "consolidated", flush=True)
+    if not args.skip_comparison:
+        identifiers = dict(common)
+        for name in ALL:
+            identifiers |= verified(args.root, name)
+        consolidate_comparison(args.root, args.previous, identifiers)
+        print("comparison consolidated", flush=True)
 
 
 if __name__ == "__main__":

@@ -21,7 +21,8 @@ from slpe.cli.fapesp_v2_corpus import require_definitive
 from slpe.cli.fapesp_v2_index import ABLATIONS, index_path, raw_documents, terms_of, write_index
 from slpe.cli.preliminary_experiments import priority
 from slpe.linkpred.exact import ExactScorer
-from slpe.manifest import RunManifest
+from slpe.manifest import RunManifest, file_sha256
+from slpe.verify_runs import run_problems
 
 ROOT = Path("results/preliminary_fapesp_v2")
 FIELDS = (31, 26, 28)
@@ -94,6 +95,23 @@ def destination(root, step, configuration=None):
     return configuration, root / "ablacao" / configuration
 
 
+def linkpred_root(root, configuration):
+    """Folder holding ``linkpred/`` of one normalization configuration."""
+    step = {"corrigida": "main", "original": "original"}.get(configuration, "ablation")
+    return destination(root, step, configuration)[1]
+
+
+def cut_problems(root, configuration, field, cut):
+    """Why the stored result of one cut cannot be reused (empty list: it is intact)."""
+    folder = linkpred_root(root, configuration) / "linkpred" / str(field) / str(cut)
+    return run_problems(
+        folder / "manifest.json",
+        identifiers={"concept_index_sha256": file_sha256(index_path(root, configuration, field))},
+        config={"field": field, "cut": cut, "min_concept_docs": exact_run.MIN_DOCS,
+                "ks": list(exact_run.KS), "evaluation": "exhaustive_universe"},
+        require=("metricas.csv", "ranking_topo.csv", "conexoes_emergentes.csv.gz"))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("step", choices=["main", "original", "ablation", "sensitivity", "independent"])
@@ -115,7 +133,12 @@ def main(argv=None):
         for field in fields:
             for cut in cuts:
                 if (output / "linkpred" / str(field) / str(cut) / "manifest.json").exists():
-                    print(field, cut, "already completed", flush=True)
+                    problems = cut_problems(args.root, configuration, field, cut)
+                    if problems:
+                        raise SystemExit(
+                            f"Stored result {configuration}/{field}/{cut} cannot be reused: "
+                            f"{'; '.join(problems)}. It was not overwritten; move it away to rerun.")
+                    print(field, cut, "verified, reused", flush=True)
                     continue
                 source = index_path(args.root, configuration, field).parent.parent
                 exact_run.run(source, output, field, cut)
@@ -129,6 +152,14 @@ def main(argv=None):
     else:
         path, raw = folder / "amostra_independente.csv", args.independent_raw
         runs = [(1.0, 0, "independent_draw")]
+    stored = folder / f"{path.stem}.manifest.json"
+    if path.exists() and stored.exists():
+        problems = run_problems(stored, require=(path.name,))
+        known = json.loads(stored.read_text(encoding="utf-8")).get("identifiers", {}).get("raw_sha256")
+        if known and known != file_sha256(raw):
+            problems.append("identifiers.raw_sha256 differs")
+        if problems:
+            raise SystemExit(f"{path} cannot be extended: {'; '.join(problems)}")
     done = completed(path)
     for fraction, seed, label in runs:
         for field in fields:
@@ -136,6 +167,7 @@ def main(argv=None):
     manifest = RunManifest(f"fapesp_v2_{args.step}", config={
         "runs": [list(r) for r in runs], "fields": list(fields), "cuts": list(cuts),
         "min_concept_docs": exact_run.MIN_DOCS, "normalization": "corrigida"})
+    manifest.identifiers["raw_sha256"] = file_sha256(raw)
     manifest.status = "completed"
     manifest.hash_artifacts({path.name: path})
     manifest.write(folder / f"{path.stem}.manifest.json")

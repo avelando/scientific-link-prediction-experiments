@@ -1,0 +1,57 @@
+a,b,papel
+banach space,fixed point,historica
+banach space,space,historica
+boundary condition,differential equation,historica
+boundary condition,fractional differential equation,historica
+boundary value problem,differential equation,historica
+boundary value problem,fractional differential equation,historica
+cauchy problem,differential equation,historica
+cauchy problem,equation,historica
+class,finite group,historica
+class,function,historica
+class,polynomial,historica
+class,space,historica
+common fixed point,fixed point,historica
+common fixed point,fixed point theorem,historica
+differential equation,equation,historica
+differential equation,fractional differential equation,historica
+differential equation,integral equation,historica
+differential equation,lie algebra,historica
+differential equation,monte carlo,historica
+differential equation,ordinary differential equation,historica
+differential equation,partial differential equation,historica
+differential equation,system,historica
+distribution,equation,historica
+distribution,function,historica
+distribution,monte carlo,historica
+equation,integral equation,historica
+equation,system,historica
+finite group,graph,historica
+fixed point,fixed point theorem,historica
+fixed point,metric space,historica
+fixed point,point theorem,historica
+fixed point,space,historica
+fixed point theorem,metric space,historica
+fixed point theorem,point theorem,historica
+formula,graph,historica
+formula,text,historica
+function,operator,historica
+graph,polynomial,historica
+graph,text,historica
+hilbert space,lie algebra,historica
+hilbert space,operator,historica
+hilbert space,space,historica
+metric space,space,historica
+monte carlo,regression model,historica
+ordinary differential equation,partial differential equation,historica
+boundary value problem,integral equation,garantida
+class,differential equation,garantida
+equation,fixed point,garantida
+equation,hilbert space,garantida
+formula,lie algebra,garantida
+formula,system,garantida
+function,hilbert space,garantida
+lie algebra,text,garantida
+cauchy problem,text,excluida
+distribution,ordinary differential equation,excluida
+ordinary differential equation,polynomial,excluida

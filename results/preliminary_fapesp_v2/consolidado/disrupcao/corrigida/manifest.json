@@ -1,0 +1,63 @@
+{
+  "run_name": "fapesp_v2_bibliometrics",
+  "run_id": "eaefb7f668914400a565d8bec22def72",
+  "status": "completed",
+  "seconds_elapsed": 0.109,
+  "config": {
+    "configuration": "corrigida",
+    "source": "disrupcao/corrigida",
+    "criteria": [
+      "principal",
+      "flexivel",
+      "restritivo"
+    ],
+    "material_change": 0.05
+  },
+  "identifiers": {
+    "auditoria_nr.csv_sha256": "363f4d86b10224b82eebfc7c093314af11e7a02861cc6ec6e8d1e1f8c95a5607",
+    "publicacoes_focais.csv_sha256": "40e7669dd7eaa377e4986cd6d2f7313a4bb64a1ad8f3725d24494f03da886462",
+    "rotulos_conexoes.csv_sha256": "907ac04ad04b00eb3d99e4c9e636bbd7acef7eb8b73a660aa116ff9d03863721",
+    "rotulos_conexoes_bibliografia_vinculada.csv_sha256": "10378a30231c23085ab51991de7ef1e039f733a98550304f0088ce1894abc39a",
+    "rotulos_conexoes_com_incompletos.csv_sha256": "b0fc165d7d81f925996b11274f77c387f8d1a1bfc11375490db39ecdf4691da9",
+    "citacoes_sqlite_sha256": "81a0592709e477a58d4ad16021b369d7f667b16992b39198bf63cfd3870cdc25",
+    "corpus_sha256": "ae6c2892debfa192a79b354c9850f7f88a78fbf2c17479b1c0471621c87721c1"
+  },
+  "run_utc": "2026-12-07T14:32:35.821543+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {},
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "fccdbe7586790848b94a48e26a8a10bdf4028531",
+  "code_sha256": "7acec7b7ceaba44649d18c4ff300c00953c5f8c99107ef1994eeb6aa949f55db",
+  "config_sha256": "943fa025dd51e396f1f599589d28eea6df5b27b687cc2e4d3c763ddaed4806f5",
+  "artifact_hashes": {
+    "figuras/disrupcao_cobertura_distribuicoes.pdf": "a128e144366a8db3a66b538c752d2a53c71624ef12ab440a5b07aeac129cb2f2",
+    "figuras/disrupcao_cobertura_distribuicoes.png": "0bffb75f793d2629625c3707195e753a6bc42f4721c48ec00e86333a5216fbc5",
+    "tabelas/cobertura.csv": "d050b6a25a9908fbeb1e12f733e43af3c78c5acd19ea4f0a6ccda17d1bec9859",
+    "tabelas/correlacoes_spearman.csv": "ed5f0b5bdedb8cf59d738099527f5e5ff58fc22988edbf361515b3abd42cae89",
+    "tabelas/distribuicoes.csv": "a51d4f8ffbc30a7a8faa6d99970e3d822cf4ae01ac15bd19dc1e79e81f4bd809",
+    "tabelas/estabilidade_horizontes.csv": "c853e751dffc08a6f66daf7223c29e1c185001ac4d3f02f9588a83a10d84ce74",
+    "tabelas/estabilidade_por_fator.csv": "3296945b8f25f70435aed66a35fb610f723f15577015f8dd22f92f1a38f42572",
+    "tabelas/figura_dados_cobertura.csv": "d050b6a25a9908fbeb1e12f733e43af3c78c5acd19ea4f0a6ccda17d1bec9859",
+    "tabelas/figura_dados_distribuicoes.csv": "8279320b5df78fa11218b4d95f3174559383f07724bf1b286088374d4a322786",
+    "tabelas/publicacoes_por_conexao.csv": "20e40b7220691ff8d52e72626c682fefb63f58d5acf394788e5f26c38efe2525",
+    "tabelas/sensibilidade_datas.csv": "24e4bf7507405db02661aabd4ba483d89cdef33f8e4f542465832420cbd7b495",
+    "tabelas/situacao_publicacoes.csv": "912847cdfd2b1adacc450d3bbe004daa407b06502219b187ca3348317875b66d"
+  },
+  "errors": []
+}

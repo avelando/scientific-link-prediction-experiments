@@ -1,0 +1,96 @@
+{
+  "run_name": "fapesp_v2_disruption",
+  "run_id": "6ff98db95b80414a817f1085a79f4d6a",
+  "status": "completed",
+  "seconds_elapsed": 42.124,
+  "config": {
+    "configuration": "corrigida",
+    "offline": true,
+    "cut": 2017,
+    "emergence_year": 2018,
+    "horizons_years": [
+      3,
+      5
+    ],
+    "seed": 20261207,
+    "connections_per_field": 100,
+    "run_usd_cap": "0.50",
+    "large_bibliography_pages": 1200,
+    "window": "publication date to publication date + horizon, inclusive",
+    "aggregation": "median over measurable publications (at least one)",
+    "robustness": [
+      "all publications measurable",
+      "incomplete reference records included",
+      "linked reference lines >= 0.9"
+    ],
+    "min_resolved_references": 0.9
+  },
+  "identifiers": {
+    "corpus_sha256": "ae6c2892debfa192a79b354c9850f7f88a78fbf2c17479b1c0471621c87721c1",
+    "emergent_pairs_31_sha256": "f2e6abebcd68c42af7cb471da243e072c3c607e16d903936b29c3095d598e4fa",
+    "emergent_pairs_26_sha256": "d70199db5bbaa46514adcd20d6a8028e90b022ca5c73c7132927970900a895b5",
+    "emergent_pairs_28_sha256": "313c81f5815964f1b62c452ee6fe47386eec71cde2a26135a41c0f00934e21ac"
+  },
+  "run_utc": "2026-12-07T14:19:55.183577+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "emergent_population": {
+      "31": 1943,
+      "26": 2906,
+      "28": 4527
+    },
+    "store": {
+      "works": 258992,
+      "citations": 17520700,
+      "listings": 696,
+      "answers": 1623
+    },
+    "publication_status": {
+      "not_measurable/no_references": 35,
+      "complete/measured": 212,
+      "incomplete/some_references_unresolved": 33,
+      "not_measurable/references_unresolved": 3,
+      "incomplete/n_r_pending_large_bibliography": 2,
+      "complete/n_r_pending_large_bibliography": 1
+    },
+    "outcomes": {
+      "not_measurable_coverage": 38,
+      "retrieval_complete": 245,
+      "partial_budget": 3
+    },
+    "stopped": null,
+    "retrieval_complete": false,
+    "connections": 300,
+    "audit_eligible_publications": 80,
+    "audits": 24,
+    "audits_agreeing": 24
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "fccdbe7586790848b94a48e26a8a10bdf4028531",
+  "code_sha256": "a00132c5d48dd3255414a6cf90c823cb436241959c9c64c0a93895148d2c605b",
+  "config_sha256": "51306191c92674ff4ee6b59b3d65818fad68b26c5720fdc00645c250cce02f1b",
+  "artifact_hashes": {
+    "auditoria_nr.csv": "363f4d86b10224b82eebfc7c093314af11e7a02861cc6ec6e8d1e1f8c95a5607",
+    "publicacoes_focais.csv": "40e7669dd7eaa377e4986cd6d2f7313a4bb64a1ad8f3725d24494f03da886462",
+    "rotulos_conexoes.csv": "907ac04ad04b00eb3d99e4c9e636bbd7acef7eb8b73a660aa116ff9d03863721",
+    "rotulos_conexoes_bibliografia_vinculada.csv": "10378a30231c23085ab51991de7ef1e039f733a98550304f0088ce1894abc39a",
+    "rotulos_conexoes_com_incompletos.csv": "b0fc165d7d81f925996b11274f77c387f8d1a1bfc11375490db39ecdf4691da9"
+  },
+  "errors": []
+}

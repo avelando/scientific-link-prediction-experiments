@@ -1,0 +1,121 @@
+criterion,field,horizon,variant,publications,publications_measurable,connections,connections_labelled,connections_labelled_all_publications
+principal,todas,3,DI1,286,212,300,222,219
+principal,todas,3,DI5,286,212,300,222,219
+principal,todas,3,DI1noR,286,174,300,183,181
+principal,todas,3,DI5noR,286,151,300,160,158
+principal,todas,3,todas as quatro,286,150,300,159,157
+principal,todas,5,DI1,286,212,300,222,219
+principal,todas,5,DI5,286,212,300,222,219
+principal,todas,5,DI1noR,286,188,300,197,195
+principal,todas,5,DI5noR,286,167,300,176,174
+principal,todas,5,todas as quatro,286,166,300,175,173
+principal,31,3,DI1,95,76,100,82,81
+principal,31,3,DI5,95,76,100,82,81
+principal,31,3,DI1noR,95,62,100,67,66
+principal,31,3,DI5noR,95,57,100,62,61
+principal,31,3,todas as quatro,95,57,100,62,61
+principal,31,5,DI1,95,76,100,82,81
+principal,31,5,DI5,95,76,100,82,81
+principal,31,5,DI1noR,95,66,100,71,70
+principal,31,5,DI5noR,95,60,100,65,64
+principal,31,5,todas as quatro,95,60,100,65,64
+principal,26,3,DI1,95,63,100,65,64
+principal,26,3,DI5,95,63,100,65,64
+principal,26,3,DI1noR,95,46,100,48,48
+principal,26,3,DI5noR,95,31,100,33,33
+principal,26,3,todas as quatro,95,31,100,33,33
+principal,26,5,DI1,95,63,100,65,64
+principal,26,5,DI5,95,63,100,65,64
+principal,26,5,DI1noR,95,51,100,53,53
+principal,26,5,DI5noR,95,38,100,40,40
+principal,26,5,todas as quatro,95,38,100,40,40
+principal,28,3,DI1,96,73,100,75,74
+principal,28,3,DI5,96,73,100,75,74
+principal,28,3,DI1noR,96,66,100,68,67
+principal,28,3,DI5noR,96,63,100,65,64
+principal,28,3,todas as quatro,96,62,100,64,63
+principal,28,5,DI1,96,73,100,75,74
+principal,28,5,DI5,96,73,100,75,74
+principal,28,5,DI1noR,96,71,100,73,72
+principal,28,5,DI5noR,96,69,100,71,70
+principal,28,5,todas as quatro,96,68,100,70,69
+flexivel,todas,3,DI1,286,245,300,254,253
+flexivel,todas,3,DI5,286,245,300,254,253
+flexivel,todas,3,DI1noR,286,203,300,212,210
+flexivel,todas,3,DI5noR,286,180,300,189,187
+flexivel,todas,3,todas as quatro,286,177,300,186,184
+flexivel,todas,5,DI1,286,245,300,254,253
+flexivel,todas,5,DI5,286,245,300,254,253
+flexivel,todas,5,DI1noR,286,217,300,226,224
+flexivel,todas,5,DI5noR,286,196,300,205,203
+flexivel,todas,5,todas as quatro,286,193,300,202,200
+flexivel,31,3,DI1,95,89,100,95,94
+flexivel,31,3,DI5,95,89,100,95,94
+flexivel,31,3,DI1noR,95,74,100,79,78
+flexivel,31,3,DI5noR,95,69,100,74,73
+flexivel,31,3,todas as quatro,95,69,100,74,73
+flexivel,31,5,DI1,95,89,100,95,94
+flexivel,31,5,DI5,95,89,100,95,94
+flexivel,31,5,DI1noR,95,78,100,83,82
+flexivel,31,5,DI5noR,95,72,100,77,76
+flexivel,31,5,todas as quatro,95,72,100,77,76
+flexivel,26,3,DI1,95,76,100,78,78
+flexivel,26,3,DI5,95,76,100,78,78
+flexivel,26,3,DI1noR,95,54,100,57,56
+flexivel,26,3,DI5noR,95,39,100,42,41
+flexivel,26,3,todas as quatro,95,39,100,42,41
+flexivel,26,5,DI1,95,76,100,78,78
+flexivel,26,5,DI5,95,76,100,78,78
+flexivel,26,5,DI1noR,95,59,100,62,61
+flexivel,26,5,DI5noR,95,46,100,49,48
+flexivel,26,5,todas as quatro,95,46,100,49,48
+flexivel,28,3,DI1,96,80,100,81,81
+flexivel,28,3,DI5,96,80,100,81,81
+flexivel,28,3,DI1noR,96,75,100,76,76
+flexivel,28,3,DI5noR,96,72,100,73,73
+flexivel,28,3,todas as quatro,96,69,100,70,70
+flexivel,28,5,DI1,96,80,100,81,81
+flexivel,28,5,DI5,96,80,100,81,81
+flexivel,28,5,DI1noR,96,80,100,81,81
+flexivel,28,5,DI5noR,96,78,100,79,79
+flexivel,28,5,todas as quatro,96,75,100,76,76
+restritivo,todas,3,DI1,286,142,300,152,148
+restritivo,todas,3,DI5,286,142,300,152,148
+restritivo,todas,3,DI1noR,286,129,300,138,134
+restritivo,todas,3,DI5noR,286,118,300,127,123
+restritivo,todas,3,todas as quatro,286,117,300,126,122
+restritivo,todas,5,DI1,286,142,300,152,148
+restritivo,todas,5,DI5,286,142,300,152,148
+restritivo,todas,5,DI1noR,286,135,300,144,140
+restritivo,todas,5,DI5noR,286,127,300,136,132
+restritivo,todas,5,todas as quatro,286,126,300,135,131
+restritivo,31,3,DI1,95,51,100,58,56
+restritivo,31,3,DI5,95,51,100,58,56
+restritivo,31,3,DI1noR,95,45,100,51,49
+restritivo,31,3,DI5noR,95,44,100,50,48
+restritivo,31,3,todas as quatro,95,44,100,50,48
+restritivo,31,5,DI1,95,51,100,58,56
+restritivo,31,5,DI5,95,51,100,58,56
+restritivo,31,5,DI1noR,95,46,100,52,50
+restritivo,31,5,DI5noR,95,44,100,50,48
+restritivo,31,5,todas as quatro,95,44,100,50,48
+restritivo,26,3,DI1,95,25,100,26,25
+restritivo,26,3,DI5,95,25,100,26,25
+restritivo,26,3,DI1noR,95,22,100,23,22
+restritivo,26,3,DI5noR,95,15,100,16,15
+restritivo,26,3,todas as quatro,95,15,100,16,15
+restritivo,26,5,DI1,95,25,100,26,25
+restritivo,26,5,DI5,95,25,100,26,25
+restritivo,26,5,DI1noR,95,24,100,25,24
+restritivo,26,5,DI5noR,95,20,100,21,20
+restritivo,26,5,todas as quatro,95,20,100,21,20
+restritivo,28,3,DI1,96,66,100,68,67
+restritivo,28,3,DI5,96,66,100,68,67
+restritivo,28,3,DI1noR,96,62,100,64,63
+restritivo,28,3,DI5noR,96,59,100,61,60
+restritivo,28,3,todas as quatro,96,58,100,60,59
+restritivo,28,5,DI1,96,66,100,68,67
+restritivo,28,5,DI5,96,66,100,68,67
+restritivo,28,5,DI1noR,96,65,100,67,66
+restritivo,28,5,DI5noR,96,63,100,65,64
+restritivo,28,5,todas as quatro,96,62,100,64,63

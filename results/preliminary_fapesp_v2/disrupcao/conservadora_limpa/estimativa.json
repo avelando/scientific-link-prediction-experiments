@@ -1,0 +1,16 @@
+{
+  "configuration": "conservadora_limpa",
+  "connections": 300,
+  "focal_publications": 288,
+  "already_in_corrected_pilot": 152,
+  "new_focal_publications": 136,
+  "publications_needing_requests": 139,
+  "new_with_over_100_references": 3,
+  "requests": 955,
+  "large_union_pages_known": 1414,
+  "large_union_unknown": 6,
+  "estimated_list_requests": 2369,
+  "estimated_usd": 0.2369,
+  "large_unions_with_unknown_size": 6,
+  "note": "Estimate from the local store; pages of unions not yet counted are not included."
+}

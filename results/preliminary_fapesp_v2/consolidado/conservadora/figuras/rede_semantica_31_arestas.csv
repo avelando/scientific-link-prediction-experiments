@@ -1,0 +1,50 @@
+a,b,papel
+active galactic nucleus,black hole,historica
+active galactic nucleus,digital sky survey,historica
+active galactic nucleus,sloan digital sky,historica
+active galactic nucleus,x ray,historica
+black hole,ensuremath,historica
+black hole,phys rev,historica
+black hole,x ray,historica
+cross section,ensuremath,historica
+cross section,mathrm,historica
+dark matter,ensuremath,historica
+dark matter,standard model,historica
+density functional,density functional theory,historica
+density functional,functional theory,historica
+density functional theory,functional theory,historica
+density functional theory,monte carlo,historica
+density functional theory,monte carlo simulation,historica
+density functional theory,thin film,historica
+digital sky survey,sloan digital sky,historica
+ensuremath,mathrm,historica
+ensuremath,phys rev,historica
+ensuremath,standard model,historica
+ensuremath,text,historica
+hadron collider,large hadron collider,historica
+hadron collider,standard model,historica
+large hadron collider,standard model,historica
+light emitting diode,photonic crystal,historica
+light emitting diode,quantum dot,historica
+magnetic,magnetic field,historica
+magnetic,mathrm,historica
+magnetic,star,historica
+magnetic,thin film,historica
+magnetic field,plasma,historica
+magnetic field,quantum dot,historica
+magnetic field,star,historica
+mathrm,text,historica
+monte carlo,monte carlo simulation,historica
+monte carlo,network,historica
+network,system,historica
+photonic crystal,quantum dot,historica
+plasma,quantum,historica
+quantum,quantum dot,historica
+quantum,system,historica
+digital sky survey,x ray,garantida
+ensuremath,monte carlo,garantida
+large hadron collider,text,garantida
+magnetic,system,garantida
+sloan digital sky,x ray,garantida
+standard model,text,garantida
+density functional,monte carlo,excluida

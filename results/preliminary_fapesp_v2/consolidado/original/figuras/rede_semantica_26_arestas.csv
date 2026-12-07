@@ -1,0 +1,56 @@
+a,b,papel
+banach space,fixed point,historica
+banach space,mathcal,historica
+banach space,space,historica
+boundary condition,differential equation,historica
+boundary condition,fractional differential equation,historica
+boundary value problem,differential equation,historica
+boundary value problem,equation,historica
+boundary value problem,fractional differential equation,historica
+common fixed point,fixed point,historica
+common fixed point,fixed point theorem,historica
+differential equation,equation,historica
+differential equation,fractional differential equation,historica
+differential equation,lie algebra,historica
+differential equation,ordinary differential equation,historica
+differential equation,partial differential equation,historica
+differential equation,system,historica
+distribution,equation,historica
+distribution,function,historica
+equation,system,historica
+finite group,graph,historica
+finite group,group,historica
+fixed point,fixed point theorem,historica
+fixed point,metric space,historica
+fixed point,point theorem,historica
+fixed point,space,historica
+fixed point theorem,metric space,historica
+fixed point theorem,point theorem,historica
+formula,group,historica
+formula,text,historica
+function,mathbb,historica
+function,operator,historica
+function,space,historica
+graph,number,historica
+graph,polynomial,historica
+graph,text,historica
+hilbert space,lie algebra,historica
+hilbert space,operator,historica
+hilbert space,space,historica
+mathbb,mathcal,historica
+metric space,space,historica
+number,polynomial,historica
+ordinary differential equation,partial differential equation,historica
+boundary value problem,hilbert space,garantida
+distribution,number,garantida
+equation,fixed point,garantida
+equation,hilbert space,garantida
+formula,lie algebra,garantida
+formula,system,garantida
+function,hilbert space,garantida
+hilbert space,mathbb,garantida
+lie algebra,text,garantida
+number,space,garantida
+distribution,ordinary differential equation,excluida
+fixed point theorem,number,excluida
+ordinary differential equation,polynomial,excluida

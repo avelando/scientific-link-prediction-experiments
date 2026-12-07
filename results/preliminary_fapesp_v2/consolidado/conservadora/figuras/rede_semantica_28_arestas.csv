@@ -1,0 +1,63 @@
+a,b,papel
+alzheimer,alzheimer disease,historica
+alzheimer,alzheimer s disease,historica
+alzheimer,brain,historica
+alzheimer,cell,historica
+alzheimer,disease,historica
+alzheimer,mice,historica
+alzheimer,patient,historica
+alzheimer disease,alzheimer s disease,historica
+alzheimer disease,brain,historica
+alzheimer disease,cell,historica
+alzheimer disease,central nervous system,historica
+alzheimer disease,disease,historica
+alzheimer disease,magnetic resonance imaging,historica
+alzheimer disease,mice,historica
+alzheimer disease,nervous system,historica
+alzheimer disease,transcranial magnetic stimulation,historica
+autism,autism spectrum,historica
+autism,autism spectrum disorder,historica
+autism spectrum,autism spectrum disorder,historica
+autism spectrum,child,historica
+autism spectrum,spectrum disorder,historica
+autism spectrum disorder,child,historica
+autism spectrum disorder,disorder,historica
+autism spectrum disorder,face,historica
+autism spectrum disorder,magnetic resonance imaging,historica
+autism spectrum disorder,spectrum disorder,historica
+brain,brain computer interface,historica
+brain,eeg,historica
+brain,learning,historica
+brain computer interface,eeg,historica
+cell,huntington disease,historica
+central nervous system,nervous system,historica
+child,hearing loss,historica
+child,learning,historica
+disease,huntington disease,historica
+disease,neuron,historica
+disease,patient,historica
+disorder,spectrum disorder,historica
+eeg,sleep,historica
+face,visual,historica
+hearing loss,patient,historica
+memory,sleep,historica
+memory,stress,historica
+memory,visual,historica
+memory,working memory,historica
+mice,neuron,historica
+mice,stress,historica
+patient,transcranial magnetic stimulation,historica
+visual,working memory,historica
+alzheimer,sleep,garantida
+alzheimer,visual,garantida
+alzheimer disease,visual,garantida
+autism spectrum,sleep,garantida
+central nervous system,memory,garantida
+central nervous system,visual,garantida
+disorder,eeg,garantida
+eeg,magnetic resonance imaging,garantida
+eeg,working memory,garantida
+nervous system,visual,garantida
+sleep,spectrum disorder,garantida
+cell,face,excluida
+learning,magnetic resonance imaging,excluida

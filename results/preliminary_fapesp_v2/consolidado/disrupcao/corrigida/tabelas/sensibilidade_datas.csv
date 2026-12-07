@@ -1,0 +1,33 @@
+analysis,horizon,variant,publications_january_first,n,spearman,median_abs_change,share_change_over_0_05,share_same_sign,median
+1 janeiro: janela na última data possível,3,DI1,23.0,23,0.7473080864553977,0.0005250280354776224,0.0,0.782608695652174,
+mediana: todas,3,DI1,,212,,,,,-0.0007175210106900665
+mediana: sem 1 de janeiro,3,DI1,,189,,,,,-0.0007218479307025986
+mediana: sem dia 1 de qualquer mês,3,DI1,,156,,,,,-0.0007095797491862787
+1 janeiro: janela na última data possível,3,DI5,23.0,23,0.9254890678941308,1.1373081054452173e-05,0.0,0.9130434782608695,
+mediana: todas,3,DI5,,212,,,,,0.0
+mediana: sem 1 de janeiro,3,DI5,,189,,,,,0.0
+mediana: sem dia 1 de qualquer mês,3,DI5,,156,,,,,0.0
+1 janeiro: janela na última data possível,3,DI1noR,23.0,14,0.768052353185485,0.0,0.42857142857142855,0.8571428571428571,
+mediana: todas,3,DI1noR,,174,,,,,-0.8762755102040816
+mediana: sem 1 de janeiro,3,DI1noR,,157,,,,,-0.8666666666666667
+mediana: sem dia 1 de qualquer mês,3,DI1noR,,128,,,,,-0.8588039867109634
+1 janeiro: janela na última data possível,3,DI5noR,23.0,11,1.0,0.0,0.2727272727272727,1.0,
+mediana: todas,3,DI5noR,,151,,,,,-0.6363636363636364
+mediana: sem 1 de janeiro,3,DI5noR,,139,,,,,-0.6363636363636364
+mediana: sem dia 1 de qualquer mês,3,DI5noR,,112,,,,,-0.5777777777777777
+1 janeiro: janela na última data possível,5,DI1,23.0,23,0.8335847159376569,0.0004752918151953588,0.0,0.782608695652174,
+mediana: todas,5,DI1,,212,,,,,-0.0007260244978500761
+mediana: sem 1 de janeiro,5,DI1,,189,,,,,-0.0007707960781895541
+mediana: sem dia 1 de qualquer mês,5,DI1,,156,,,,,-0.0007751434054554215
+1 janeiro: janela na última data possível,5,DI5,23.0,23,0.9642007976946928,0.00021132143338878622,0.0,0.9565217391304348,
+mediana: todas,5,DI5,,212,,,,,0.0
+mediana: sem 1 de janeiro,5,DI5,,189,,,,,0.0
+mediana: sem dia 1 de qualquer mês,5,DI5,,156,,,,,0.0
+1 janeiro: janela na última data possível,5,DI1noR,23.0,19,0.798729336803022,0.0,0.3157894736842105,0.7894736842105263,
+mediana: todas,5,DI1noR,,188,,,,,-0.75
+mediana: sem 1 de janeiro,5,DI1noR,,168,,,,,-0.75
+mediana: sem dia 1 de qualquer mês,5,DI1noR,,139,,,,,-0.7435897435897436
+1 janeiro: janela na última data possível,5,DI5noR,23.0,15,0.9923224568138196,0.0,0.26666666666666666,1.0,
+mediana: todas,5,DI5noR,,167,,,,,-0.3333333333333333
+mediana: sem 1 de janeiro,5,DI5noR,,152,,,,,-0.4476744186046512
+mediana: sem dia 1 de qualquer mês,5,DI5noR,,124,,,,,-0.3333333333333333

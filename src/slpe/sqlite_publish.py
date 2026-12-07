@@ -4,6 +4,7 @@ Windows refuses to replace a database that another process holds open, which lef
 ``*.tmp`` files behind and aborted reruns. Here a rebuild with the same rows keeps
 the published file untouched (so recorded hashes stay valid), a different one is
 retried for a while, and a persistent lock is reported without damaging the target.
+The newly built file is then kept, so the work is not lost.
 """
 
 from __future__ import annotations
@@ -60,7 +61,7 @@ def publish_database(temporary, target, *, attempts=6, wait=2.0):
         except PermissionError:
             if attempt + 1 < attempts:
                 time.sleep(wait)
-    temporary.unlink(missing_ok=True)
     raise DatabaseInUse(
         f"{target} is open in another process (a running experiment or a database viewer). "
-        "It was left unchanged; close that process and run again.")
+        f"It was left unchanged and the new database was kept at {temporary}; close that "
+        "process and run again.")

@@ -127,7 +127,7 @@ def test_changed_database_is_replaced_when_free(tmp_path):
     assert rows_of(path) == [("W2", ["c"])] and list(tmp_path.glob("*.tmp")) == []
 
 
-def test_locked_target_is_reported_and_left_intact(tmp_path, monkeypatch):
+def test_locked_target_is_reported_and_the_new_database_kept(tmp_path, monkeypatch):
     path = tmp_path / "conceitos.sqlite"
     write_index(path, DOCUMENTS)
     digest = content_digest(path)
@@ -140,9 +140,9 @@ def test_locked_target_is_reported_and_left_intact(tmp_path, monkeypatch):
         raise PermissionError("in use")
 
     monkeypatch.setattr("slpe.sqlite_publish.os.replace", locked)
-    with pytest.raises(DatabaseInUse):
+    with pytest.raises(DatabaseInUse, match=other.name):
         publish_database(other, path, attempts=2, wait=0)
-    assert content_digest(path) == digest and not other.exists()
+    assert content_digest(path) == digest and other.exists()
 
 
 def test_temporary_names_are_unique(tmp_path):

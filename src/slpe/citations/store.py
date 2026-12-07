@@ -13,9 +13,11 @@ from __future__ import annotations
 
 import json
 import sqlite3
+from pathlib import Path
 
 from slpe.characterization.study import utc_now
 from slpe.manifest import stable_sha256
+from slpe.openalex.budget import BudgetStop
 from slpe.openalex.client import OpenAlexError
 
 MAX_OR_VALUES, PER_PAGE = 100, 100
@@ -38,6 +40,11 @@ CREATE TABLE IF NOT EXISTS listing_results (
     key TEXT NOT NULL, work TEXT NOT NULL, PRIMARY KEY(key,work)) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS answers (
     key TEXT PRIMARY KEY, body TEXT NOT NULL, retrieved_utc TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS reference_checks (
+    id TEXT PRIMARY KEY, found INTEGER NOT NULL, checked_utc TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS reference_versions (
+    citing TEXT NOT NULL, replaced_utc TEXT NOT NULL, previous_data_version TEXT,
+    new_data_version TEXT, removed TEXT NOT NULL, added TEXT NOT NULL);
 """
 
 
@@ -51,9 +58,13 @@ def batches(values, size=MAX_OR_VALUES):
 
 
 class CitationStore:
-    def __init__(self, path):
-        self.db = sqlite3.connect(path)
-        self.db.executescript(SCHEMA)
+    def __init__(self, path, *, read_only=False):
+        self.read_only = read_only
+        if read_only:
+            self.db = sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True)
+        else:
+            self.db = sqlite3.connect(path)
+            self.db.executescript(SCHEMA)  # only adds missing tables
 
     def close(self):
         self.db.close()
@@ -65,18 +76,59 @@ class CitationStore:
         self.close()
 
     # --- records -----------------------------------------------------------
-    def add_work(self, work, publication_date, references, *, origin, data_version=None):
-        """``references`` is ``None`` when the list is unknown, which is not the same as empty."""
-        state = "unknown" if references is None else "listed"
-        self.db.execute(
-            "INSERT INTO works VALUES (?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
-            "publication_date=coalesce(excluded.publication_date,publication_date), "
-            "references_state=CASE WHEN excluded.references_state='listed' THEN 'listed' "
-            "ELSE references_state END",
-            (work, publication_date, state, origin, data_version, utc_now()))
-        if references:
-            self.db.executemany("INSERT OR IGNORE INTO citations VALUES (?,?)",
-                                ((work, short_id(r)) for r in references if short_id(r) != work))
+    def add_work(self, work, publication_date, references, *, origin, data_version=None,
+                 declared=None):
+        """Record a work and its reference list, atomically.
+
+        ``references`` is ``None`` when the list is unknown, which is not the same as
+        empty. A list is *complete* when it is non-empty and agrees with ``declared``
+        (if given), or when ``declared`` is zero. A complete list replaces the stored
+        one, and the difference is kept in ``reference_versions``. Any other list only
+        adds relations. A list older than the stored one from the same origin is ignored.
+        """
+        cited = None if references is None else {short_id(r) for r in references} - {work}
+        complete = cited is not None and (
+            declared == 0 or (bool(cited) and declared in (None, len({short_id(r) for r in references}))))
+        if not self.db.in_transaction:
+            self.db.execute("BEGIN")
+        self.db.execute("SAVEPOINT add_work")
+        try:
+            self._store_work(work, publication_date, cited, complete, origin, data_version)
+        except BaseException:
+            self.db.execute("ROLLBACK TO add_work")
+            self.db.execute("RELEASE add_work")
+            raise
+        self.db.execute("RELEASE add_work")
+
+    def _store_work(self, work, publication_date, cited, complete, origin, data_version):
+        row = self.db.execute("SELECT references_state,origin,data_version FROM works WHERE id=?",
+                              (work,)).fetchone()
+        stale = bool(row and row[1] == origin and row[2] and data_version and data_version < row[2])
+        state = "unknown" if cited is None else "listed"
+        if row is None:
+            self.db.execute("INSERT INTO works VALUES (?,?,?,?,?,?)",
+                            (work, publication_date, state, origin, data_version, utc_now()))
+        elif not stale:
+            self.db.execute(
+                "UPDATE works SET publication_date=coalesce(?,publication_date), "
+                "references_state=CASE WHEN ?='listed' THEN 'listed' ELSE references_state END "
+                "WHERE id=?", (publication_date, state, work))
+        if cited is None or stale:
+            return
+        previous = self.references(work)
+        removed = previous - cited if complete else set()
+        added = cited - previous
+        if row is not None and row[0] == "listed" and complete and (removed or added):
+            self.db.execute("INSERT INTO reference_versions VALUES (?,?,?,?,?,?)",
+                            (work, utc_now(), row[2], data_version,
+                             json.dumps(sorted(removed)), json.dumps(sorted(added))))
+        self.db.executemany("DELETE FROM citations WHERE citing=? AND cited=?",
+                            ((work, r) for r in sorted(removed)))
+        self.db.executemany("INSERT OR IGNORE INTO citations VALUES (?,?)",
+                            ((work, r) for r in sorted(added)))
+        if row is not None and complete and (removed or added):
+            self.db.execute("UPDATE works SET origin=?,data_version=?,retrieved_utc=? WHERE id=?",
+                            (origin, data_version, utc_now(), work))
 
     def import_corpus(self, path, *, origin="openalex_random_sample"):
         """Load reference lists already collected, so they are never requested again."""
@@ -92,7 +144,8 @@ class CitationStore:
                     if declared and not references:
                         references = None
                     self.add_work(work, pub.get("publication_date"), references, origin=origin,
-                                  data_version=record.get("openalex_updated_date") or pub.get("collected_utc"))
+                                  data_version=record.get("openalex_updated_date") or pub.get("collected_utc"),
+                                  declared=declared)
                     count += 1
         finally:
             source.close()
@@ -102,6 +155,19 @@ class CitationStore:
         row = self.db.execute("SELECT publication_date,references_state FROM works WHERE id=?",
                               (work,)).fetchone()
         return None if row is None else {"publication_date": row[0], "references_state": row[1]}
+
+    def reference_check(self, work):
+        """``True``/``False`` if this identifier was already looked up, else ``None``."""
+        try:
+            row = self.db.execute("SELECT found FROM reference_checks WHERE id=?", (work,)).fetchone()
+        except sqlite3.OperationalError:  # read-only store created before this table
+            return None
+        return None if row is None else bool(row[0])
+
+    def record_reference_checks(self, results):
+        with self.db:
+            self.db.executemany("INSERT OR REPLACE INTO reference_checks VALUES (?,?,?)",
+                                ((work, int(found), utc_now()) for work, found in results))
 
     def references(self, work):
         return {row[0] for row in
@@ -135,16 +201,19 @@ class CitationStore:
                               (self.listing_key(targets, date_from, date_to),)).fetchone()
         return None if row is None else {"state": row[0], "expected": row[1], "pages": row[2]}
 
-    def citers(self, client, targets, date_from, date_to):
+    def citers(self, client, targets, date_from, date_to, *, max_pages=None):
         """Distinct works citing any target in the window, or ``None`` if incomplete.
 
-        A budget stop propagates and leaves the listing pending with its cursor.
+        A budget stop propagates and leaves the listing pending with its cursor. So does
+        reaching ``max_pages`` pages in this call, which also returns ``None``.
         """
         targets = sorted(set(targets))
         if not 0 < len(targets) <= MAX_OR_VALUES:
             raise ValueError(f"A listing takes 1 to {MAX_OR_VALUES} targets")
         key = self.listing_key(targets, date_from, date_to)
         row = self.db.execute("SELECT state,cursor,expected FROM listings WHERE key=?", (key,)).fetchone()
+        if self.read_only and (row is None or row[0] != "complete"):
+            raise BudgetStop("listing not stored and the store is read-only")
         if row is None or row[0] == "incomplete":
             with self.db:
                 self.db.execute("DELETE FROM listing_results WHERE key=?", (key,))
@@ -157,8 +226,8 @@ class CitationStore:
             state, cursor, expected = row
         filters = (f"cites:{'|'.join(targets)},from_publication_date:{date_from},"
                    f"to_publication_date:{date_to}")
-        restarted = False
-        while state == "pending":
+        restarted, fetched = False, 0
+        while state == "pending" and (max_pages is None or fetched < max_pages):
             try:
                 page = client.get("works", {"filter": filters, "select": SELECT,
                                             "per_page": PER_PAGE, "cursor": cursor})
@@ -170,6 +239,7 @@ class CitationStore:
                 with self.db:
                     self.db.execute("DELETE FROM listing_results WHERE key=?", (key,))
                 continue
+            fetched += 1
             meta, results = page["meta"], page["results"]
             expected = meta["count"] if expected is None else expected
             cursor = meta.get("next_cursor")

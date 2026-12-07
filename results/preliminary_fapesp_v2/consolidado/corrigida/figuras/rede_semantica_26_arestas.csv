@@ -1,0 +1,53 @@
+a,b,papel
+banach space,cauchy problem,historica
+banach space,fixed point theorem,historica
+banach space,fractional differential equation,historica
+banach space,hilbert space,historica
+banach space,operator,historica
+banach space,space,historica
+banach space,system,historica
+boundary value problem,equation,historica
+boundary value problem,fractional differential equation,historica
+boundary value problem,positive solution,historica
+boundary value problem,sufficient condition,historica
+cauchy problem,partial differential equation,historica
+common fixed point,fixed point,historica
+common fixed point,fixed point result,historica
+common fixed point,fixed point theorem,historica
+differential equation,equation,historica
+differential equation,mathematical model,historica
+differential equation,ordinary differential equation,historica
+differential equation,partial differential equation,historica
+differential equation,system,historica
+distribution,finite group,historica
+distribution,formula,historica
+distribution,paper we study,historica
+equation,paper we study,historica
+finite group,fixed point,historica
+finite group,text,historica
+fixed point,fixed point theorem,historica
+fixed point,metric space,historica
+fixed point,space,historica
+fixed point,sufficient condition,historica
+fixed point result,fixed point theorem,historica
+fixed point theorem,metric space,historica
+formula,function,historica
+formula,graph,historica
+formula,text,historica
+fractional differential equation,positive solution,historica
+function,mathbb,historica
+graph,text,historica
+hilbert space,operator,historica
+mathbb,mathcal,historica
+mathbb,omega,historica
+mathcal,omega,historica
+mathematical model,ordinary differential equation,historica
+omega,text,historica
+ordinary differential equation,partial differential equation,historica
+boundary value problem,hilbert space,garantida
+cauchy problem,mathbb,garantida
+cauchy problem,ordinary differential equation,garantida
+cauchy problem,text,garantida
+operator,space,garantida
+operator,sufficient condition,garantida
+distribution,ordinary differential equation,excluida
