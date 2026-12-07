@@ -1,0 +1,95 @@
+{
+  "run_name": "fapesp_v2_disruption",
+  "run_id": "fd1803c311754e5eae1743f9e7084611",
+  "status": "completed",
+  "seconds_elapsed": 5040.237,
+  "config": {
+    "cut": 2017,
+    "emergence_year": 2018,
+    "horizons_years": [
+      3,
+      5
+    ],
+    "seed": 20261207,
+    "connections_per_field": 100,
+    "run_usd_cap": "0.50",
+    "large_bibliography_pages": 1200,
+    "window": "publication date to publication date + horizon, inclusive",
+    "aggregation": "median over measurable publications (at least one)",
+    "robustness": [
+      "all publications measurable",
+      "incomplete reference records included",
+      "linked reference lines >= 0.9"
+    ],
+    "min_resolved_references": 0.9
+  },
+  "identifiers": {
+    "corpus_sha256": "ae6c2892debfa192a79b354c9850f7f88a78fbf2c17479b1c0471621c87721c1"
+  },
+  "run_utc": "2026-12-07T12:10:53.310889+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "emergent_population": {
+      "31": 1943,
+      "26": 2906,
+      "28": 4527
+    },
+    "cost": {
+      "requests_including_free_quota_checks": 6754,
+      "reserved_usd_upper_bound": "0.3376",
+      "daily_used_usd_before": "0.2696",
+      "daily_used_usd_after": "0.5816",
+      "bytes_downloaded": 558098307
+    },
+    "store": {
+      "works": 258992,
+      "citations": 17520700,
+      "listings": 696,
+      "answers": 1623
+    },
+    "listings_by_state": {
+      "complete": 696
+    },
+    "publication_status": {
+      "not_measurable/no_references": 35,
+      "complete/measured": 211,
+      "incomplete/some_references_unresolved": 33,
+      "not_measurable/references_unresolved": 3,
+      "complete/n_r_pending_large_bibliography": 2,
+      "incomplete/n_r_pending_large_bibliography": 2
+    },
+    "stopped": null,
+    "connections": 300,
+    "audit_eligible_publications": 80,
+    "audits": 24,
+    "audits_agreeing": 24
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "f1189ed0dbc004dc2420245df3dda9e67ab812fd",
+  "code_sha256": "504992f590209e004f54fc36603bb02ba1fb373ce90f8e642849b2cbd9f2b737",
+  "config_sha256": "2a73be9ead6321e478c412a70dfb438c036de5021f3df9828d339889bf215c9f",
+  "artifact_hashes": {
+    "auditoria_nr.csv": "363f4d86b10224b82eebfc7c093314af11e7a02861cc6ec6e8d1e1f8c95a5607",
+    "publicacoes_focais.csv": "6dfe38ec5931543102522cb6c38310641a08f6fe655bc4797f38e8614c333911",
+    "rotulos_conexoes.csv": "e6cf2ae27f821892f70a971bafa5590671bf0c6ff796b4e2c05fc8a9d4112de3",
+    "rotulos_conexoes_bibliografia_vinculada.csv": "3fad5289d3156968cdb29ed8d05a8a2c832cfe147421a40b84c3a6e861a9289f",
+    "rotulos_conexoes_com_incompletos.csv": "5788e710eec98dcaab0750851a65d6f281ca1fd6cd2d9924f76fbd8a615d42ce"
+  },
+  "errors": []
+}

@@ -1,0 +1,80 @@
+{
+  "run_name": "fapesp_v2_sensitivity",
+  "run_id": "6acfbbedca9f46adad2a5b0c5751c776",
+  "status": "completed",
+  "seconds_elapsed": 0.025,
+  "config": {
+    "runs": [
+      [
+        0.25,
+        11,
+        "subset"
+      ],
+      [
+        0.25,
+        12,
+        "subset"
+      ],
+      [
+        0.25,
+        13,
+        "subset"
+      ],
+      [
+        0.5,
+        11,
+        "subset"
+      ],
+      [
+        0.5,
+        12,
+        "subset"
+      ],
+      [
+        0.5,
+        13,
+        "subset"
+      ]
+    ],
+    "fields": [
+      31,
+      26,
+      28
+    ],
+    "cuts": [
+      2017,
+      2019,
+      2021
+    ],
+    "min_concept_docs": 3,
+    "normalization": "corrigida"
+  },
+  "identifiers": {},
+  "run_utc": "2026-12-07T11:48:55.154025+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {},
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "f1189ed0dbc004dc2420245df3dda9e67ab812fd",
+  "code_sha256": "504992f590209e004f54fc36603bb02ba1fb373ce90f8e642849b2cbd9f2b737",
+  "config_sha256": "4abbb29df315d18176d4284d5bad1b270235266771df233ff9a0d0cf389df8bb",
+  "artifact_hashes": {
+    "subconjuntos.csv": "dd3285b60145f903cc785dec6d92ff45d7f2dc892559347879827749b5516e7e"
+  },
+  "errors": []
+}
