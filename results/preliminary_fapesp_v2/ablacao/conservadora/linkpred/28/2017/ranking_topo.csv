@@ -1,0 +1,601 @@
+method,position,a,b,score,label
+common_neighbors,1,alzheimer,huntington disease,91.0,0
+common_neighbors,2,autism spectrum disorder,memory,91.0,0
+common_neighbors,3,alzheimer disease,autism spectrum,87.0,0
+common_neighbors,4,memory,mice,75.0,0
+common_neighbors,5,brain,visual,74.0,0
+common_neighbors,6,alzheimer disease,visual,70.0,1
+common_neighbors,7,memory,response,70.0,0
+common_neighbors,8,patient,spectrum disorder,70.0,0
+common_neighbors,9,autism spectrum,memory,68.0,0
+common_neighbors,10,memory,neuron,67.0,0
+common_neighbors,11,memory,spectrum disorder,67.0,0
+common_neighbors,12,autism spectrum disorder,visual,66.0,0
+common_neighbors,13,brain,motor,66.0,0
+common_neighbors,14,central nervous system,disease,66.0,0
+common_neighbors,15,alzheimer,autism spectrum,63.0,0
+common_neighbors,16,central nervous system,mice,63.0,0
+common_neighbors,17,adult,alzheimer disease,62.0,0
+common_neighbors,18,spatial,visual,61.0,0
+common_neighbors,19,alzheimer disease,hearing loss,60.0,0
+common_neighbors,20,autism spectrum disorder,disease,57.0,0
+common_neighbors,21,brain,functional connectivity,57.0,0
+common_neighbors,22,expression,memory,57.0,0
+common_neighbors,23,alzheimer,visual,56.0,1
+common_neighbors,24,mice,patient,56.0,0
+common_neighbors,25,autism spectrum disorder,task,55.0,0
+common_neighbors,26,alzheimer disease,stroke,54.0,1
+common_neighbors,27,brain,parkinson disease,54.0,0
+common_neighbors,28,alzheimer disease,child,53.0,0
+common_neighbors,29,alzheimer disease,working memory,53.0,0
+common_neighbors,30,learning,processing,53.0,0
+common_neighbors,31,spectrum disorder,visual,53.0,0
+common_neighbors,32,autism spectrum,visual,52.0,0
+common_neighbors,33,brain,task,52.0,1
+common_neighbors,34,cognitive,sleep,52.0,0
+common_neighbors,35,neuron,rat,52.0,1
+common_neighbors,36,autism,memory,51.0,0
+common_neighbors,37,brain,working memory,51.0,0
+common_neighbors,38,disease,nervous system,51.0,0
+common_neighbors,39,motor,visual,51.0,1
+common_neighbors,40,neuron,patient,50.0,0
+common_neighbors,41,adult,brain,49.0,0
+common_neighbors,42,alzheimer,hearing loss,49.0,0
+common_neighbors,43,autism,social,49.0,0
+common_neighbors,44,functional connectivity,memory,49.0,0
+common_neighbors,45,alzheimer,child,48.0,0
+common_neighbors,46,alzheimer,huntington,48.0,0
+common_neighbors,47,alzheimer disease,social,48.0,1
+common_neighbors,48,attention,brain,48.0,0
+common_neighbors,49,autism spectrum disorder,processing,48.0,1
+common_neighbors,50,disease,receptor,48.0,0
+common_neighbors,51,learning,patient,48.0,0
+common_neighbors,52,alzheimer,sleep,47.0,1
+common_neighbors,53,alzheimer s disease,huntington disease,47.0,0
+common_neighbors,54,background and purpose,brain,47.0,0
+common_neighbors,55,brain,experiment,47.0,0
+common_neighbors,56,brain,face,47.0,0
+common_neighbors,57,learning,mice,47.0,0
+common_neighbors,58,memory,stimuli,47.0,1
+common_neighbors,59,previous study,visual,47.0,0
+common_neighbors,60,activity,alzheimer disease,46.0,1
+common_neighbors,61,activity,memory,46.0,0
+common_neighbors,62,alzheimer,learning,46.0,0
+common_neighbors,63,alzheimer disease,autism,46.0,0
+common_neighbors,64,alzheimer disease,neural,46.0,0
+common_neighbors,65,central nervous system,memory,46.0,1
+common_neighbors,66,disorder,memory,46.0,0
+common_neighbors,67,eeg,patient,46.0,0
+common_neighbors,68,objective to investigate,patient,46.0,0
+common_neighbors,69,autism spectrum disorder,rat,45.0,0
+common_neighbors,70,autism spectrum disorder,stress,45.0,0
+common_neighbors,71,disease,disorder,45.0,0
+common_neighbors,72,disease,level,45.0,1
+common_neighbors,73,disease,spectrum disorder,45.0,0
+common_neighbors,74,memory,receptor,45.0,0
+common_neighbors,75,memory,transcranial magnetic stimulation,45.0,0
+common_neighbors,76,mice,neurodegenerative disease,45.0,1
+common_neighbors,77,neurodegenerative disease,patient,45.0,0
+common_neighbors,78,alzheimer s disease,memory,44.0,0
+common_neighbors,79,memory,motion,44.0,0
+common_neighbors,80,target,working memory,44.0,0
+common_neighbors,81,alzheimer disease,stimulation,43.0,0
+common_neighbors,82,autism spectrum,disease,43.0,0
+common_neighbors,83,autism spectrum disorder,prefrontal cortex,43.0,0
+common_neighbors,84,cognitive,disorder,43.0,0
+common_neighbors,85,disease,response,43.0,0
+common_neighbors,86,face,target,43.0,0
+common_neighbors,87,learning,performance,43.0,0
+common_neighbors,88,response,working memory,43.0,0
+common_neighbors,89,sleep,spectrum disorder,43.0,1
+common_neighbors,90,attention,cognitive,42.0,1
+common_neighbors,91,child,response,42.0,1
+common_neighbors,92,disease,melatonin,42.0,0
+common_neighbors,93,spectrum disorder,task,42.0,0
+common_neighbors,94,alzheimer,autism,41.0,0
+common_neighbors,95,alzheimer s disease,nervous system,41.0,0
+common_neighbors,96,autism spectrum disorder,response,41.0,1
+common_neighbors,97,cell,neurodegenerative disorder,41.0,0
+common_neighbors,98,central nervous system,learning,41.0,0
+common_neighbors,99,control,learning,41.0,0
+common_neighbors,100,learning,perception,41.0,0
+jaccard,1,idiopathic sensorineural hearing,oxygen therapy,0.22580645161290322,0
+jaccard,2,depression rating scale,prospective cohort study,0.2222222222222222,0
+jaccard,3,hamilton depression rating,prospective cohort study,0.2222222222222222,0
+jaccard,4,cag repeat size,mjd,0.21739130434782608,0
+jaccard,5,american psychiatric,diagnosis of autism,0.21212121212121213,0
+jaccard,6,diagnosis of autism,psychiatric association,0.21212121212121213,0
+jaccard,7,cag repeat size,dominant neurodegenerative disease,0.2037037037037037,0
+jaccard,8,evidence based practice,prospective cohort study,0.2,0
+jaccard,9,elderly population,horizontal canal,0.1951219512195122,0
+jaccard,10,canal,superior canal,0.1891891891891892,0
+jaccard,11,canal,superior canal dehiscence,0.1891891891891892,0
+jaccard,12,american psychiatric,asperger s syndrome,0.18604651162790697,0
+jaccard,13,asperger s syndrome,psychiatric association,0.18604651162790697,0
+jaccard,14,oxygen therapy,sensorineural,0.18604651162790697,0
+jaccard,15,american psychiatric association,diagnosis of autism,0.18181818181818182,0
+jaccard,16,frequency repetitive,high frequency repetitive transcranial,0.18181818181818182,0
+jaccard,17,mobile phone,oxygen therapy,0.18181818181818182,0
+jaccard,18,cag repeat size,repeat,0.18032786885245902,0
+jaccard,19,amnestic mild,resting state brain,0.1794871794871795,0
+jaccard,20,resting state brain,subjective cognitive,0.1794871794871795,0
+jaccard,21,behavior disorder,movement sleep,0.17777777777777778,0
+jaccard,22,resting state fmri bold,state functional magnetic,0.175,0
+jaccard,23,cag repeat size,repeat expansion,0.17391304347826086,0
+jaccard,24,protein expression,reperfusion,0.17391304347826086,0
+jaccard,25,complex neurodevelopmental disorder,spectrum disorder diagnosis,0.17142857142857143,0
+jaccard,26,horizontal canal,posterior canal benign,0.17142857142857143,0
+jaccard,27,dominantly inherited alzheimer,mutation carrier,0.16981132075471697,0
+jaccard,28,cag repeat size,expanded cag,0.16923076923076924,0
+jaccard,29,anxiety rating scale,complex neurodevelopmental disorder,0.16666666666666666,0
+jaccard,30,anxiety rating scale,spectrum disorder diagnosis,0.16666666666666666,0
+jaccard,31,attention deficit hyperactivity disorder,years of life,0.16666666666666666,0
+jaccard,32,depression rating scale,high frequency repetitive transcranial,0.16666666666666666,0
+jaccard,33,depression rating scale,prospective cohort,0.16666666666666666,0
+jaccard,34,exposure therapy,spectrum disorder diagnosis,0.16666666666666666,0
+jaccard,35,frequency repetitive transcranial,high frequency repetitive transcranial,0.16666666666666666,0
+jaccard,36,hamilton depression rating,high frequency repetitive transcranial,0.16666666666666666,0
+jaccard,37,hamilton depression rating,prospective cohort,0.16666666666666666,0
+jaccard,38,high frequency repetitive transcranial,prospective cohort study,0.16666666666666666,0
+jaccard,39,idiopathic sudden,oxygen therapy,0.16666666666666666,0
+jaccard,40,pivotal response,spectrum disorder diagnosis,0.16666666666666666,0
+jaccard,41,pivotal response treatment,spectrum disorder diagnosis,0.16666666666666666,0
+jaccard,42,complex neurodevelopmental disorder,restricted interest,0.16279069767441862,0
+jaccard,43,etiology of autism,paper discuss,0.16279069767441862,0
+jaccard,44,randomized control,serum level,0.16279069767441862,0
+jaccard,45,semicircular,superior canal,0.16279069767441862,0
+jaccard,46,semicircular,superior canal dehiscence,0.16279069767441862,0
+jaccard,47,anxiety rating scale,pivotal response,0.16216216216216217,0
+jaccard,48,anxiety rating scale,pivotal response treatment,0.16216216216216217,0
+jaccard,49,exposure therapy,pivotal response,0.16216216216216217,0
+jaccard,50,exposure therapy,pivotal response treatment,0.16216216216216217,0
+jaccard,51,negativity,stable,0.1590909090909091,0
+jaccard,52,dmn functional connectivity,prodromal alzheimer,0.15789473684210525,0
+jaccard,53,elderly population,posterior canal benign,0.15789473684210525,0
+jaccard,54,evidence based practice,high school student,0.15789473684210525,0
+jaccard,55,objects of interest,saccadic suppression,0.15789473684210525,0
+jaccard,56,spectrum disorder diagnosis,speech and language,0.15789473684210525,0
+jaccard,57,dominant neurodegenerative disease,mjd,0.1568627450980392,0
+jaccard,58,attention deficit hyperactivity disorder,spectrum disorder diagnosis,0.15625,0
+jaccard,59,early identification,spectrum disorder diagnosis,0.15625,0
+jaccard,60,anxiety rating scale,attention deficit hyperactivity disorder,0.15384615384615385,0
+jaccard,61,attention deficit hyperactivity disorder,exposure therapy,0.15384615384615385,0
+jaccard,62,early identification,sensory feature,0.15384615384615385,0
+jaccard,63,horizontal canal,posterior canal bppv,0.15384615384615385,0
+jaccard,64,social and communication,spectrum disorder diagnosis,0.15384615384615385,0
+jaccard,65,usher syndrome,video head,0.15217391304347827,0
+jaccard,66,attention deficit hyperactivity disorder,pivotal response,0.15151515151515152,0
+jaccard,67,attention deficit hyperactivity disorder,pivotal response treatment,0.15151515151515152,0
+jaccard,68,autism treatment evaluation,children aged,0.1509433962264151,0
+jaccard,69,acoustic trauma,video head,0.15,0
+jaccard,70,cag repeat length,repeat expansion,0.15,0
+jaccard,71,complex neurodevelopmental disorder,years of life,0.15,0
+jaccard,72,horizontal semicircular canal,superior semicircular,0.15,0
+jaccard,73,intervention program,years of life,0.15,0
+jaccard,74,amnestic mild cognitive,resting state brain,0.14893617021276595,0
+jaccard,75,cag repeat length,cag repeat size,0.14893617021276595,0
+jaccard,76,diagnosed with autism,spectrum disorder diagnosis,0.14893617021276595,0
+jaccard,77,evidence based practice,prospective cohort,0.14893617021276595,0
+jaccard,78,mobile phone,sensorineural,0.14893617021276595,0
+jaccard,79,asd child,speech and language,0.14814814814814814,0
+jaccard,80,million people worldwide,type of dementia,0.14814814814814814,0
+jaccard,81,spectrum disorder diagnosis,years of life,0.14705882352941177,0
+jaccard,82,age at onset,cag repeat length,0.14634146341463414,0
+jaccard,83,age at onset,repeat expansion,0.14634146341463414,0
+jaccard,84,asian population,attention deficit hyperactivity disorder,0.14634146341463414,0
+jaccard,85,depression rating scale,magnetic field,0.14634146341463414,0
+jaccard,86,hamilton depression rating,magnetic field,0.14634146341463414,0
+jaccard,87,insulin receptor,risk of alzheimer,0.14634146341463414,0
+jaccard,88,magnetic field,prospective cohort study,0.14634146341463414,0
+jaccard,89,preschool,simons simplex collection,0.14583333333333334,0
+jaccard,90,reperfusion,rho kinase,0.14583333333333334,0
+jaccard,91,american psychiatric association,asperger s syndrome,0.14545454545454545,0
+jaccard,92,elderly population,posterior canal bppv,0.14285714285714285,0
+jaccard,93,etiology of autism,spectrum disorder diagnosis,0.14285714285714285,0
+jaccard,94,oxygen therapy,ssnhl,0.14285714285714285,0
+jaccard,95,pivotal response,simons simplex collection,0.14285714285714285,0
+jaccard,96,pivotal response,years of life,0.14285714285714285,0
+jaccard,97,pivotal response treatment,simons simplex collection,0.14285714285714285,0
+jaccard,98,pivotal response treatment,years of life,0.14285714285714285,0
+jaccard,99,randomized control trial,serum level,0.14285714285714285,0
+jaccard,100,resting state fmri bold,state fmri,0.14285714285714285,0
+adamic_adar,1,alzheimer,huntington disease,20.5233696099,0
+adamic_adar,2,alzheimer disease,autism spectrum,18.2046757179,0
+adamic_adar,3,autism spectrum disorder,memory,17.73076674,0
+adamic_adar,4,memory,mice,13.89852323,0
+adamic_adar,5,alzheimer disease,visual,13.7301223797,1
+adamic_adar,6,autism spectrum,memory,13.5412784198,0
+adamic_adar,7,central nervous system,disease,13.456006664,0
+adamic_adar,8,patient,spectrum disorder,13.3107406121,0
+adamic_adar,9,brain,visual,13.2959210435,0
+adamic_adar,10,alzheimer,autism spectrum,13.0356793914,0
+adamic_adar,11,memory,neuron,13.0284822892,0
+adamic_adar,12,memory,spectrum disorder,12.9468177692,0
+adamic_adar,13,memory,response,12.9346995522,0
+adamic_adar,14,alzheimer disease,hearing loss,12.6440411364,0
+adamic_adar,15,autism spectrum disorder,visual,12.4312535652,0
+adamic_adar,16,adult,alzheimer disease,12.1117710985,0
+adamic_adar,17,central nervous system,mice,11.7594359224,0
+adamic_adar,18,brain,motor,11.7345889552,0
+adamic_adar,19,spatial,visual,11.6641357514,0
+adamic_adar,20,autism spectrum disorder,disease,11.6565164712,0
+adamic_adar,21,alzheimer disease,stroke,10.8811122033,1
+adamic_adar,22,autism spectrum disorder,task,10.7588327134,0
+adamic_adar,23,brain,functional connectivity,10.7556534328,0
+adamic_adar,24,alzheimer,visual,10.562072607,1
+adamic_adar,25,expression,memory,10.3503604069,0
+adamic_adar,26,autism,social,10.2563719344,0
+adamic_adar,27,brain,parkinson disease,10.2488161939,0
+adamic_adar,28,alzheimer,hearing loss,10.2252262269,0
+adamic_adar,29,alzheimer disease,child,10.1515220555,0
+adamic_adar,30,learning,processing,10.0638105006,0
+adamic_adar,31,alzheimer,huntington,10.0553295754,0
+adamic_adar,32,alzheimer s disease,huntington disease,10.0321421591,0
+adamic_adar,33,autism,memory,9.917137788,0
+adamic_adar,34,spectrum disorder,visual,9.9079889631,0
+adamic_adar,35,autism spectrum,visual,9.8893878642,0
+adamic_adar,36,mice,patient,9.7818542245,0
+adamic_adar,37,disease,receptor,9.7794898684,0
+adamic_adar,38,neuron,rat,9.7418275835,1
+adamic_adar,39,disease,nervous system,9.7259186038,0
+adamic_adar,40,brain,task,9.6714508346,1
+adamic_adar,41,alzheimer disease,working memory,9.6639460226,0
+adamic_adar,42,alzheimer disease,autism,9.5174201879,0
+adamic_adar,43,functional connectivity,memory,9.5026557002,0
+adamic_adar,44,neuron,patient,9.4972147453,0
+adamic_adar,45,autism spectrum disorder,processing,9.1204718104,1
+adamic_adar,46,brain,working memory,9.0443753352,0
+adamic_adar,47,central nervous system,memory,9.0371952446,1
+adamic_adar,48,adult,brain,9.0343443704,0
+adamic_adar,49,memory,stimuli,8.9814194257,1
+adamic_adar,50,disease,spectrum disorder,8.960623186,0
+adamic_adar,51,motor,visual,8.9498439949,1
+adamic_adar,52,alzheimer,child,8.9415832952,0
+adamic_adar,53,activity,memory,8.9372464594,0
+adamic_adar,54,cognitive,sleep,8.9243524852,0
+adamic_adar,55,alzheimer disease,social,8.8985576107,1
+adamic_adar,56,autism spectrum,disease,8.866449675,0
+adamic_adar,57,alzheimer disease,neural,8.7546991532,0
+adamic_adar,58,disease,disorder,8.7430355449,0
+adamic_adar,59,alzheimer,sleep,8.7119239876,1
+adamic_adar,60,attention,brain,8.7058936556,0
+adamic_adar,61,objective to investigate,patient,8.6900319834,0
+adamic_adar,62,brain,face,8.6872217565,0
+adamic_adar,63,background and purpose,brain,8.6508911234,0
+adamic_adar,64,learning,mice,8.6351101044,0
+adamic_adar,65,alzheimer,autism,8.5880294452,0
+adamic_adar,66,disorder,memory,8.5445268915,0
+adamic_adar,67,activity,alzheimer disease,8.5224029918,1
+adamic_adar,68,previous study,visual,8.4717453451,0
+adamic_adar,69,central nervous system,learning,8.4624804896,0
+adamic_adar,70,alzheimer disease,leptin,8.4564624641,0
+adamic_adar,71,autism spectrum disorder,rat,8.4264542923,0
+adamic_adar,72,autism spectrum disorder,stress,8.4211642179,0
+adamic_adar,73,memory,receptor,8.4088926146,0
+adamic_adar,74,brain,experiment,8.3723187569,0
+adamic_adar,75,alzheimer s disease,memory,8.3428199294,0
+adamic_adar,76,spectrum disorder,task,8.3375627568,0
+adamic_adar,77,alzheimer,learning,8.3199135679,0
+adamic_adar,78,eeg,patient,8.310003649,0
+adamic_adar,79,learning,patient,8.2993646159,0
+adamic_adar,80,neurodegenerative disease,patient,8.2990805074,0
+adamic_adar,81,face,target,8.2572657431,0
+adamic_adar,82,target,working memory,8.2544626739,0
+adamic_adar,83,learning,performance,8.2007863823,0
+adamic_adar,84,memory,motion,8.1935262998,0
+adamic_adar,85,sleep,spectrum disorder,8.1858942436,1
+adamic_adar,86,alzheimer disease,circadian,8.1622213389,0
+adamic_adar,87,disease,level,8.1503237586,1
+adamic_adar,88,memory,transcranial magnetic stimulation,8.1300206858,0
+adamic_adar,89,mice,neurodegenerative disease,8.0821108036,1
+adamic_adar,90,response,working memory,8.0401485424,0
+adamic_adar,91,autism spectrum,task,8.0227896268,0
+adamic_adar,92,disorder,sleep,8.0146083524,0
+adamic_adar,93,autism spectrum disorder,prefrontal cortex,7.9640509323,0
+adamic_adar,94,cell,neurodegenerative disorder,7.8446392808,0
+adamic_adar,95,attentional,memory,7.8028090117,1
+adamic_adar,96,autism spectrum,sleep,7.7827789186,1
+adamic_adar,97,mice,social,7.7785621924,0
+adamic_adar,98,disease,melatonin,7.7780063438,0
+adamic_adar,99,alzheimer disease,functional magnetic resonance,7.7303796304,0
+adamic_adar,100,disease,response,7.7251581836,0
+resource_allocation,1,alzheimer,huntington disease,1.4835940233,0
+resource_allocation,2,alzheimer disease,autism spectrum,1.0660947896,0
+resource_allocation,3,autism spectrum disorder,memory,0.7855900391,0
+resource_allocation,4,central nervous system,disease,0.737557019,0
+resource_allocation,5,alzheimer,autism spectrum,0.7257993208,0
+resource_allocation,6,alzheimer disease,hearing loss,0.6918246103,0
+resource_allocation,7,autism spectrum disorder,disease,0.6859478831,0
+resource_allocation,8,autism spectrum,memory,0.6508571906,0
+resource_allocation,9,alzheimer disease,visual,0.6382355642,1
+resource_allocation,10,alzheimer s disease,huntington disease,0.6314106123,0
+resource_allocation,11,memory,neuron,0.6136226991,0
+resource_allocation,12,patient,spectrum disorder,0.604623509,0
+resource_allocation,13,autism,social,0.5915615897,0
+resource_allocation,14,alzheimer,huntington,0.5857693544,0
+resource_allocation,15,memory,spectrum disorder,0.5688671743,0
+resource_allocation,16,huntington disease,spinocerebellar ataxia,0.5681715513,0
+resource_allocation,17,alzheimer disease,autism,0.5668554742,0
+resource_allocation,18,alzheimer,hearing loss,0.5611760771,0
+resource_allocation,19,adult,alzheimer disease,0.5538175975,0
+resource_allocation,20,alzheimer disease,stroke,0.5495532379,1
+resource_allocation,21,alzheimer,autism,0.5417485071,0
+resource_allocation,22,autism spectrum,disease,0.5246489913,0
+resource_allocation,23,disease,receptor,0.5124496179,0
+resource_allocation,24,central nervous system,learning,0.5063573326,0
+resource_allocation,25,autism spectrum disorder,task,0.4884099307,0
+resource_allocation,26,neurodegenerative disease,neurofibrillary tangle,0.4834641956,0
+resource_allocation,27,memory,response,0.4832403145,0
+resource_allocation,28,disease,spectrum disorder,0.481378974,0
+resource_allocation,29,memory,mice,0.479926485,0
+resource_allocation,30,autism spectrum,people,0.4794910378,1
+resource_allocation,31,clinical feature,hearing loss,0.4749254715,0
+resource_allocation,32,spatial,visual,0.4695135325,0
+resource_allocation,33,parkinson disease,tau,0.4624272714,1
+resource_allocation,34,central nervous system,mice,0.4600973872,0
+resource_allocation,35,alzheimer disease,leptin,0.457422148,0
+resource_allocation,36,autism spectrum disorder,visual,0.4537480831,0
+resource_allocation,37,brain,functional connectivity,0.4504767476,0
+resource_allocation,38,neurological disease,system,0.4501237965,0
+resource_allocation,39,alzheimer disease,circadian,0.4431929855,0
+resource_allocation,40,nervous,neurological disease,0.4423650773,0
+resource_allocation,41,disorder,sleep,0.441253327,0
+resource_allocation,42,experiment,search,0.4369849122,0
+resource_allocation,43,parkinson disease,spinocerebellar ataxia,0.4358163604,0
+resource_allocation,44,functional connectivity,memory,0.4352555648,0
+resource_allocation,45,autism,memory,0.4348181324,0
+resource_allocation,46,autism spectrum disorder,level,0.4328407283,0
+resource_allocation,47,brain,parkinson disease,0.4296507136,0
+resource_allocation,48,alzheimer disease,child,0.4292670357,0
+resource_allocation,49,brain,motor,0.4240906312,0
+resource_allocation,50,patient,transient receptor potential,0.4230882684,0
+resource_allocation,51,previous study,spatial,0.4221254812,0
+resource_allocation,52,autism spectrum disorder,huntington disease,0.4213825182,0
+resource_allocation,53,huntington disease,parkinson,0.420407203,0
+resource_allocation,54,central nervous system,memory,0.4199866442,1
+resource_allocation,55,autism spectrum,huntington disease,0.4172580447,0
+resource_allocation,56,neuron,patient,0.4152981839,0
+resource_allocation,57,disease,nervous system,0.4146957759,0
+resource_allocation,58,gaze,visual,0.4128695743,0
+resource_allocation,59,alzheimer disease,spinocerebellar ataxia,0.4113679769,0
+resource_allocation,60,alzheimer,visual,0.4098612144,1
+resource_allocation,61,face processing,face recognition,0.4093858349,0
+resource_allocation,62,connectivity,resting state,0.4093700529,1
+resource_allocation,63,eye movement,motion,0.4044654536,1
+resource_allocation,64,patient,symptom,0.4040102017,0
+resource_allocation,65,perceived,visual,0.404008998,0
+resource_allocation,66,spectrum disorder,task,0.4035746615,0
+resource_allocation,67,autism spectrum,task,0.403166524,0
+resource_allocation,68,american academy,hearing loss,0.4031117924,0
+resource_allocation,69,learning,performance,0.3970238581,0
+resource_allocation,70,adult,brain,0.3958124192,0
+resource_allocation,71,alzheimer disease,growth factor,0.3917424414,0
+resource_allocation,72,alzheimer disease,hearing,0.3888423549,0
+resource_allocation,73,memory,stimuli,0.3871966453,1
+resource_allocation,74,learning,processing,0.3862405149,0
+resource_allocation,75,learning,mice,0.3859365612,0
+resource_allocation,76,patient,people worldwide,0.3814236302,0
+resource_allocation,77,brain,important role,0.3808626839,0
+resource_allocation,78,brain,neurodegenerative disorder,0.3808294154,0
+resource_allocation,79,huntington disease,spectrum disorder,0.3806991876,0
+resource_allocation,80,sleep,spectrum disorder,0.3787378821,1
+resource_allocation,81,neurodegenerative disorder,spinocerebellar ataxia,0.3786202361,0
+resource_allocation,82,patient,vestibular evoked myogenic,0.3775772745,1
+resource_allocation,83,brain,visual,0.3775537755,0
+resource_allocation,84,autism spectrum disorder,processing,0.3764971858,1
+resource_allocation,85,alzheimer disease,hippocampus,0.3760799977,0
+resource_allocation,86,face,social,0.3760672678,0
+resource_allocation,87,neuron,rat,0.3736398775,1
+resource_allocation,88,autism spectrum disorder,facial,0.3727607325,0
+resource_allocation,89,brain,functional mri,0.3708026175,0
+resource_allocation,90,disease,disorder,0.3685955995,0
+resource_allocation,91,autism spectrum disorder,serotonin,0.3665065771,0
+resource_allocation,92,gene expression,mice,0.3659177109,0
+resource_allocation,93,magnetic resonance imaging,visual,0.3656526628,0
+resource_allocation,94,objective to investigate,patient,0.365431273,0
+resource_allocation,95,learning,nervous system,0.3648807825,0
+resource_allocation,96,activity,memory,0.3633928954,0
+resource_allocation,97,millions of people,patient,0.362195806,0
+resource_allocation,98,alzheimer disease,neural,0.3614870209,0
+resource_allocation,99,autism spectrum,sleep,0.3611644098,1
+resource_allocation,100,alzheimer disease,functional magnetic resonance,0.3610507222,0
+preferential_attachment,1,alzheimer disease,autism spectrum,13507644.0,0
+preferential_attachment,2,alzheimer disease,visual,9651676.0,1
+preferential_attachment,3,alzheimer disease,hearing loss,7206428.0,0
+preferential_attachment,4,autism spectrum disorder,memory,6165240.0,0
+preferential_attachment,5,alzheimer disease,autism,5396004.0,0
+preferential_attachment,6,alzheimer,autism spectrum,5388810.0,0
+preferential_attachment,7,alzheimer disease,child,5384248.0,0
+preferential_attachment,8,autism spectrum disorder,visual,5081990.0,0
+preferential_attachment,9,alzheimer disease,face,5043324.0,0
+preferential_attachment,10,alzheimer disease,working memory,4966910.0,0
+preferential_attachment,11,autism spectrum,memory,4577616.0,0
+preferential_attachment,12,autism spectrum disorder,cell,4534175.0,0
+preferential_attachment,13,alzheimer disease,brain computer interface,4508426.0,0
+preferential_attachment,14,autism spectrum disorder,disease,4472275.0,0
+preferential_attachment,15,memory,spectrum disorder,4418256.0,0
+preferential_attachment,16,alzheimer disease,social,4396744.0,1
+preferential_attachment,17,alzheimer disease,attention,4161624.0,0
+preferential_attachment,18,autism spectrum disorder,neuron,4159680.0,0
+preferential_attachment,19,alzheimer disease,task,4155746.0,0
+preferential_attachment,20,alzheimer disease,object,4026430.0,0
+preferential_attachment,21,alzheimer disease,experiment,4020552.0,0
+preferential_attachment,22,alzheimer,visual,3850490.0,1
+preferential_attachment,23,alzheimer disease,hearing,3791310.0,0
+preferential_attachment,24,autism spectrum,visual,3773316.0,0
+preferential_attachment,25,spectrum disorder,visual,3641956.0,0
+preferential_attachment,26,activity,alzheimer disease,3620848.0,1
+preferential_attachment,27,alzheimer disease,processing,3591458.0,0
+preferential_attachment,28,alzheimer disease,perception,3438630.0,0
+preferential_attachment,29,alzheimer disease,control,3379850.0,1
+preferential_attachment,30,autism spectrum,cell,3366570.0,0
+preferential_attachment,31,autism spectrum,disease,3320610.0,0
+preferential_attachment,32,autism spectrum disorder,huntington disease,3289985.0,0
+preferential_attachment,33,alzheimer disease,functional magnetic resonance,3250534.0,0
+preferential_attachment,34,cell,spectrum disorder,3249370.0,0
+preferential_attachment,35,alzheimer disease,neural,3221144.0,0
+preferential_attachment,36,disease,spectrum disorder,3205010.0,0
+preferential_attachment,37,central nervous system,memory,3103536.0,1
+preferential_attachment,38,autism spectrum,neuron,3088512.0,0
+preferential_attachment,39,alzheimer disease,visual cortex,3068316.0,0
+preferential_attachment,40,brain,visual,3065614.0,0
+preferential_attachment,41,adult,alzheimer disease,3056560.0,0
+preferential_attachment,42,alzheimer disease,sensorineural hearing loss,3033048.0,0
+preferential_attachment,43,alzheimer disease,motion,3003658.0,0
+preferential_attachment,44,alzheimer disease,nerve,2991902.0,0
+preferential_attachment,45,neuron,spectrum disorder,2980992.0,0
+preferential_attachment,46,alzheimer disease,circadian,2968390.0,0
+preferential_attachment,47,alzheimer disease,language,2962512.0,0
+preferential_attachment,48,patient,spectrum disorder,2927760.0,0
+preferential_attachment,49,alzheimer disease,eye movement,2921366.0,0
+preferential_attachment,50,alzheimer,hearing loss,2874970.0,0
+preferential_attachment,51,alzheimer s disease,autism spectrum disorder,2828830.0,0
+preferential_attachment,52,alzheimer disease,movement,2680368.0,0
+preferential_attachment,53,memory,neuron,2677248.0,0
+preferential_attachment,54,alzheimer disease,target,2639222.0,0
+preferential_attachment,55,autism spectrum,eeg,2633508.0,0
+preferential_attachment,56,alzheimer disease,moral,2568686.0,0
+preferential_attachment,57,central nervous system,visual,2558236.0,1
+preferential_attachment,58,alzheimer disease,transient receptor potential,2551052.0,0
+preferential_attachment,59,alzheimer disease,human brain,2539296.0,0
+preferential_attachment,60,autism spectrum disorder,stress,2525520.0,0
+preferential_attachment,61,alzheimer,learning,2513840.0,0
+preferential_attachment,62,alzheimer disease,music,2504028.0,0
+preferential_attachment,63,alzheimer,huntington disease,2492735.0,0
+preferential_attachment,64,autism spectrum disorder,response,2463620.0,1
+preferential_attachment,65,autism spectrum,huntington disease,2442774.0,0
+preferential_attachment,66,hearing loss,memory,2442192.0,0
+preferential_attachment,67,alzheimer disease,tinnitus,2427614.0,0
+preferential_attachment,68,autism spectrum disorder,brain computer interface,2373865.0,0
+preferential_attachment,69,alzheimer disease,stimulation,2368834.0,0
+preferential_attachment,70,alzheimer disease,circadian rhythm,2362956.0,0
+preferential_attachment,71,autism spectrum disorder,rat,2358390.0,0
+preferential_attachment,72,huntington disease,spectrum disorder,2357734.0,0
+preferential_attachment,73,alzheimer disease,eye,2333566.0,0
+preferential_attachment,74,alzheimer disease,event related potential,2321810.0,0
+preferential_attachment,75,alzheimer disease,perceptual,2315932.0,0
+preferential_attachment,76,alzheimer,sleep,2314515.0,1
+preferential_attachment,77,alzheimer disease,children with autism,2310054.0,0
+preferential_attachment,78,brain,hearing loss,2288942.0,0
+preferential_attachment,79,alzheimer disease,drosophila,2286542.0,0
+preferential_attachment,80,autism spectrum,sleep,2268126.0,1
+preferential_attachment,81,central nervous system,disease,2251310.0,0
+preferential_attachment,82,autism spectrum disorder,receptor,2219115.0,0
+preferential_attachment,83,alzheimer disease,light,2216006.0,0
+preferential_attachment,84,alzheimer disease,behavior,2198372.0,0
+preferential_attachment,85,alzheimer disease,drosophila melanogaster,2192494.0,0
+preferential_attachment,86,sleep,spectrum disorder,2189166.0,1
+preferential_attachment,87,autism spectrum disorder,task,2188165.0,0
+preferential_attachment,88,nervous system,visual,2175650.0,1
+preferential_attachment,89,alzheimer disease,stimuli,2168982.0,0
+preferential_attachment,90,memory,mice,2161320.0,0
+preferential_attachment,91,alzheimer,autism,2152710.0,0
+preferential_attachment,92,alzheimer,child,2148020.0,0
+preferential_attachment,93,autism spectrum disorder,object,2120075.0,0
+preferential_attachment,94,huntington disease,memory,2117496.0,0
+preferential_attachment,95,alzheimer s disease,autism spectrum,2100372.0,0
+preferential_attachment,96,autism spectrum disorder,prefrontal cortex,2092220.0,0
+preferential_attachment,97,alzheimer disease,cortex,2086690.0,0
+preferential_attachment,98,autism spectrum disorder,parkinson disease,2070555.0,0
+preferential_attachment,99,alzheimer disease,vestibular,2063178.0,1
+preferential_attachment,100,alzheimer disease,facial,2051422.0,0
+popularity,1,alzheimer disease,autism spectrum,425034.0,0
+popularity,2,alzheimer disease,visual,221314.0,1
+popularity,3,alzheimer disease,hearing loss,187978.0,0
+popularity,4,alzheimer,autism spectrum,177174.0,0
+popularity,5,autism spectrum disorder,memory,169065.0,0
+popularity,6,alzheimer disease,autism,150938.0,0
+popularity,7,autism spectrum disorder,visual,139815.0,0
+popularity,8,autism spectrum disorder,disease,135720.0,0
+popularity,9,autism spectrum,memory,132651.0,0
+popularity,10,alzheimer disease,child,129640.0,0
+popularity,11,memory,spectrum disorder,128605.0,0
+popularity,12,autism spectrum disorder,cell,118755.0,0
+popularity,13,alzheimer disease,face,118528.0,0
+popularity,14,alzheimer disease,working memory,116676.0,0
+popularity,15,autism spectrum,visual,109701.0,0
+popularity,16,autism spectrum,disease,106488.0,0
+popularity,17,spectrum disorder,visual,106355.0,0
+popularity,18,alzheimer disease,brain computer interface,103712.0,0
+popularity,19,disease,spectrum disorder,103240.0,0
+popularity,20,autism spectrum disorder,neuron,100035.0,0
+popularity,21,alzheimer disease,hearing,96304.0,0
+popularity,22,autism spectrum,cell,93177.0,0
+popularity,23,autism spectrum disorder,huntington disease,93015.0,0
+popularity,24,alzheimer,visual,92254.0,1
+popularity,25,alzheimer disease,social,91674.0,1
+popularity,26,cell,spectrum disorder,90335.0,0
+popularity,27,alzheimer disease,attention,88896.0,0
+popularity,28,alzheimer disease,sensorineural hearing loss,88896.0,0
+popularity,29,alzheimer disease,object,85192.0,0
+popularity,30,alzheimer disease,task,85192.0,0
+popularity,31,patient,spectrum disorder,83660.0,0
+popularity,32,alzheimer disease,experiment,82414.0,0
+popularity,33,alzheimer disease,functional magnetic resonance,82414.0,0
+popularity,34,autism spectrum,neuron,78489.0,0
+popularity,35,alzheimer,hearing loss,78358.0,0
+popularity,36,alzheimer s disease,autism spectrum disorder,77805.0,0
+popularity,37,alzheimer disease,nerve,76858.0,0
+popularity,38,neuron,spectrum disorder,76095.0,0
+popularity,39,alzheimer disease,processing,74080.0,0
+popularity,40,autism spectrum,huntington disease,72981.0,0
+popularity,41,alzheimer disease,control,71302.0,1
+popularity,42,huntington disease,spectrum disorder,70755.0,0
+popularity,43,activity,alzheimer disease,70376.0,1
+popularity,44,alzheimer disease,spectrum,69450.0,0
+popularity,45,alzheimer disease,visual cortex,69450.0,0
+popularity,46,autism spectrum,eeg,68391.0,0
+popularity,47,adult,alzheimer disease,67598.0,0
+popularity,48,alzheimer disease,perception,67598.0,0
+popularity,49,alzheimer disease,circadian,65746.0,0
+popularity,50,alzheimer disease,neural,65746.0,0
+popularity,51,autism spectrum disorder,brain computer interface,65520.0,0
+popularity,52,alzheimer disease,children with autism,64820.0,0
+popularity,53,autism spectrum disorder,stress,63765.0,0
+popularity,54,alzheimer,autism,62918.0,0
+popularity,55,central nervous system,memory,62135.0,1
+popularity,56,alzheimer disease,eye movement,62042.0,0
+popularity,57,brain,visual,61423.0,0
+popularity,58,alzheimer,huntington disease,61374.0,0
+popularity,59,alzheimer disease,language,61116.0,0
+popularity,60,alzheimer disease,transient receptor potential,61116.0,0
+popularity,61,alzheimer s disease,autism spectrum,61047.0,0
+popularity,62,autism spectrum,sleep,61047.0,1
+popularity,63,autism spectrum disorder,hearing,60840.0,0
+popularity,64,alzheimer disease,motion,60190.0,0
+popularity,65,autism spectrum disorder,rat,59670.0,0
+popularity,66,alzheimer s disease,spectrum disorder,59185.0,0
+popularity,67,sleep,spectrum disorder,59185.0,1
+popularity,68,autism spectrum,face,58752.0,0
+popularity,69,hearing loss,memory,58667.0,0
+popularity,70,autism spectrum disorder,response,57330.0,1
+popularity,71,alzheimer disease,movement,56486.0,0
+popularity,72,autism spectrum disorder,sensorineural hearing loss,56160.0,0
+popularity,73,spectrum disorder,working memory,56070.0,0
+popularity,74,autism spectrum disorder,receptor,55575.0,0
+popularity,75,alzheimer disease,target,55560.0,0
+popularity,76,alzheimer,learning,54812.0,0
+popularity,77,alzheimer disease,moral,54634.0,0
+popularity,78,alzheimer disease,sensorineural hearing,54634.0,0
+popularity,79,autism spectrum disorder,prefrontal cortex,54405.0,0
+popularity,80,alzheimer,child,54040.0,0
+popularity,81,autism spectrum disorder,object,53820.0,0
+popularity,82,autism spectrum disorder,parkinson disease,53820.0,0
+popularity,83,autism spectrum disorder,task,53820.0,0
+popularity,84,autism spectrum disorder,neurodegenerative disease,53235.0,0
+popularity,85,brain,hearing loss,52171.0,0
+popularity,86,autism spectrum disorder,functional magnetic resonance,52065.0,0
+popularity,87,alzheimer disease,stimulation,51856.0,0
+popularity,88,alzheimer disease,tinnitus,51856.0,0
+popularity,89,autism spectrum,brain computer interface,51408.0,0
+popularity,90,central nervous system,visual,51385.0,1
+popularity,91,alzheimer,sleep,51338.0,1
+popularity,92,alzheimer disease,peripheral nerve,50930.0,0
+popularity,93,autism spectrum,stress,50031.0,0
+popularity,94,alzheimer disease,eye,50004.0,0
+popularity,95,alzheimer disease,music,50004.0,0
+popularity,96,central nervous system,disease,49880.0,0
+popularity,97,brain computer interface,spectrum disorder,49840.0,0
+popularity,98,autism spectrum disorder,neural stem cell,49725.0,0
+popularity,99,memory,neuron,49419.0,0
+popularity,100,alzheimer,face,49408.0,0
