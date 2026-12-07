@@ -14,6 +14,22 @@ METHOD_ORDER = ("common_neighbors", "jaccard", "adamic_adar", "resource_allocati
                 "preferential_attachment", "popularity")
 
 
+def expected_random_ap(universe, positives):
+    """Exact expected AP of a uniformly random ranking without ties.
+
+    It exceeds the prevalence by a term of order log(universe)/universe, which matters
+    only for very small candidate sets.
+    """
+    if not positives or universe < 1:
+        return None
+    if universe == 1:
+        return 1.0
+    harmonic = (sum(1 / k for k in range(1, universe + 1)) if universe <= 10**6 else
+                np.log(universe) + np.euler_gamma + 1 / (2 * universe))
+    share = (positives - 1) / (universe - 1)
+    return float(share + (1 - share) * harmonic / universe)
+
+
 class ExactScorer:
     """``adjacency`` is the binary predictor network; ``rows[i]`` is the node of
     eligible concept ``i`` (-1 when the concept is absent from that network)."""
@@ -133,7 +149,10 @@ class ExactScorer:
             ap = float(((pos_ge - pos_gt) * pos_ge / np.maximum(ge, 1)).sum() / total) if total else None
             row = {"method": method, "universe": universe, "positives": total,
                    "prevalence": prevalence, "average_precision": ap,
-                   "lift_over_prevalence": ap / prevalence if total else None}
+                   "lift_over_prevalence": ap / prevalence if total else None,
+                   "expected_random_ap": expected_random_ap(universe, total),
+                   "lift_over_random_expectation": (
+                       ap / expected_random_ap(universe, total) if total else None)}
             for k in ks:
                 index = np.searchsorted(t, at_k[method][k])
                 slots = min(k, universe) - gt[index]

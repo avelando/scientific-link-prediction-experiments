@@ -235,7 +235,9 @@ def run(source, output, field, cut):
             raise ValueError("Scored positives disagree with the temporal index")
 
         # Cross-check against the independent universe counts of the previous run.
-        previous = json.loads((source / str(field) / "manifest.json").read_text(encoding="utf-8"))
+        earlier = source / str(field) / "manifest.json"
+        previous = (json.loads(earlier.read_text(encoding="utf-8")) if earlier.exists()
+                    else {"stats": {}})
         old = next((c for c in previous["stats"].get("cuts", []) if c["predictor"][1] == cut), None)
         if old and (old["universe"], old["universe_positives"]) != (
                 result["universe"], len(data["positives"])):

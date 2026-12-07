@@ -153,10 +153,11 @@ link_prediction:
   batch_size: 5000
   maximum_memory_mb: 4096
   minimum_free_disk_mb: 256
+  # Evaluation covers the whole candidate universe. The former uniform draw of 50,000
+  # pairs left 3-26 positives per cut; do not restore it for reported results.
+  # The FAPESP experiments use slpe.cli.fapesp_linkpred and do not read this block.
   evaluation:
-    design: uniform
-    min_positives: 50
-    max_size: 50000
+    design: exhaustive
   training:
     design: retrospective
     weighting: balanced
