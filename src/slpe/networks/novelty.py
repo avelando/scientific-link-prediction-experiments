@@ -32,6 +32,9 @@ class NoveltyLedger:
         for concepts in doc_concepts.values():
             self.add_document(concepts)
 
+    def iter_pairs(self):
+        yield from self._pairs
+
     def has_cooccurred(self, a: str, b: str) -> bool:
         return frozenset((a, b)) in self._pairs
 

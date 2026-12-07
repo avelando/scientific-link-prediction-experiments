@@ -37,3 +37,23 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Bancos, caches e pacotes: grandes demais para o GitHub
+*.sqlite
+*.sqlite-*
+*.lock
+*.zip
+*.gz
+
+# Textos completos extraídos de artigos (direitos de redistribuição não verificados)
+results/preliminary_documents/
+
+# Corpus bruto e rodadas preliminares antigas (métricas não citáveis)
+results/preliminary_bibliography/
+results/preliminary_experiments/
+
+# Tabelas por documento ou diagnósticas acima de 5 MB
+results/field-study-2013-2022-v2/tables/document_categories.csv
+results/field-study-2013-2022-v2/tables/numeric_histograms.csv
+results/field-selection-2013-2022-v1/document_metadata_categories.csv
+results/definitive-documents-2013-2022/source-audit/host_distribution.csv

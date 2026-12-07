@@ -1,0 +1,86 @@
+a,b,papel
+black hole,dark energy,historica
+black hole,general relativity,historica
+black hole,magnetic field,historica
+black hole,x-ray,historica
+chaotic system,system,historica
+complex network,network,historica
+complex network,social network,historica
+complex network,system,historica
+context,magnetic,historica
+context,magnetic field,historica
+context,system,historica
+context,x-ray,historica
+cross section,dark matter,historica
+cross section,hadron collider,historica
+cross section,lhc,historica
+cross section,plasma,historica
+cross section,x-ray,historica
+dark energy,dark matter,historica
+dark energy,energy,historica
+dark matter,general relativity,historica
+dark matter,higg boson,historica
+dark matter,standard model,historica
+density functional,density functional theory,historica
+density functional,functional theory,historica
+density functional,theory,historica
+density functional theory,functional theory,historica
+density functional theory,theory,historica
+dielectric barrier discharge,photonic crystal,historica
+dielectric barrier discharge,plasma,historica
+energy,equation,historica
+energy,quantum,historica
+energy,quantum mechanics,historica
+equation,partial differential equation,historica
+equation,quantum,historica
+equation,schrödinger equation,historica
+field,field theory,historica
+field,magnetic,historica
+field,magnetic field,historica
+field,plasma,historica
+field,theory,historica
+field theory,magnetic field,historica
+field theory,quantum mechanics,historica
+field theory,theory,historica
+functional theory,theory,historica
+general relativity,partial differential equation,historica
+general relativity,theory,historica
+hadron collider,higg boson,historica
+hadron collider,large hadron,historica
+hadron collider,large hadron collider,historica
+hadron collider,lhc,historica
+higg boson,large hadron collider,historica
+higg boson,standard model,historica
+large hadron,large hadron collider,historica
+large hadron,lhc,historica
+large hadron collider,lhc,historica
+large hadron collider,monte carlo,historica
+large hadron collider,thin film,historica
+lhc,monte carlo,historica
+lhc,standard model,historica
+magnetic,magnetic field,historica
+magnetic,thin film,historica
+magnetic field,schrödinger equation,historica
+monte carlo,standard model,historica
+monte carlo,thin film,historica
+network,noise,historica
+network,social,historica
+network,social network,historica
+noise,quantum,historica
+noise,system,historica
+partial differential equation,traveling wave solution,historica
+quantum,quantum mechanics,historica
+quantum,theory,historica
+schrödinger equation,traveling wave solution,historica
+social,social network,historica
+social,system,historica
+system,traveling wave solution,historica
+black hole,magnetic,observada_nao_prevista
+dark energy,magnetic,observada_nao_prevista
+field,quantum mechanics,observada_nao_prevista
+general relativity,magnetic field,observada_nao_prevista
+plasma,thin film,observada_nao_prevista
+quantum,schrödinger equation,observada_nao_prevista
+cross section,higg boson,observada_prevista
+quantum mechanics,schrödinger equation,observada_prevista
+quantum mechanics,theory,observada_prevista

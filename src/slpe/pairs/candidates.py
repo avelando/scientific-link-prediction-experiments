@@ -1,180 +1,285 @@
-"""Generate candidate concept pairs and their emergence labels.
-
-Unit of analysis: an unordered pair of concepts known at cut T that has NEVER
-co-occurred in the observed history up to T (project §4.2). A pair is POSITIVE if
-the two concepts co-occur in at least one document of the emergence window
-(T, T+Delta_e]; NEGATIVE otherwise (absence is not "impossible", just unobserved).
-
-Full enumeration of non-co-occurred pairs is quadratic, so negatives are sampled.
-All positives are kept; negatives are a uniform random sample whose inclusion
-probability is recorded, and the SAME candidate set + labels are used by every
-method. Pairs whose concepts are absent/disconnected in the feature network are
-kept (not silently dropped) and flagged, so disconnected-component behaviour is
-explicit.
-"""
+"""Candidate selection from the observed novelty universe at a temporal cut."""
 
 from __future__ import annotations
 
 import random
-from collections.abc import Iterable, Mapping
-from dataclasses import dataclass
+from array import array
+from bisect import bisect_right
+from collections.abc import Iterable, Iterator, Mapping
+from dataclasses import dataclass, replace
+from heapq import merge
+from itertools import combinations
 
 import networkx as nx
 
 from slpe.networks.novelty import NoveltyLedger
 
+DIST_ABSENT = -2
+DIST_DISCONNECTED = -1
+DIST_FAR = -3
 
-@dataclass
+
+def distance_class(distance: int, cutoff: int | None = None) -> str:
+    """Separate absent concepts, disconnected components and paths beyond the limit."""
+    if distance == DIST_ABSENT:
+        return "absent"
+    if distance == DIST_DISCONNECTED:
+        return "disconnected"
+    limit = cutoff or 5
+    return f">{limit}" if distance == DIST_FAR or distance > limit else str(distance)
+
+
+@dataclass(frozen=True)
 class CandidatePair:
     a: str
     b: str
-    label: int                 # 1 emergent, 0 not
-    inclusion_prob: float       # 1.0 for positives; sampling rate for negatives
-    distance: int               # topological distance in feature net (-1 = disconnected/absent)
-    same_community: bool | None  # None when either concept absent from feature net
+    label: int
+    inclusion_prob: float
+    distance: int
+    same_community: bool | None
+    active_endpoints: int = 0
+    isolated_endpoints: int = 0
+    same_component: bool | None = None
+    stratum: str | None = None
 
 
 def emergent_positive_pairs(
-    future_doc_concepts: Mapping[str, Iterable[str]],
+    future_doc_concepts: Mapping[str, Iterable[str]] | Iterable[Iterable[str]],
     ledger: NoveltyLedger,
-) -> set[frozenset]:
-    """Pairs co-occurring in the future window that were novelty candidates at T."""
-    from itertools import combinations
-
-    positives: set[frozenset] = set()
-    for concepts in future_doc_concepts.values():
-        unique = sorted(set(concepts))
-        for a, b in combinations(unique, 2):
-            if ledger.is_candidate(a, b):
-                positives.add(frozenset((a, b)))
-    return positives
-
-
-def pair_distance(g: nx.Graph, a: str, b: str, *, cutoff: int = 4) -> int:
-    """Shortest-path distance in ``g`` up to ``cutoff``; -1 if absent/too far."""
-    if a not in g or b not in g:
-        return -1
-    try:
-        d = nx.shortest_path_length(g, a, b)
-        return d if d <= cutoff else cutoff + 1
-    except nx.NetworkXNoPath:
-        return -1
-
-
-def _community_map(g: nx.Graph) -> dict[str, int]:
-    """Fast community assignment via label propagation (empty graph -> {})."""
-    if g.number_of_nodes() == 0:
-        return {}
-    comms = nx.community.label_propagation_communities(g)
-    return {node: i for i, comm in enumerate(comms) for node in comm}
-
-
-def _all_distances(g: nx.Graph, cutoff: int) -> dict[str, dict[str, int]]:
-    """Precompute bounded shortest-path distances from every node (BFS per node)."""
+    *,
+    eligible_concepts: set[str] | None = None,
+) -> set[frozenset[str]]:
+    documents = (
+        future_doc_concepts.values()
+        if isinstance(future_doc_concepts, Mapping)
+        else future_doc_concepts
+    )
+    eligible = ledger.concepts if eligible_concepts is None else ledger.concepts & eligible_concepts
     return {
-        n: dict(nx.single_source_shortest_path_length(g, n, cutoff=cutoff))
-        for n in g.nodes()
+        frozenset((a, b))
+        for concepts in documents
+        for a, b in combinations(sorted(eligible.intersection(concepts)), 2)
+        if not ledger.has_cooccurred(a, b)
     }
 
 
+def pair_distance(g: nx.Graph, a: str, b: str) -> int:
+    if a not in g or b not in g:
+        return DIST_ABSENT
+    try:
+        return nx.shortest_path_length(g, a, b)
+    except nx.NetworkXNoPath:
+        return DIST_DISCONNECTED
+
+
+class CandidateUniverse:
+    """All unordered pairs in V(T) except historical cooccurrences."""
+
+    def __init__(self, ledger, feature_graph, eligible_concepts=None, *, distance_cutoff=None):
+        self.graph = feature_graph
+        known = ledger.concepts
+        eligible = known if eligible_concepts is None else known & set(eligible_concepts)
+        self.concepts = sorted(eligible)
+        self.index = {concept: i for i, concept in enumerate(self.concepts)}
+        self.offsets = [i * (2 * len(self.concepts) - i - 1) // 2
+                        for i in range(len(self.concepts))]
+        ranks = (self.rank(a, b) for a, b in ledger.iter_pairs()
+                 if a in self.index and b in self.index)
+        if not getattr(ledger, "ordered_pairs", False):
+            ranks = sorted(set(ranks))
+        self.blocked = array("Q", ranks)
+        self.size = len(self.concepts) * (len(self.concepts) - 1) // 2
+        self.size -= len(self.blocked)
+        self.components = {
+            n: i for i, nodes in enumerate(nx.connected_components(feature_graph)) for n in nodes
+        }
+        self.communities = {
+            n: i for i, nodes in enumerate(nx.community.label_propagation_communities(feature_graph))
+            for n in nodes
+        } if len(feature_graph) else {}
+        self.distance_cutoff = distance_cutoff
+        self._source = None
+        self._distances = {}
+
+    def rank(self, a, b):
+        i, j = sorted((self.index[a], self.index[b]))
+        return self.offsets[i] + j - i - 1
+
+    def pair(self, rank):
+        i = bisect_right(self.offsets, rank) - 1
+        return self.concepts[i], self.concepts[i + rank - self.offsets[i] + 1]
+
+    @staticmethod
+    def is_blocked(rank, blocked):
+        position = bisect_right(blocked, rank)
+        return position > 0 and blocked[position - 1] == rank
+
+    @staticmethod
+    def expand_slot(slot, blocked):
+        # Binary search the implicit boundary rank[j] - j without another array.
+        lo, hi = 0, len(blocked)
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if blocked[mid] - mid <= slot:
+                lo = mid + 1
+            else:
+                hi = mid
+        return slot + lo
+
+    def positive_ranks(self, positives):
+        return {
+            self.rank(a, b)
+            for pair in positives if len(pair) == 2
+            for a, b in [tuple(pair)]
+            if a in self.index and b in self.index and not self.is_blocked(self.rank(a, b), self.blocked)
+        }
+
+    def describe(self, a, b, label, probability=1.0):
+        if a >= b or a not in self.index or b not in self.index or self.is_blocked(self.rank(a, b), self.blocked):
+            raise ValueError("Candidate conflicts with the historical ledger")
+        return self._describe(a, b, label, probability)
+
+    def _describe(self, a, b, label, probability=1.0):
+        graph = self.graph
+        active = int(a in graph) + int(b in graph)
+        isolated = sum(1 for node in (a, b) if node in graph and graph.degree(node) == 0)
+        same_component = same_community = None
+        distance = DIST_ABSENT
+        if active == 2:
+            same_component = self.components[a] == self.components[b]
+            same_community = self.communities[a] == self.communities[b]
+            distance = DIST_DISCONNECTED
+            if same_component:
+                if self._source != a:
+                    self._distances = nx.single_source_shortest_path_length(
+                        graph, a, cutoff=self.distance_cutoff
+                    )
+                    self._source = a
+                distance = self._distances.get(b, DIST_FAR)
+        return CandidatePair(
+            a, b, label, probability, distance, same_community, active, isolated, same_component
+        )
+
+    def enumerate(self, positives) -> Iterator[CandidatePair]:
+        positive_ranks = self.positive_ranks(positives)
+        blocked = iter(self.blocked)
+        next_blocked = next(blocked, None)
+        for rank, (a, b) in enumerate(combinations(self.concepts, 2)):
+            if rank == next_blocked:
+                next_blocked = next(blocked, None)
+            else:
+                yield self._describe(a, b, int(rank in positive_ranks))
+
+    def sample(self, positives, size, *, seed=0, design="uniform"):
+        """Fixed-size draws without replacement, with exact inclusion probabilities.
+
+        Stratified designs scan the universe with bounded reservoirs per stratum.
+        'retrospective' selects all observed positive outcomes with certainty.
+        'retrospective_stratified' does the same and splits ``size`` negatives evenly
+        over (distance class, community relation) strata.
+        """
+        if design == "retrospective_stratified":
+            return self._sample_retrospective_stratified(positives, size, seed)
+        if size < 0 or (size == 0 and design != "retrospective"):
+            raise ValueError("Sample size must be positive")
+        rng = random.Random(seed)
+        if design in {"distance", "community", "distance_community"}:
+            counts = {}
+            reservoirs = {}
+            for pair in self.enumerate(positives):
+                distance = distance_class(pair.distance, self.distance_cutoff)
+                community = pair.same_community
+                key = {"distance": distance, "community": community,
+                       "distance_community": (distance, community)}[design]
+                n = counts[key] = counts.get(key, 0) + 1
+                reservoir = reservoirs.setdefault(key, [])
+                if len(reservoir) < size:
+                    reservoir.append(pair)
+                else:
+                    j = rng.randrange(n)
+                    if j < size:
+                        reservoir[j] = pair
+            return sorted(
+                (replace(p, inclusion_prob=len(group) / counts[key])
+                 for key, group in reservoirs.items() for p in group),
+                key=lambda p: (p.a, p.b),
+            )
+        if design not in {"uniform", "retrospective"}:
+            raise ValueError(f"Unknown candidate sampling design: {design}")
+        positive_ranks = self.positive_ranks(positives)
+        retained = positive_ranks if design == "retrospective" else set()
+        blocked = (array("Q", merge(self.blocked, sorted(retained)))
+                   if retained else self.blocked)
+        population = self.size - len(retained)
+        k = min(size, population)
+        if not k and population:
+            raise ValueError("A positive-only design lacks support for negative pairs")
+        # The j-th excluded rank removes one slot from the compressed index space.
+        selected = {
+            self.expand_slot(slot, blocked)
+            for slot in rng.sample(range(population), k)
+        }
+        return [
+            self.describe(*self.pair(rank), int(rank in positive_ranks),
+                          1.0 if rank in retained else k / population)
+            for rank in sorted(selected | retained)
+        ]
+
+
+    def _sample_retrospective_stratified(self, positives, size, seed):
+        if size < 0:
+            raise ValueError("Sample size must not be negative")
+        rng = random.Random(seed)
+        kept, counts, reservoirs = [], {}, {}
+        for pair in self.enumerate(positives):
+            key = (distance_class(pair.distance, self.distance_cutoff), pair.same_community)
+            if pair.label:
+                kept.append(replace(pair, stratum=f"positive|{key[0]}|{key[1]}"))
+                continue
+            n = counts[key] = counts.get(key, 0) + 1
+            reservoir = reservoirs.setdefault(key, [])
+            if len(reservoir) < size:
+                reservoir.append(pair)
+            elif (j := rng.randrange(n)) < size:
+                reservoir[j] = pair
+        # Even allocation; capacity left by small strata flows to the larger ones.
+        remaining = size
+        order = sorted(counts, key=lambda k: (counts[k], str(k)))
+        for position, key in enumerate(order):
+            take = min(counts[key], remaining // (len(order) - position))
+            remaining -= take
+            if not take:
+                raise ValueError("Sample size leaves a non-empty stratum without support")
+            kept.extend(
+                replace(p, inclusion_prob=take / counts[key], stratum=f"negative|{key[0]}|{key[1]}")
+                for p in rng.sample(reservoirs[key], take)
+            )
+        return sorted(kept, key=lambda p: (p.a, p.b))
+
+
 def enumerate_candidate_pairs(
-    ledger: NoveltyLedger,
-    feature_graph: nx.Graph,
-    positives: set[frozenset],
-    *,
-    eligible_concepts: set[str] | None = None,
-    distance_cutoff: int = 4,
-    max_candidates: int = 2_000_000,
-) -> list[CandidatePair] | None:
-    """Exhaustively enumerate EVERY eligible candidate pair (the full universe).
-
-    The candidate universe is the set of unordered pairs among ``eligible_concepts``
-    (default: all concepts known at T) that never co-occurred in the observed history.
-    Each is labelled positive iff it is in ``positives``. This removes the negative-
-    sampling artifact: all methods see the same complete universe, with real
-    prevalence. Returns ``None`` if the number of pairs would exceed ``max_candidates``
-    (caller should then sample). ``eligible_concepts`` lets the caller apply a
-    frequency floor (e.g. concepts appearing in >= k historical documents) so the
-    universe is both tractable and reliable.
-
-    Inclusion probability is 1.0 for every pair (the sample IS the population).
-    """
-    from itertools import combinations
-
-    base = ledger.concepts if eligible_concepts is None else (ledger.concepts & set(eligible_concepts))
-    concepts = sorted(base)
-    n = len(concepts)
-    if n * (n - 1) // 2 > max_candidates:
+    ledger, feature_graph, positives, *, eligible_concepts=None,
+    distance_cutoff=None, max_candidates=2_000_000,
+):
+    """Compatibility wrapper for callers requesting a bounded list."""
+    universe = CandidateUniverse(ledger, feature_graph, eligible_concepts,
+                                 distance_cutoff=distance_cutoff)
+    if max_candidates is not None and universe.size > max_candidates:
         return None
-
-    comm = _community_map(feature_graph)
-    dist = _all_distances(feature_graph, distance_cutoff)
-
-    def distance(a: str, b: str) -> int:
-        if a not in feature_graph or b not in feature_graph:
-            return -1
-        d = dist.get(a, {}).get(b)
-        return d if d is not None else -1
-
-    out: list[CandidatePair] = []
-    for a, b in combinations(concepts, 2):
-        if ledger.has_cooccurred(a, b):   # co-occurred before T -> not eligible
-            continue
-        label = 1 if frozenset((a, b)) in positives else 0
-        same = (comm[a] == comm[b]) if (a in comm and b in comm) else None
-        out.append(CandidatePair(a, b, label, 1.0, distance(a, b), same))
-    if len(out) > max_candidates:
-        return None
-    return out
+    return list(universe.enumerate(positives))
 
 
 def sample_candidate_pairs(
-    ledger: NoveltyLedger,
-    feature_graph: nx.Graph,
-    positives: set[frozenset],
-    *,
-    n_negatives: int,
-    seed: int = 0,
-    distance_cutoff: int = 4,
-) -> list[CandidatePair]:
-    """Build the evaluation set: all positives + a sampled set of negatives.
+    ledger, feature_graph, positives, *, n_negatives, seed=0, eligible_concepts=None,
+    distance_cutoff=None, stratified=True,
+):
+    """Fallback for universes too large to enumerate into a list.
 
-    Negatives are drawn uniformly at random from novelty-candidate pairs that are
-    not positive. The inclusion probability recorded for negatives is the sampling
-    rate over the estimated negative population.
+    Pass the same ``eligible_concepts`` and ``distance_cutoff`` given to
+    ``enumerate_candidate_pairs``. All eligible positives are kept (probability 1);
+    each negative records its stratum and inclusion probability.
     """
-    rng = random.Random(seed)
-    concepts = sorted(ledger.concepts)
-    comm = _community_map(feature_graph)
-
-    def make(a: str, b: str, label: int, incl: float) -> CandidatePair:
-        dist = pair_distance(feature_graph, a, b, cutoff=distance_cutoff)
-        if a in comm and b in comm:
-            same = comm[a] == comm[b]
-        else:
-            same = None
-        return CandidatePair(a, b, label, incl, dist, same)
-
-    out: list[CandidatePair] = [make(*tuple(p), 1, 1.0) for p in positives]
-
-    # Estimated negative population: all novelty-candidate pairs minus positives.
-    n_concepts = len(concepts)
-    total_pairs = n_concepts * (n_concepts - 1) // 2
-    est_negatives = max(total_pairs - ledger.n_pairs - len(positives), 1)
-    incl_prob = min(1.0, n_negatives / est_negatives)
-
-    seen: set[frozenset] = set(positives)
-    negatives: list[CandidatePair] = []
-    attempts = 0
-    max_attempts = n_negatives * 50
-    while len(negatives) < n_negatives and attempts < max_attempts and n_concepts > 1:
-        attempts += 1
-        a, b = rng.sample(concepts, 2)
-        key = frozenset((a, b))
-        if key in seen or not ledger.is_candidate(a, b):
-            continue
-        seen.add(key)
-        negatives.append(make(a, b, 0, incl_prob))
-
-    out.extend(negatives)
-    return out
+    universe = CandidateUniverse(ledger, feature_graph, eligible_concepts,
+                                 distance_cutoff=distance_cutoff)
+    design = "retrospective_stratified" if stratified and n_negatives else "retrospective"
+    return universe.sample(positives, n_negatives, seed=seed, design=design)

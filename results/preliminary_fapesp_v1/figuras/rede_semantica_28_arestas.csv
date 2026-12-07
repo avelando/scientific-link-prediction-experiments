@@ -1,0 +1,109 @@
+a,b,papel
+alzheimer,alzheimer disease,historica
+alzheimer,alzheimer s disease,historica
+alzheimer,brain,historica
+alzheimer,disease,historica
+alzheimer disease,alzheimer s disease,historica
+alzheimer disease,central nervous system,historica
+alzheimer disease,disease,historica
+alzheimer disease,expression,historica
+alzheimer disease,huntington disease,historica
+alzheimer disease,nervous system,historica
+alzheimer disease,transcranial direct current,historica
+alzheimer disease,transcranial magnetic stimulation,historica
+alzheimer s disease,disease,historica
+asd,autism spectrum,historica
+asd,autism spectrum disorder,historica
+asd,spectrum disorder,historica
+autism,autism spectrum,historica
+autism,autism spectrum disorder,historica
+autism,eeg,historica
+autism,spectrum disorder,historica
+autism spectrum,autism spectrum disorder,historica
+autism spectrum,children,historica
+autism spectrum,children with autism,historica
+autism spectrum,disorder,historica
+autism spectrum,magnetic resonance imaging,historica
+autism spectrum,spectrum,historica
+autism spectrum,spectrum disorder,historica
+autism spectrum,transcranial direct current,historica
+autism spectrum disorder,children,historica
+autism spectrum disorder,children with autism,historica
+autism spectrum disorder,disorder,historica
+autism spectrum disorder,magnetic resonance imaging,historica
+autism spectrum disorder,spectrum,historica
+autism spectrum disorder,spectrum disorder,historica
+background,cognitive,historica
+background,group,historica
+background,huntington disease,historica
+background,patient,historica
+background,rats,historica
+background,stress,historica
+brain,cognitive,historica
+brain,eeg,historica
+brain,learning,historica
+brain,neuron,historica
+brain,sleep,historica
+brain,transcranial magnetic stimulation,historica
+cell,central nervous system,historica
+cell,expression,historica
+cell,nerve,historica
+cell,nervous system,historica
+cell,neuron,historica
+central nervous system,nervous system,historica
+children,spectrum disorder,historica
+children with autism,spectrum disorder,historica
+cognitive,group,historica
+cognitive,learning,historica
+cognitive,stress,historica
+disease,huntington disease,historica
+disease,neuron,historica
+disease,patient,historica
+disorder,sleep,historica
+disorder,spectrum disorder,historica
+eeg,sleep,historica
+effect,group,historica
+effect,memory,historica
+effect,nerve,historica
+effect,visual,historica
+effect,working memory,historica
+expression,stress,historica
+group,nerve,historica
+group,rats,historica
+hearing,hearing loss,historica
+hearing,patient,historica
+hearing,sensorineural hearing loss,historica
+hearing loss,patient,historica
+hearing loss,sensorineural hearing loss,historica
+learning,memory,historica
+magnetic resonance imaging,sensorineural hearing loss,historica
+memory,visual,historica
+memory,working memory,historica
+patient,sensorineural hearing loss,historica
+rats,stress,historica
+spectrum,spectrum disorder,historica
+transcranial direct current,transcranial magnetic stimulation,historica
+visual,working memory,historica
+alzheimer s disease,eeg,observada_nao_prevista
+cell,sensorineural hearing loss,observada_nao_prevista
+children with autism,eeg,observada_nao_prevista
+disorder,neuron,observada_nao_prevista
+eeg,spectrum,observada_nao_prevista
+alzheimer,eeg,observada_prevista
+alzheimer,magnetic resonance imaging,observada_prevista
+alzheimer,rats,observada_prevista
+alzheimer,visual,observada_prevista
+asd,effect,observada_prevista
+asd,hearing,observada_prevista
+autism,sleep,observada_prevista
+background,spectrum,observada_prevista
+central nervous system,learning,observada_prevista
+disease,eeg,observada_prevista
+disease,transcranial magnetic stimulation,observada_prevista
+eeg,visual,observada_prevista
+hearing,spectrum disorder,observada_prevista
+hearing loss,spectrum disorder,observada_prevista
+learning,neuron,observada_prevista
+learning,working memory,observada_prevista
+neuron,rats,observada_prevista
+patient,transcranial magnetic stimulation,observada_prevista

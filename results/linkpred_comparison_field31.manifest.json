@@ -1,0 +1,250 @@
+{
+  "run_name": "linkpred_comparison",
+  "run_utc": "2026-11-22T08:02:03.809211+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {
+    "field_id": 31,
+    "per_year": 250,
+    "negatives": 2000,
+    "seeds": 3,
+    "L": 5,
+    "emergence_horizon": 1,
+    "min_concept_docs": 3,
+    "auprc_summary": [
+      {
+        "cut": "2017_to_2018",
+        "method": "resource_allocation",
+        "mean": 0.02023,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "adamic_adar",
+        "mean": 0.01966,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "common_neighbors",
+        "mean": 0.00886,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "popularity",
+        "mean": 0.00826,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "preferential_attachment",
+        "mean": 0.00696,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "jaccard",
+        "mean": 0.00383,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "node2vec",
+        "mean": 0.0033366667,
+        "std": 2.08167e-05,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2017_to_2018",
+        "method": "random",
+        "mean": 0.0016,
+        "std": 0.0004557412,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "popularity",
+        "mean": 0.00478,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "logistic_regression",
+        "mean": 0.00393,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "preferential_attachment",
+        "mean": 0.00359,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "adamic_adar",
+        "mean": 0.00194,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "common_neighbors",
+        "mean": 0.00189,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "resource_allocation",
+        "mean": 0.00164,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "node2vec",
+        "mean": 0.0016266667,
+        "std": 8.73689e-05,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "jaccard",
+        "mean": 0.00128,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "random",
+        "mean": 0.00102,
+        "std": 0.0001777639,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "popularity",
+        "mean": 0.0015,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "logistic_regression",
+        "mean": 0.00131,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "preferential_attachment",
+        "mean": 0.00096,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "node2vec",
+        "mean": 0.0007766667,
+        "std": 2.3094e-05,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "adamic_adar",
+        "mean": 0.00054,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "common_neighbors",
+        "mean": 0.00054,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "random",
+        "mean": 0.0005233333,
+        "std": 3.21455e-05,
+        "count": 3,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "jaccard",
+        "mean": 0.00052,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "resource_allocation",
+        "mean": 0.00052,
+        "std": null,
+        "count": 1,
+        "field_id": 31
+      }
+    ]
+  },
+  "stats": {
+    "n_requests": 0,
+    "n_cache_hits": 0,
+    "n_retries": 0,
+    "n_network_errors": 0,
+    "bytes_downloaded": 0,
+    "seconds_waiting": 0.0
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "4aa06693e5518301ca8aef817f1cb0b83823b114",
+  "config_sha256": null,
+  "artifact_hashes": {
+    "linkpred_results_field31.csv": "ec9abf2e094c13fd7f6e1447a70b2d1e07c871c8dcc281497351d9a6c880c24c"
+  },
+  "errors": []
+}

@@ -1,0 +1,118 @@
+a,b,papel
+alpha,cauchy problem,historica
+alpha,convex function,historica
+alpha,delta,historica
+alpha,distribution,historica
+alpha,mathbb,historica
+alpha,random walk,historica
+alpha,schrödinger equation,historica
+banach space,differential equation,historica
+banach space,fixed point,historica
+banach space,hilbert space,historica
+banach space,mathcal,historica
+banach space,operator,historica
+banach space,space,historica
+boundary condition,difference equation,historica
+boundary condition,differential equation,historica
+boundary condition,fractional differential,historica
+boundary condition,fractional differential equation,historica
+boundary value problem,difference equation,historica
+boundary value problem,differential equation,historica
+boundary value problem,equation,historica
+boundary value problem,fractional differential,historica
+boundary value problem,fractional differential equation,historica
+cauchy problem,equation,historica
+cauchy problem,schrödinger equation,historica
+convex function,function,historica
+convex function,inequality,historica
+delta,graph,historica
+delta,mathbb,historica
+delta,omega,historica
+delta,random walk,historica
+difference equation,epidemic model,historica
+difference equation,equation,historica
+difference equation,system,historica
+differential equation,epidemic model,historica
+differential equation,equation,historica
+differential equation,fractional,historica
+differential equation,fractional derivative,historica
+differential equation,fractional differential,historica
+differential equation,fractional differential equation,historica
+differential equation,inverse problem,historica
+differential equation,monte carlo,historica
+differential equation,ordinary differential equation,historica
+differential equation,partial differential,historica
+differential equation,partial differential equation,historica
+differential equation,system,historica
+distribution,function,historica
+distribution,space,historica
+epidemic model,fractional,historica
+equation,function,historica
+equation,graph,historica
+equation,inverse problem,historica
+equation,operator,historica
+equation,ordinary differential equation,historica
+equation,schrödinger equation,historica
+fixed point,fixed point result,historica
+fixed point,fixed point theorem,historica
+fixed point,metric space,historica
+fixed point,point theorem,historica
+fixed point,space,historica
+fixed point result,fixed point theorem,historica
+fixed point result,metric space,historica
+fixed point theorem,metric space,historica
+fixed point theorem,point theorem,historica
+fractional,fractional derivative,historica
+fractional,fractional differential equation,historica
+fractional,inequality,historica
+fractional derivative,fractional differential equation,historica
+fractional differential,fractional differential equation,historica
+fractional differential equation,partial differential,historica
+fractional differential equation,partial differential equation,historica
+function,inequality,historica
+function,number,historica
+function,riemannian manifold,historica
+graph,number,historica
+hilbert space,mathbb,historica
+hilbert space,operator,historica
+hilbert space,space,historica
+inverse problem,monte carlo,historica
+inverse problem,partial differential equation,historica
+mathbb,mathcal,historica
+mathbb,number,historica
+mathbb,omega,historica
+mathbb,random walk,historica
+mathbb,system,historica
+mathcal,omega,historica
+mathcal,riemannian manifold,historica
+metric space,point theorem,historica
+metric space,space,historica
+monte carlo,partial differential equation,historica
+omega,riemannian manifold,historica
+ordinary differential equation,partial differential equation,historica
+partial differential,partial differential equation,historica
+banach space,inverse problem,observada_nao_prevista
+boundary condition,point theorem,observada_nao_prevista
+differential equation,random walk,observada_nao_prevista
+fractional differential,hilbert space,observada_nao_prevista
+graph,inverse problem,observada_nao_prevista
+graph,schrödinger equation,observada_nao_prevista
+hilbert space,partial differential,observada_nao_prevista
+inverse problem,mathcal,observada_nao_prevista
+inverse problem,ordinary differential equation,observada_nao_prevista
+inverse problem,riemannian manifold,observada_nao_prevista
+metric space,omega,observada_nao_prevista
+partial differential,random walk,observada_nao_prevista
+partial differential equation,random walk,observada_nao_prevista
+partial differential equation,space,observada_nao_prevista
+alpha,number,observada_prevista
+banach space,fractional derivative,observada_prevista
+boundary condition,mathcal,observada_prevista
+convex function,fractional,observada_prevista
+differential equation,space,observada_prevista
+equation,hilbert space,observada_prevista
+fractional derivative,mathbb,observada_prevista
+fractional derivative,partial differential equation,observada_prevista
+fractional differential equation,hilbert space,observada_prevista
+mathbb,metric space,observada_prevista
+mathcal,metric space,observada_prevista

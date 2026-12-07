@@ -1,0 +1,253 @@
+domain_id,field_id,id,name,valid
+1,11,1100,General Agricultural and Biological Sciences,True
+1,11,1102,Agronomy and Crop Science,True
+1,11,1103,Animal Science and Zoology,True
+1,11,1104,Aquatic Science,True
+1,11,1105,"Ecology, Evolution, Behavior and Systematics",True
+1,11,1106,Food Science,True
+1,11,1107,Forestry,True
+1,11,1108,Horticulture,True
+1,11,1109,Insect Science,True
+1,11,1110,Plant Science,True
+1,11,1111,Soil Science,True
+2,12,1200,General Arts and Humanities,True
+2,12,1202,History,True
+2,12,1203,Language and Linguistics,True
+2,12,1204,Archeology (arts and humanities),True
+2,12,1205,Classics,True
+2,12,1206,Conservation,True
+2,12,1207,History and Philosophy of Science,True
+2,12,1208,Literature and Literary Theory,True
+2,12,1209,Museology,True
+2,12,1210,Music,True
+2,12,1211,Philosophy,True
+2,12,1212,Religious studies,True
+2,12,1213,Visual Arts and Performing Arts,True
+1,13,1302,Aging,True
+1,13,1303,Biochemistry,True
+1,13,1304,Biophysics,True
+1,13,1305,Biotechnology,True
+1,13,1306,Cancer Research,True
+1,13,1307,Cell Biology,True
+1,13,1308,Clinical Biochemistry,True
+1,13,1309,Developmental Biology,True
+1,13,1310,Endocrinology,True
+1,13,1311,Genetics,True
+1,13,1312,Molecular Biology,True
+1,13,1313,Molecular Medicine,True
+1,13,1314,Physiology,True
+1,13,1315,Structural Biology,True
+2,14,1402,Accounting,True
+2,14,1403,Business and International Management,True
+2,14,1404,Management Information Systems,True
+2,14,1405,Management of Technology and Innovation,True
+2,14,1406,Marketing,True
+2,14,1407,Organizational Behavior and Human Resource Management,True
+2,14,1408,Strategy and Management,True
+2,14,1409,"Tourism, Leisure and Hospitality Management",True
+2,14,1410,Industrial relations,True
+3,15,1502,Bioengineering,True
+3,15,1503,Catalysis,True
+3,15,1504,Chemical Health and Safety,True
+3,15,1506,Filtration and Separation,True
+3,15,1507,Fluid Flow and Transfer Processes,True
+3,15,1508,Process Chemistry and Technology,True
+3,16,1602,Analytical Chemistry,True
+3,16,1603,Electrochemistry,True
+3,16,1604,Inorganic Chemistry,True
+3,16,1605,Organic Chemistry,True
+3,16,1606,Physical and Theoretical Chemistry,True
+3,16,1607,Spectroscopy,True
+3,17,1702,Artificial Intelligence,True
+3,17,1703,Computational Theory and Mathematics,True
+3,17,1704,Computer Graphics and Computer-Aided Design,True
+3,17,1705,Computer Networks and Communications,True
+3,17,1706,Computer Science Applications,True
+3,17,1707,Computer Vision and Pattern Recognition,True
+3,17,1708,Hardware and Architecture,True
+3,17,1709,Human-Computer Interaction,True
+3,17,1710,Information Systems,True
+3,17,1711,Signal Processing,True
+3,17,1712,Software,True
+2,18,1800,General Decision Sciences,True
+2,18,1802,Information Systems and Management,True
+2,18,1803,Management Science and Operations Research,True
+2,18,1804,"Statistics, Probability and Uncertainty",True
+3,19,1902,Atmospheric Science,True
+3,19,1904,Earth-Surface Processes,True
+3,19,1906,Geochemistry and Petrology,True
+3,19,1907,Geology,True
+3,19,1908,Geophysics,True
+3,19,1910,Oceanography,True
+3,19,1911,Paleontology,True
+3,19,1912,Space and Planetary Science,True
+2,20,2000,"General Economics, Econometrics and Finance",True
+2,20,2002,Economics and Econometrics,True
+2,20,2003,Finance,True
+3,21,2100,General Energy,True
+3,21,2102,Energy Engineering and Power Technology,True
+3,21,2103,Fuel Technology,True
+3,21,2104,Nuclear Energy and Engineering,True
+3,21,2105,"Renewable Energy, Sustainability and the Environment",True
+3,22,2200,General Engineering,True
+3,22,2202,Aerospace Engineering,True
+3,22,2203,Automotive Engineering,True
+3,22,2204,Biomedical Engineering,True
+3,22,2205,Civil and Structural Engineering,True
+3,22,2206,Computational Mechanics,True
+3,22,2207,Control and Systems Engineering,True
+3,22,2208,Electrical and Electronic Engineering,True
+3,22,2209,Industrial and Manufacturing Engineering,True
+3,22,2210,Mechanical Engineering,True
+3,22,2211,Mechanics of Materials,True
+3,22,2212,Ocean Engineering,True
+3,22,2213,"Safety, Risk, Reliability and Quality",True
+3,22,2214,Media Technology,True
+3,22,2215,Building and Construction,True
+3,22,2216,Architecture,True
+3,23,2302,Ecological Modeling,True
+3,23,2303,Ecology,True
+3,23,2304,Environmental Chemistry,True
+3,23,2305,Environmental Engineering,True
+3,23,2306,Global and Planetary Change,True
+3,23,2307,"Health, Toxicology and Mutagenesis",True
+3,23,2308,"Management, Monitoring, Policy and Law",True
+3,23,2309,Nature and Landscape Conservation,True
+3,23,2310,Pollution,True
+3,23,2311,Waste Management and Disposal,True
+3,23,2312,Water Science and Technology,True
+1,24,2402,Applied Microbiology and Biotechnology,True
+1,24,2403,Immunology,True
+1,24,2404,Microbiology,True
+1,24,2405,Parasitology,True
+1,24,2406,Virology,True
+3,25,2500,General Materials Science,True
+3,25,2502,Biomaterials,True
+3,25,2503,Ceramics and Composites,True
+3,25,2504,"Electronic, Optical and Magnetic Materials",True
+3,25,2505,Materials Chemistry,True
+3,25,2506,Metals and Alloys,True
+3,25,2507,Polymers and Plastics,True
+3,25,2508,"Surfaces, Coatings and Films",True
+3,26,2602,Algebra and Number Theory,True
+3,26,2604,Applied Mathematics,True
+3,26,2605,Computational Mathematics,True
+3,26,2607,Discrete Mathematics and Combinatorics,True
+3,26,2608,Geometry and Topology,True
+3,26,2610,Mathematical Physics,True
+3,26,2611,Modeling and Simulation,True
+3,26,2612,Numerical Analysis,True
+3,26,2613,Statistics and Probability,True
+3,26,2614,Theoretical Computer Science,True
+4,27,2702,Anatomy,True
+4,27,2703,Anesthesiology and Pain Medicine,True
+4,27,2704,Biochemistry (medical),True
+4,27,2705,Cardiology and Cardiovascular Medicine,True
+4,27,2706,Critical Care and Intensive Care Medicine,True
+4,27,2707,Complementary and alternative medicine,True
+4,27,2708,Dermatology,True
+4,27,2711,Emergency Medicine,True
+4,27,2712,"Endocrinology, Diabetes and Metabolism",True
+4,27,2713,Epidemiology,True
+4,27,2714,Family Practice,True
+4,27,2715,Gastroenterology,True
+4,27,2716,Genetics (clinical),True
+4,27,2717,Geriatrics and Gerontology,True
+4,27,2718,Health Informatics,True
+4,27,2720,Hematology,True
+4,27,2721,Hepatology,True
+4,27,2723,Immunology and Allergy,True
+4,27,2724,Internal Medicine,True
+4,27,2725,Infectious Diseases,True
+4,27,2726,Microbiology (medical),True
+4,27,2727,Nephrology,True
+4,27,2728,Clinical Neurology,True
+4,27,2729,Obstetrics and Gynecology,True
+4,27,2730,Oncology,True
+4,27,2731,Ophthalmology,True
+4,27,2732,Orthopedics and Sports Medicine,True
+4,27,2733,Otorhinolaryngology,True
+4,27,2734,Pathology and Forensic Medicine,True
+4,27,2735,"Pediatrics, Perinatology and Child Health",True
+4,27,2736,Pharmacology (medical),True
+4,27,2737,Physiology (medical),True
+4,27,2738,Psychiatry and Mental health,True
+4,27,2739,"Public Health, Environmental and Occupational Health",True
+4,27,2740,Pulmonary and Respiratory Medicine,True
+4,27,2741,"Radiology, Nuclear Medicine and Imaging",True
+4,27,2742,Rehabilitation,True
+4,27,2743,Reproductive Medicine,True
+4,27,2745,Rheumatology,True
+4,27,2746,Surgery,True
+4,27,2747,Transplantation,True
+4,27,2748,Urology,True
+1,28,2802,Behavioral Neuroscience,True
+1,28,2803,Biological Psychiatry,True
+1,28,2804,Cellular and Molecular Neuroscience,True
+1,28,2805,Cognitive Neuroscience,True
+1,28,2806,Developmental Neuroscience,True
+1,28,2807,Endocrine and Autonomic Systems,True
+1,28,2808,Neurology,True
+1,28,2809,Sensory Systems,True
+4,29,2910,"Issues, ethics and legal aspects",True
+4,29,2911,Leadership and Management,True
+4,29,2916,Nutrition and Dietetics,True
+4,29,2922,Research and Theory,True
+1,30,3002,Drug Discovery,True
+1,30,3003,Pharmaceutical Science,True
+1,30,3004,Pharmacology,True
+1,30,3005,Toxicology,True
+3,31,3102,Acoustics and Ultrasonics,True
+3,31,3103,Astronomy and Astrophysics,True
+3,31,3104,Condensed Matter Physics,True
+3,31,3105,Instrumentation,True
+3,31,3106,Nuclear and High Energy Physics,True
+3,31,3107,"Atomic and Molecular Physics, and Optics",True
+3,31,3108,Radiation,True
+3,31,3109,Statistical and Nonlinear Physics,True
+2,32,3200,General Psychology,True
+2,32,3202,Applied Psychology,True
+2,32,3203,Clinical Psychology,True
+2,32,3204,Developmental and Educational Psychology,True
+2,32,3205,Experimental and Cognitive Psychology,True
+2,32,3206,Neuropsychology and Physiological Psychology,True
+2,32,3207,Social Psychology,True
+2,33,3300,General Social Sciences,True
+2,33,3302,Archeology,True
+2,33,3303,Development,True
+2,33,3304,Education,True
+2,33,3305,"Geography, Planning and Development",True
+2,33,3306,Health,True
+2,33,3307,Human Factors and Ergonomics,True
+2,33,3308,Law,True
+2,33,3309,Library and Information Sciences,True
+2,33,3310,Linguistics and Language,True
+2,33,3311,Safety Research,True
+2,33,3312,Sociology and Political Science,True
+2,33,3313,Transportation,True
+2,33,3314,Anthropology,True
+2,33,3315,Communication,True
+2,33,3316,Cultural Studies,True
+2,33,3317,Demography,True
+2,33,3318,Gender Studies,True
+2,33,3319,Life-span and Life-course Studies,True
+2,33,3320,Political Science and International Relations,True
+2,33,3321,Public Administration,True
+2,33,3322,Urban Studies,True
+4,34,3402,Equine,True
+4,34,3404,Small Animals,True
+4,35,3500,General Dentistry,True
+4,35,3504,Oral Surgery,True
+4,35,3505,Orthodontics,True
+4,35,3506,Periodontics,True
+4,36,3600,General Health Professions,True
+4,36,3603,Complementary and Manual Therapy,True
+4,36,3604,Emergency Medical Services,True
+4,36,3605,Health Information Management,True
+4,36,3607,Medical Laboratory Technology,True
+4,36,3608,Medical Terminology,True
+4,36,3609,Occupational Therapy,True
+4,36,3611,Pharmacy,True
+4,36,3612,"Physical Therapy, Sports Therapy and Rehabilitation",True
+4,36,3614,Radiological and Ultrasound Technology,True
+4,36,3616,Speech and Hearing,True

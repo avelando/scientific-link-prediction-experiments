@@ -1,0 +1,60 @@
+{
+  "run_name": "fapesp_sample_index",
+  "run_id": "240e892daff146a0a9aa70d2961e8fa5",
+  "status": "completed",
+  "seconds_elapsed": 0.005,
+  "config": {
+    "field": 28,
+    "concepts": {
+      "extractor": "yake",
+      "ngram": 3,
+      "lang": "en",
+      "dedup_limit": 0.9,
+      "normalization": "v1",
+      "min_chars": 3,
+      "top_k": 10
+    },
+    "database": "api-samples.sqlite"
+  },
+  "identifiers": {
+    "bibliography": "52979d005e4dd109b45061bacfc67870e93e3eda8029fcb00e6ef0854ffa42d0"
+  },
+  "run_utc": "2026-12-07T07:41:27.129024+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "documents_by_year": {
+      "2013": 548,
+      "2014": 577,
+      "2015": 551,
+      "2016": 577,
+      "2017": 561,
+      "2018": 603,
+      "2019": 614,
+      "2020": 654,
+      "2021": 713,
+      "2022": 751
+    }
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "4e148fc8156a6d046e096b129d2774aaf6e0bdca",
+  "code_sha256": "125af681fd8c437e1e0e6835bda2f723635bd5f2f5892944a33872f093023af4",
+  "config_sha256": "394aeeeea57a68ddaac921f10e623e25413e3511e02fefae65b29e56160391c3",
+  "artifact_hashes": {},
+  "errors": []
+}

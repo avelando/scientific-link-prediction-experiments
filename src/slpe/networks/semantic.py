@@ -15,7 +15,7 @@ import networkx as nx
 
 
 def cooccurrence_counts(
-    doc_concepts: Mapping[str, Iterable[str]]
+    doc_concepts: Mapping[str, Iterable[str]] | Iterable[Iterable[str]]
 ) -> tuple[Counter, Counter]:
     """Return (pair_counts, concept_doc_counts).
 
@@ -24,7 +24,8 @@ def cooccurrence_counts(
     """
     pair_counts: Counter = Counter()
     concept_counts: Counter = Counter()
-    for concepts in doc_concepts.values():
+    documents = doc_concepts.values() if isinstance(doc_concepts, Mapping) else doc_concepts
+    for concepts in documents:
         unique = sorted(set(concepts))
         for c in unique:
             concept_counts[c] += 1
@@ -34,7 +35,7 @@ def cooccurrence_counts(
 
 
 def build_semantic_network(
-    doc_concepts: Mapping[str, Iterable[str]],
+    doc_concepts: Mapping[str, Iterable[str]] | Iterable[Iterable[str]],
     *,
     min_concept_docs: int = 1,
     min_edge_weight: int = 1,
@@ -49,12 +50,12 @@ def build_semantic_network(
     keep = {c for c, n in concept_counts.items() if n >= min_concept_docs}
 
     g = nx.Graph()
-    for c in keep:
+    for c in sorted(keep):
         g.add_node(c, doc_count=concept_counts[c])
     for pair, w in pair_counts.items():
         if w < min_edge_weight:
             continue
-        a, b = tuple(pair)
+        a, b = sorted(pair)
         if a in keep and b in keep:
             g.add_edge(a, b, weight=w)
     return g

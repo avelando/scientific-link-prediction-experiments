@@ -15,7 +15,7 @@ openalex:
   # Do NOT hard-code a personal address here if the config is shared publicly.
   mailto: null
   # API key is read ONLY from env OPENALEX_API_KEY (never stored here).
-  per_page: 200            # OpenAlex max page size
+  per_page: 100            # Supported OpenAlex page size
   max_retries: 5
   backoff_initial_seconds: 1.0
   backoff_max_seconds: 60.0
@@ -58,7 +58,10 @@ characterization:
   year_max: 2022
   # Candidate fields explicitly named in the project brief as starting points.
   # Characterization still runs over ALL 26 fields; these are only highlighted.
-  candidate_field_ids: [17, 31, 27]   # Computer Science, Physics and Astronomy, Medicine
+  # Planned main domains (docs/decisao-dominios.md): Physics and Astronomy,
+  # Mathematics, Neuroscience. Computer Science is the development domain.
+  candidate_field_ids: [31, 26, 28]
+  development_field_ids: [17]
   # Eligibility is reported as SEPARATE criteria, not one opaque boolean. None of
   # them uses model accuracy (project requirement: selection must not depend on
   # the test set). Subfield COUNT is descriptive only — never an eliminatory gate
@@ -117,7 +120,53 @@ pdf:
   max_total_bytes: null
 
 concepts:
-  extractor: "yake"           # {yake, keybert}; compared in stage 3
-  max_concepts_per_doc: 15
+  extractor: "yake"
+  ngram: 3
+  lang: en
+  dedup_limit: 0.9
+  normalization: v1
+  min_chars: 3
+  max_concepts_per_doc: 10
 disruption:
   label_aggregation: "median" # project primary label; mean / first-occurrence as robustness
+
+# Definitive characterization. Empty ID lists select all fields and domains.
+field_study:
+  field_ids: []
+  domain_ids: []
+  types: [article]
+  languages: [en]
+  horizons: [3, 5]
+  min_tokens: 20
+  require_references: false
+  thematic_by_year: true
+  individual_design: api_sample
+  confidence: 0.95
+  margin: 0.03
+  external_weights: [0.10, 0.20, 0.30]
+  formats: [csv]
+  as_of: null
+
+# Temporal evaluation of the local bibliography
+link_prediction:
+  work_budget: 15000000
+  batch_size: 5000
+  maximum_memory_mb: 4096
+  minimum_free_disk_mb: 256
+  evaluation:
+    design: uniform
+    min_positives: 50
+    max_size: 50000
+  training:
+    design: retrospective
+    weighting: balanced
+    max_size: 120000
+  operational:
+    design: auto
+    min_positives: 50
+    max_size: 250000
+  min_concept_docs: 3
+  distance_cutoff: 5
+  ks: [10, 50, 100]
+  methods: [common_neighbors, jaccard, adamic_adar, resource_allocation,
+            preferential_attachment, popularity, random, logistic_regression]

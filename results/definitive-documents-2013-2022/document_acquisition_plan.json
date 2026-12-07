@@ -1,0 +1,213 @@
+{
+  "status": "planning_only_no_eligible_bibliography",
+  "acquisition_identity": "1bc7524ca40d26d298db808195452ff5088dbdc4e855b80a2b3be1d0200e4449",
+  "policy_sha256": "6b3e2895d1e7ff8a2327c4508c7ea9366421ddc4e85feb39e446fb2dd7233329",
+  "selection_approval_references_recorded": false,
+  "full_scope_strata": 30,
+  "identified_reconciled_strata_in_plan": 0,
+  "strata": null,
+  "historical_conditional_external_pdf_paths_by_field": {
+    "26": 418119.70814747503,
+    "28": 262810.82336387946,
+    "31": 666204.3022950281
+  },
+  "conditional_storage_examples": [
+    {
+      "publication_count_if_all_retrieved": 1347135,
+      "assumed_pdf_mb": 0.5,
+      "pdf_only_gb": 673.5674169031912
+    },
+    {
+      "publication_count_if_all_retrieved": 1347135,
+      "assumed_pdf_mb": 1,
+      "pdf_only_gb": 1347.1348338063824
+    },
+    {
+      "publication_count_if_all_retrieved": 1347135,
+      "assumed_pdf_mb": 2,
+      "pdf_only_gb": 2694.269667612765
+    },
+    {
+      "publication_count_if_all_retrieved": 1347135,
+      "assumed_pdf_mb": 5,
+      "pdf_only_gb": 6735.674169031912
+    }
+  ],
+  "network": {
+    "download_attempts_observed": null,
+    "successful_retrieval_fraction": null,
+    "openalex_supplemental_max_per_invocation": 0,
+    "metered_content_endpoints": "disabled"
+  },
+  "storage": {
+    "pdf_root": {
+      "filesystem_checked": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\data",
+      "free_bytes": 107046678528,
+      "minimum_reserve_bytes": 5000000000,
+      "reserve_available": true
+    },
+    "text_root": {
+      "filesystem_checked": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\data",
+      "free_bytes": 107046678528,
+      "minimum_reserve_bytes": 5000000000,
+      "reserve_available": true
+    },
+    "temporary": {
+      "filesystem_checked": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\data",
+      "free_bytes": 107046678528,
+      "minimum_reserve_bytes": 5000000000,
+      "reserve_available": true
+    },
+    "database": {
+      "filesystem_checked": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\definitive-documents-2013-2022",
+      "free_bytes": 107046678528,
+      "minimum_reserve_bytes": 5000000000,
+      "reserve_available": true
+    }
+  },
+  "global_storage_limit_gb": null,
+  "license_policy": {
+    "noncommercial_research": true,
+    "private_adaptation": true
+  },
+  "official_policy": {
+    "pmc": {
+      "hosts": [
+        "pmc.ncbi.nlm.nih.gov"
+      ],
+      "decision": "allowed",
+      "mechanism": "pmc_oai_jats",
+      "policy_url": "https://pmc.ncbi.nlm.nih.gov/tools/oai/",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 1,
+      "official_max_requests_per_second": 3,
+      "rights": "Article-specific reuse license must be independently recognized in JATS."
+    },
+    "zenodo": {
+      "hosts": [
+        "zenodo.org",
+        "www.zenodo.org"
+      ],
+      "decision": "allowed",
+      "mechanism": "zenodo_file",
+      "policy_url": "https://developers.zenodo.org/",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 3,
+      "official_guest_limits": "60/minute and 2000/hour, potentially lower per endpoint",
+      "rights": "Public PDF files named by OpenAlex with a supported CC license."
+    },
+    "arxiv": {
+      "hosts": [
+        "arxiv.org",
+        "www.arxiv.org",
+        "export.arxiv.org"
+      ],
+      "decision": "blocked",
+      "mechanism": "no_free_approved_bulk_pdf_route",
+      "policy_url": "https://info.arxiv.org/help/bulk_data.html",
+      "checked": "2026-11-28",
+      "rights": "Official bulk PDFs are requester-pays. Abstract metadata access is not a bulk PDF authorization."
+    },
+    "arxiv_oai": {
+      "hosts": [
+        "oaipmh.arxiv.org"
+      ],
+      "decision": "allowed",
+      "mechanism": "arxiv_oai_index",
+      "policy_url": "https://info.arxiv.org/help/oa/index.html",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 3,
+      "rights": "Official OAI GetRecord for known arXiv IDs only."
+    },
+    "arxiv_gcs": {
+      "hosts": [
+        "storage.googleapis.com"
+      ],
+      "decision": "allowed",
+      "mechanism": "arxiv_gcs_pdf",
+      "policy_url": "https://www.kaggle.com/Cornell-University/arxiv?select=arxiv-metadata-oai-snapshot.json",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 2,
+      "rights": "Anonymous access only to the record-specific versioned object with confirmed licence."
+    },
+    "pmc_cloud": {
+      "hosts": [
+        "pmc-oa-opendata.s3.amazonaws.com"
+      ],
+      "decision": "allowed",
+      "mechanism": "pmc_cloud",
+      "policy_url": "https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 1,
+      "rights": "Sponsored anonymous access. Per-version JSON licence, verified representation checksum."
+    },
+    "iop": {
+      "hosts": [
+        "iopscience.iop.org"
+      ],
+      "decision": "blocked",
+      "mechanism": "direct_mining_restricted",
+      "policy_url": "https://ioppublishing.org/legal/textanddataminingpolicy/",
+      "checked": "2026-11-28",
+      "rights": "Systematic downloads blocked, contact and possible fees for agreed supply."
+    },
+    "plos": {
+      "hosts": [
+        "journals.plos.org"
+      ],
+      "decision": "pending",
+      "mechanism": "bulk_archive_preferred",
+      "policy_url": "https://api.plos.org/text-and-data-mining.html",
+      "checked": "2026-11-28",
+      "rights": "Official corpus ZIP is available. Individual file routes discouraged for bulk; PMC can cover overlapping IDs."
+    },
+    "frontiers": {
+      "hosts": [
+        "www.frontiersin.org",
+        "frontiersin.org",
+        "public-pages-files-2025.frontiersin.org",
+        "public-pages-files-2024.frontiersin.org"
+      ],
+      "decision": "allowed",
+      "mechanism": "frontiers_pdf",
+      "policy_url": "https://www.frontiersin.org/legal/terms-and-conditions",
+      "checked": "2026-11-28",
+      "minimum_interval_seconds": 3,
+      "rights": "Terms section 14 permits public-content mining and discusses bulk downloads subject to the item licence and performance limits."
+    },
+    "osti": {
+      "hosts": [
+        "osti.gov",
+        "www.osti.gov"
+      ],
+      "decision": "pending",
+      "mechanism": "repository_review",
+      "policy_url": "https://www.osti.gov/faqs",
+      "checked": "2026-11-28",
+      "rights": "The bulk API is documented for metadata; full-text route and per-item rights require review."
+    },
+    "hal": {
+      "hosts": [
+        "hal.science",
+        "hal.archives-ouvertes.fr"
+      ],
+      "decision": "pending",
+      "mechanism": "repository_review",
+      "policy_url": "https://api.archives-ouvertes.fr/docs/",
+      "checked": "2026-11-28",
+      "rights": "Metadata API documentation alone does not establish bulk rights for deposited PDFs."
+    },
+    "openalex_content": {
+      "hosts": [
+        "content.openalex.org",
+        "openalex.org",
+        "api.openalex.org"
+      ],
+      "decision": "blocked",
+      "mechanism": "no_metered_content",
+      "policy_url": "https://help.openalex.org/access/example-costs/",
+      "checked": "2026-11-28",
+      "rights": "Full-text content endpoints are metered."
+    }
+  }
+}

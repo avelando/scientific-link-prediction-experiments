@@ -1,0 +1,15 @@
+acquisition:
+  database: ../results/preliminary_bibliography/works.sqlite
+  mode: exhaustive
+  fields: [31, 26, 28]
+  year_min: 2013
+  year_max: 2022
+  types: [article]
+  per_page: 100
+  definitive_metadata: true
+  min_abstract_tokens: 20
+  semantic_languages: [en]
+  budget:
+    free_only: true
+    free_tier_usd: "1"
+    daily_usd: "0.80"

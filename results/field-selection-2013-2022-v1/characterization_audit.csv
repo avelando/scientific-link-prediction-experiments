@@ -1,0 +1,144 @@
+check,state,detail
+run_identity,pass,field-study-2013-2022-v2
+result_state,pass,completed_with_qualifications
+taxonomy_identity,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+config_hash/results.manifest.json,pass,completed_with_qualifications
+taxonomy_link/results.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+results.manifest.json/frame_draw.jsonl.gz,pass,frame_draw.jsonl.gz
+results.manifest.json/api-samples.sqlite,pass,api-samples.sqlite
+results.manifest.json/tables/document_indicators.csv,pass,tables/document_indicators.csv
+results.manifest.json/tables/numeric_indicators.csv,pass,tables/numeric_indicators.csv
+results.manifest.json/tables/numeric_histograms.csv,pass,tables/numeric_histograms.csv
+results.manifest.json/tables/topic_diversity.csv,pass,tables/topic_diversity.csv
+results.manifest.json/tables/document_categories.csv,pass,tables/document_categories.csv
+results.manifest.json/tables/field_assignment.csv,pass,tables/field_assignment.csv
+results.manifest.json/tables/assignment_summary.csv,pass,tables/assignment_summary.csv
+results.manifest.json/tables/assignment_agreement.csv,pass,tables/assignment_agreement.csv
+results.manifest.json/tables/association_matrix.csv,pass,tables/association_matrix.csv
+results.manifest.json/tables/weight_transfer_matrix.csv,pass,tables/weight_transfer_matrix.csv
+results.manifest.json/tables/population_comparison.csv,pass,tables/population_comparison.csv
+results.manifest.json/tables/api_sample_progress.csv,pass,tables/api_sample_progress.csv
+results.manifest.json/tables/sample_design.csv,pass,tables/sample_design.csv
+results.manifest.json/tables/field_summary.csv,pass,tables/field_summary.csv
+results.manifest.json/tables/field_year_statistics.csv,pass,tables/field_year_statistics.csv
+results.manifest.json/tables/field_temporal_coverage.csv,pass,tables/field_temporal_coverage.csv
+results.manifest.json/tables/field_disruption_eligibility.csv,pass,tables/field_disruption_eligibility.csv
+results.manifest.json/tables/field_distributions.csv,pass,tables/field_distributions.csv
+results.manifest.json/tables/global_classification.csv,pass,tables/global_classification.csv
+results.manifest.json/tables/subfield_diversity.csv,pass,tables/subfield_diversity.csv
+results.manifest.json/tables/query_audit.csv,pass,tables/query_audit.csv
+results.manifest.json/tables/indicator_coverage.csv,pass,tables/indicator_coverage.csv
+results.manifest.json/tables/taxonomy_domains.csv,pass,tables/taxonomy_domains.csv
+results.manifest.json/tables/taxonomy_fields.csv,pass,tables/taxonomy_fields.csv
+results.manifest.json/tables/taxonomy_subfields.csv,pass,tables/taxonomy_subfields.csv
+results.manifest.json/tables/taxonomy_topics.csv,pass,tables/taxonomy_topics.csv
+results.manifest.json/taxonomy.json,pass,taxonomy.json
+results.manifest.json/queries.sqlite,pass,queries.sqlite
+config_hash/figures.manifest.json,pass,completed_with_qualifications
+taxonomy_link/figures.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+figures.manifest.json/results.manifest.json,pass,results.manifest.json
+figures.manifest.json/figures/01_volume.pdf,pass,figures/01_volume.pdf
+figures.manifest.json/figures/01_volume.png,pass,figures/01_volume.png
+figures.manifest.json/figures/02_years.pdf,pass,figures/02_years.pdf
+figures.manifest.json/figures/02_years.png,pass,figures/02_years.png
+figures.manifest.json/figures/03_semantic.pdf,pass,figures/03_semantic.pdf
+figures.manifest.json/figures/03_semantic.png,pass,figures/03_semantic.png
+figures.manifest.json/figures/03_semantic_descriptive.pdf,pass,figures/03_semantic_descriptive.pdf
+figures.manifest.json/figures/03_semantic_descriptive.png,pass,figures/03_semantic_descriptive.png
+figures.manifest.json/figures/05_pdf_descriptive.pdf,pass,figures/05_pdf_descriptive.pdf
+figures.manifest.json/figures/05_pdf_descriptive.png,pass,figures/05_pdf_descriptive.png
+figures.manifest.json/figures/04_bibliometric.pdf,pass,figures/04_bibliometric.pdf
+figures.manifest.json/figures/04_bibliometric.png,pass,figures/04_bibliometric.png
+figures.manifest.json/figures/05_oa.pdf,pass,figures/05_oa.pdf
+figures.manifest.json/figures/05_oa.png,pass,figures/05_oa.png
+figures.manifest.json/figures/12_summary.pdf,pass,figures/12_summary.pdf
+figures.manifest.json/figures/12_summary.png,pass,figures/12_summary.png
+figures.manifest.json/figures/06_licenses.pdf,pass,figures/06_licenses.pdf
+figures.manifest.json/figures/06_licenses.png,pass,figures/06_licenses.png
+figures.manifest.json/figures/06_versions.pdf,pass,figures/06_versions.pdf
+figures.manifest.json/figures/06_versions.png,pass,figures/06_versions.png
+figures.manifest.json/figures/07_assignment.pdf,pass,figures/07_assignment.pdf
+figures.manifest.json/figures/07_assignment.png,pass,figures/07_assignment.png
+figures.manifest.json/figures/08_entropy.pdf,pass,figures/08_entropy.pdf
+figures.manifest.json/figures/08_entropy.png,pass,figures/08_entropy.png
+figures.manifest.json/figures/08_effective.pdf,pass,figures/08_effective.pdf
+figures.manifest.json/figures/08_effective.png,pass,figures/08_effective.png
+figures.manifest.json/figures/09_association.pdf,pass,figures/09_association.pdf
+figures.manifest.json/figures/09_association.png,pass,figures/09_association.png
+figures.manifest.json/figures/10_predictor.pdf,pass,figures/10_predictor.pdf
+figures.manifest.json/figures/10_predictor.png,pass,figures/10_predictor.png
+figures.manifest.json/figures/10_validated_descriptive.pdf,pass,figures/10_validated_descriptive.pdf
+figures.manifest.json/figures/10_validated_descriptive.png,pass,figures/10_validated_descriptive.png
+figures.manifest.json/figures/11_disruption.pdf,pass,figures/11_disruption.pdf
+figures.manifest.json/figures/11_disruption.png,pass,figures/11_disruption.png
+config_hash/acquisition-58bb5a3450b5419588e6314d66ef0407.manifest.json,pass,completed
+taxonomy_link/acquisition-58bb5a3450b5419588e6314d66ef0407.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-58bb5a3450b5419588e6314d66ef0407.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-58bb5a3450b5419588e6314d66ef0407.manifest.json,pass,completed; 0 erros
+config_hash/acquisition-5b6e6ceb2c5540418b0999afa3a6ff11.manifest.json,pass,completed
+taxonomy_link/acquisition-5b6e6ceb2c5540418b0999afa3a6ff11.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-5b6e6ceb2c5540418b0999afa3a6ff11.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-5b6e6ceb2c5540418b0999afa3a6ff11.manifest.json,pass,completed; 0 erros
+config_hash/acquisition-9264a2a6059b42da8368c2f0082658be.manifest.json,pass,interrupted
+taxonomy_link/acquisition-9264a2a6059b42da8368c2f0082658be.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-9264a2a6059b42da8368c2f0082658be.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-9264a2a6059b42da8368c2f0082658be.manifest.json,pass,interrupted; 1 erros
+config_hash/acquisition-7f3b514697b4467f921906e0c7f2303a.manifest.json,pass,incomplete
+taxonomy_link/acquisition-7f3b514697b4467f921906e0c7f2303a.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-7f3b514697b4467f921906e0c7f2303a.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-7f3b514697b4467f921906e0c7f2303a.manifest.json,pass,incomplete; 0 erros
+config_hash/acquisition-c30fca7a08064faca73d331c391cf5a3.manifest.json,pass,incomplete
+taxonomy_link/acquisition-c30fca7a08064faca73d331c391cf5a3.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-c30fca7a08064faca73d331c391cf5a3.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-c30fca7a08064faca73d331c391cf5a3.manifest.json,pass,incomplete; 0 erros
+config_hash/acquisition-ac2279eb0a9644c0a16f5af823711b57.manifest.json,pass,completed
+taxonomy_link/acquisition-ac2279eb0a9644c0a16f5af823711b57.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-ac2279eb0a9644c0a16f5af823711b57.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-ac2279eb0a9644c0a16f5af823711b57.manifest.json,pass,completed; 0 erros
+config_hash/acquisition-e9446013a2b24de38678614c0317af7b.manifest.json,pass,completed_with_qualifications
+taxonomy_link/acquisition-e9446013a2b24de38678614c0317af7b.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-e9446013a2b24de38678614c0317af7b.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-e9446013a2b24de38678614c0317af7b.manifest.json,pass,completed_with_qualifications; 0 erros
+config_hash/acquisition-68612b81500a4a88aa5c12314ca4b04f.manifest.json,pass,completed_with_qualifications
+taxonomy_link/acquisition-68612b81500a4a88aa5c12314ca4b04f.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-68612b81500a4a88aa5c12314ca4b04f.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-68612b81500a4a88aa5c12314ca4b04f.manifest.json,pass,completed_with_qualifications; 0 erros
+config_hash/acquisition-d1966b90dbd447bba3bb120a1c3f96e2.manifest.json,pass,completed_with_qualifications
+taxonomy_link/acquisition-d1966b90dbd447bba3bb120a1c3f96e2.manifest.json,pass,3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62
+effective_config/acquisition-d1966b90dbd447bba3bb120a1c3f96e2.manifest.json,pass,Mesma configuração efetiva do resultado
+history/acquisition-d1966b90dbd447bba3bb120a1c3f96e2.manifest.json,pass,completed_with_qualifications; 0 erros
+latest_acquisition/taxonomy.json,pass,taxonomy.json
+latest_acquisition/queries.sqlite,pass,queries.sqlite
+latest_acquisition/api-samples.sqlite,pass,api-samples.sqlite
+sample_identity,pass,9aa21837003d610c4419a7c8a2171c190bf11aeebdf06102cd472c9c15966103
+sample_keys,pass,260 estratos; 260 previstos
+annual_keys,pass,260 estratos; 260 previstos
+design_keys,pass,260 estratos; 260 previstos
+comparison_keys,pass,260 estratos; 260 previstos
+prior_quote_vs_frozen_draw,warning,1 divergências; prevalece o diário congelado
+individual_strata_complete,pass,0 estratos ainda sem conclusão
+frozen_design_consistency,pass,"Amostra, desenho e comparação de quadros, alinhados por área e ano"
+remote_inference_excluded,pass,"Probabilidades, HT e IC ausentes no desenho remoto"
+sample_accounting,pass,Recebidos = válidos + duplicados + inválidos
+sqlite/checkpoint_state,pass,0 divergências
+sqlite/configured_design,pass,0 divergências
+sqlite/frozen_definition,pass,0 divergências
+sqlite/journal_totals,pass,0 divergências
+sqlite/missing_cell,pass,0 divergências
+sqlite/page_accounting,pass,0 divergências
+sqlite/page_identity_counts,pass,0 divergências
+sqlite/page_provenance,pass,0 divergências
+sqlite/page_sequence,pass,0 divergências
+sqlite/sqlite_quick_check,pass,0 divergências
+sqlite/stored_scope,pass,0 divergências
+database_counts,pass,Quantidade válida e semântica revalidada linha a linha
+acquisition_flag_vs_document_validation,pass,Diferença absoluta somada por estrato: 0; usa a validação documental
+query_journal,pass,1314 consultas; diário e parâmetros recuperados
+annual_to_temporal,pass,[]
+cut_keys,pass,"234 janelas de histórico, predição e emergência"
+coverage/classification_counts_differ,warning,206 ocorrências; consulte indicator_coverage.csv
+coverage/remote_inclusion_unknown,warning,1 ocorrências; consulte indicator_coverage.csv
+coverage/sample_loss_or_population_change,warning,39 ocorrências; consulte indicator_coverage.csv
+coverage/unknown_taxonomy_bucket,warning,10 ocorrências; consulte indicator_coverage.csv
+thematic_normalization,pass,Soma de pesos por método no estrato e matriz condicional
+thematic_global_observed_mass,pass,"Atribuições primária, uniforme e ponderada conservam massa observada"

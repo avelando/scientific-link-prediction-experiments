@@ -1,0 +1,601 @@
+method,position,a,b,score,label
+common_neighbors,1,aims,context,38.0,0
+common_neighbors,2,network,system,37.0,1
+common_neighbors,3,influence,network,33.0,0
+common_neighbors,4,dynamical system,equation,28.0,0
+common_neighbors,5,complex network,social,26.0,0
+common_neighbors,6,influence maximization,network,25.0,0
+common_neighbors,7,magnetic field,mass,25.0,0
+common_neighbors,8,cern sps,large hadron collider,24.0,0
+common_neighbors,9,community detection,link prediction,24.0,1
+common_neighbors,10,energy,magnetic field,24.0,0
+common_neighbors,11,background and purpose,dose,23.0,0
+common_neighbors,12,black hole,field,23.0,0
+common_neighbors,13,context,quantum,23.0,0
+common_neighbors,14,magnetic field,system,23.0,0
+common_neighbors,15,cern sps,hadron collider,22.0,0
+common_neighbors,16,complex,social network,22.0,0
+common_neighbors,17,context,line,22.0,1
+common_neighbors,18,optical,quantum,22.0,1
+common_neighbors,19,quantum,solution,22.0,0
+common_neighbors,20,nonlinear,wave solution,21.0,0
+common_neighbors,21,black hole,gravitational,20.0,0
+common_neighbors,22,black hole,neutron,20.0,0
+common_neighbors,23,cern sps,large hadron,20.0,0
+common_neighbors,24,complex network,quantum,20.0,0
+common_neighbors,25,context,energy,20.0,1
+common_neighbors,26,density functional theory,quantum,20.0,0
+common_neighbors,27,energy,property,20.0,0
+common_neighbors,28,gravitational,magnetic,20.0,0
+common_neighbors,29,nonlinear evolution equation,nonlinear schrödinger equation,20.0,0
+common_neighbors,30,background and purpose,body radiation therapy,19.0,1
+common_neighbors,31,black hole,system,19.0,0
+common_neighbors,32,complex network,influence,19.0,0
+common_neighbors,33,context,star-forming region,19.0,0
+common_neighbors,34,context,wave,19.0,0
+common_neighbors,35,deep learning,network,19.0,0
+common_neighbors,36,equation,hirota bilinear,19.0,0
+common_neighbors,37,field,system,19.0,0
+common_neighbors,38,gas,star,19.0,0
+common_neighbors,39,kdv equation,solution,19.0,0
+common_neighbors,40,nonlinear evolution equation,schrödinger equation,19.0,0
+common_neighbors,41,partial differential equation,schrödinger equation,19.0,0
+common_neighbors,42,quantum mechanics,state,19.0,0
+common_neighbors,43,standard model,theory,19.0,0
+common_neighbors,44,star,x-ray,19.0,0
+common_neighbors,45,community detection,influence,18.0,0
+common_neighbors,46,complex network,online social network,18.0,0
+common_neighbors,47,constant,energy,18.0,0
+common_neighbors,48,context,plasma,18.0,0
+common_neighbors,49,context,theory,18.0,0
+common_neighbors,50,machine learning,network,18.0,1
+common_neighbors,51,network,social network based,18.0,0
+common_neighbors,52,nonlinear schrödinger,wave,18.0,0
+common_neighbors,53,particle,theory,18.0,0
+common_neighbors,54,schrödinger equation,wave,18.0,0
+common_neighbors,55,social network,system,18.0,0
+common_neighbors,56,background and purpose,stereotactic body radiation,17.0,1
+common_neighbors,57,cms experiment,large hadron collider,17.0,0
+common_neighbors,58,community,information,17.0,0
+common_neighbors,59,community detection,influence maximization,17.0,0
+common_neighbors,60,complex network,influence maximization,17.0,0
+common_neighbors,61,constant,quantum,17.0,0
+common_neighbors,62,context,source,17.0,1
+common_neighbors,63,dark energy,theory,17.0,0
+common_neighbors,64,dark matter,magnetic field,17.0,0
+common_neighbors,65,dielectric barrier discharge,plasma jet,17.0,0
+common_neighbors,66,differential equation,nonlinear schrödinger,17.0,0
+common_neighbors,67,dynamical system,partial differential equation,17.0,0
+common_neighbors,68,energy,temperature,17.0,0
+common_neighbors,69,equation,theory,17.0,0
+common_neighbors,70,galaxy,magnetic field,17.0,0
+common_neighbors,71,injector upgrade,large hadron,17.0,0
+common_neighbors,72,lhc,proton synchrotron,17.0,0
+common_neighbors,73,magnetic field,wave,17.0,0
+common_neighbors,74,mass,theory,17.0,1
+common_neighbors,75,modulated arc therapy,monte carlo,17.0,1
+common_neighbors,76,node,online social,17.0,1
+common_neighbors,77,nonlinear evolution equation,nonlinear schrödinger,17.0,0
+common_neighbors,78,nonlinear schrödinger equation,wave,17.0,0
+common_neighbors,79,recent year,structure,17.0,0
+common_neighbors,80,black hole,electron,16.0,0
+common_neighbors,81,black hole,formula,16.0,0
+common_neighbors,82,black hole,light,16.0,0
+common_neighbors,83,cern,super proton synchrotron,16.0,0
+common_neighbors,84,charge,energy,16.0,0
+common_neighbors,85,cms experiment,large hadron,16.0,0
+common_neighbors,86,community detection,prediction,16.0,0
+common_neighbors,87,cosmological constant,matter,16.0,0
+common_neighbors,88,dimension,solution,16.0,0
+common_neighbors,89,energy,solution,16.0,0
+common_neighbors,90,field,mass,16.0,0
+common_neighbors,91,field,neutron star,16.0,0
+common_neighbors,92,magnetic,quantum,16.0,0
+common_neighbors,93,magnetic field,matter,16.0,0
+common_neighbors,94,magnetic field,ngc,16.0,0
+common_neighbors,95,mass,plasma,16.0,0
+common_neighbors,96,matter,time,16.0,0
+common_neighbors,97,network,public opinion,16.0,0
+common_neighbors,98,state,structure,16.0,0
+common_neighbors,99,angular momentum,quantum,15.0,0
+common_neighbors,100,angular momentum,wave,15.0,0
+jaccard,1,international des,international reference,0.47058823529411764,1
+jaccard,2,medium-energy x-ray,ray beam,0.4666666666666667,0
+jaccard,3,fundamental parameter,spectroscopic observation,0.42105263157894735,0
+jaccard,4,aden governorate,basrah governorate,0.3888888888888889,0
+jaccard,5,perpendicular magnetic tunnel,torque magnetic,0.3888888888888889,0
+jaccard,6,american association,dimensional conformal,0.38461538461538464,0
+jaccard,7,american association,dimensional conformal radiation,0.38461538461538464,0
+jaccard,8,bose-einstein condensation,order nonlinear,0.38461538461538464,0
+jaccard,9,medium-energy x-ray range,ray beam,0.38461538461538464,0
+jaccard,10,compressed sensing,efficient solution,0.36363636363636365,0
+jaccard,11,lhc proton-proton,pair production cross,0.36363636363636365,0
+jaccard,12,lhc proton-proton collision,pair production cross,0.36363636363636365,0
+jaccard,13,air-kerma standard,medium-energy x-ray range,0.35294117647058826,1
+jaccard,14,bipm key,medium-energy x-ray range,0.35294117647058826,0
+jaccard,15,lie symmetry approach,linear partial differential,0.3333333333333333,0
+jaccard,16,linac coherent,thoma jefferson national,0.3333333333333333,0
+jaccard,17,resonance ion,upper hybrid,0.3333333333333333,0
+jaccard,18,crimean astrophysical observatory,fundamental parameter,0.32,0
+jaccard,19,dimensional foka,finding exact,0.3157894736842105,0
+jaccard,20,dimensional foka equation,finding exact,0.3157894736842105,0
+jaccard,21,anisotropic analytical,quality assurance tool,0.3076923076923077,0
+jaccard,22,anisotropic analytical algorithm,quality assurance tool,0.3076923076923077,0
+jaccard,23,existing community detection,great significance,0.3076923076923077,0
+jaccard,24,hand-held system,x-ray tube,0.3076923076923077,0
+jaccard,25,lhc transfer line,machine protection system,0.3076923076923077,0
+jaccard,26,mobile and hand-held,x-ray tube,0.3076923076923077,0
+jaccard,27,patient-specific quality assurance,quality assurance tool,0.3,0
+jaccard,28,fast wire scanner,mode coupling instability,0.29411764705882354,0
+jaccard,29,mode coupling instability,wire scanner,0.29411764705882354,0
+jaccard,30,basis set limit,ground and excited,0.2857142857142857,0
+jaccard,31,basis set limit,spectroscopic constant,0.2857142857142857,0
+jaccard,32,conceptual design report,european strategy,0.2857142857142857,0
+jaccard,33,early stage,neutron imaging technique,0.2857142857142857,0
+jaccard,34,energy frontier,european strategy,0.2857142857142857,0
+jaccard,35,good agreement,paradigm shift,0.2857142857142857,0
+jaccard,36,higg inflation,standard model-like higg,0.2857142857142857,0
+jaccard,37,laser deposition method,substrate by pulsed,0.2857142857142857,0
+jaccard,38,lrs bianchi,lyra geometry,0.2857142857142857,0
+jaccard,39,lrs bianchi type,lyra geometry,0.2857142857142857,0
+jaccard,40,proton physics,proton run,0.2777777777777778,0
+jaccard,41,proton physics operation,proton run,0.2777777777777778,0
+jaccard,42,beam dump system,luminosity large,0.2631578947368421,0
+jaccard,43,lhc injector chain,mode coupling instability,0.2631578947368421,0
+jaccard,44,coherent electron,laser ion source,0.2608695652173913,0
+jaccard,45,air-kerma standard,dose to water,0.25,0
+jaccard,46,bipm key,dose to water,0.25,0
+jaccard,47,compact array,millimeter,0.25,0
+jaccard,48,density of state,fast computation,0.25,0
+jaccard,49,dose to water,ray beam,0.25,0
+jaccard,50,exact soliton solution,iteration,0.25,0
+jaccard,51,instability threshold,vector-boson fusion,0.25,0
+jaccard,52,korteweg-de,korteweg-de vry system,0.25,0
+jaccard,53,lhc proton-proton,vector-boson fusion,0.25,0
+jaccard,54,lhc proton-proton collision,vector-boson fusion,0.25,0
+jaccard,55,parametric nikiforov-uvarov method,standard perturbation theory,0.25,0
+jaccard,56,patient-specific quality assurance,portal dosimetry,0.25,0
+jaccard,57,beam transfer,nucleus collision,0.2413793103448276,0
+jaccard,58,confinement fusion implosion,ignition experiment,0.23809523809523808,0
+jaccard,59,beam dump system,instability threshold,0.23076923076923078,0
+jaccard,60,beam dumping system,cern aims,0.23076923076923078,0
+jaccard,61,beam transfer,instability threshold,0.23076923076923078,0
+jaccard,62,black hole information,hole horizon,0.23076923076923078,0
+jaccard,63,brownian dynamics,harmonic trap,0.23076923076923078,0
+jaccard,64,bubble cluster,implementation,0.23076923076923078,0
+jaccard,65,classical random,complex number,0.23076923076923078,0
+jaccard,66,classical random walk,complex number,0.23076923076923078,0
+jaccard,67,complex number,finite graph,0.23076923076923078,0
+jaccard,68,coronary artery,heisenberg uncertainty principle,0.23076923076923078,0
+jaccard,69,coronary artery system,heisenberg uncertainty principle,0.23076923076923078,0
+jaccard,70,dispersion suppressor,instability threshold,0.23076923076923078,0
+jaccard,71,equation approach,stochastic processe,0.23076923076923078,0
+jaccard,72,finding exact,foka equation,0.23076923076923078,0
+jaccard,73,heavy resonance decaying,instability threshold,0.23076923076923078,0
+jaccard,74,higg physics,instability threshold,0.23076923076923078,0
+jaccard,75,high excitation energy,intermediate energy,0.23076923076923078,0
+jaccard,76,hole horizon,hole information,0.23076923076923078,0
+jaccard,77,hole horizon,hole information paradox,0.23076923076923078,0
+jaccard,78,hole horizon,information paradox,0.23076923076923078,0
+jaccard,79,instability threshold,machine protection system,0.23076923076923078,0
+jaccard,80,instability threshold,proton run,0.23076923076923078,0
+jaccard,81,pair production cross,vector-boson fusion,0.23076923076923078,0
+jaccard,82,accelerator photon beam,international des,0.22727272727272727,0
+jaccard,83,atmospheric pressure helium,plasma jet generated,0.22727272727272727,0
+jaccard,84,beam dump system,energy deposition study,0.22727272727272727,0
+jaccard,85,beam transfer,ecr ion source,0.22727272727272727,0
+jaccard,86,beam transfer,lhc proton beam,0.22727272727272727,0
+jaccard,87,beta decay experiment,lepton number violation,0.22727272727272727,0
+jaccard,88,beta decay experiment,number violation,0.22727272727272727,0
+jaccard,89,epitaxially grown,nucleation layer,0.22727272727272727,0
+jaccard,90,gained much attention,great significance,0.22727272727272727,0
+jaccard,91,graphene plasmon,rayleigh scattering,0.22727272727272727,0
+jaccard,92,klein-gordon equation,standard perturbation theory,0.22727272727272727,0
+jaccard,93,portal dosimetry,quality assurance tool,0.22727272727272727,0
+jaccard,94,present a mathematical,present an analysis,0.22727272727272727,0
+jaccard,95,klein-gordon equation,screened coulomb,0.22580645161290322,0
+jaccard,96,beam transfer,fixed target,0.2222222222222222,0
+jaccard,97,communication protocol,communication protocol based,0.2222222222222222,0
+jaccard,98,international reference,quantité de matière,0.2222222222222222,0
+jaccard,99,nitride high,thermal resistance,0.2222222222222222,0
+jaccard,100,international des,reference system,0.21621621621621623,0
+adamic_adar,1,network,system,8.3389697417,1
+adamic_adar,2,aims,context,7.8491595213,0
+adamic_adar,3,influence,network,7.4370092359,0
+adamic_adar,4,dynamical system,equation,7.1171688804,0
+adamic_adar,5,magnetic field,system,5.8752130783,0
+adamic_adar,6,cern sps,large hadron collider,5.8655657137,0
+adamic_adar,7,complex network,social,5.6875290816,0
+adamic_adar,8,influence maximization,network,5.6293747213,0
+adamic_adar,9,cern sps,hadron collider,5.2530970229,0
+adamic_adar,10,magnetic field,mass,5.0523123204,0
+adamic_adar,11,background and purpose,dose,5.0087893352,0
+adamic_adar,12,community detection,link prediction,4.9331961739,1
+adamic_adar,13,energy,magnetic field,4.8831071403,0
+adamic_adar,14,cern sps,large hadron,4.7831656648,0
+adamic_adar,15,context,star-forming region,4.7607563424,0
+adamic_adar,16,complex,social network,4.7375010862,0
+adamic_adar,17,context,line,4.7097372509,1
+adamic_adar,18,context,quantum,4.6747011786,0
+adamic_adar,19,optical,quantum,4.6587909049,1
+adamic_adar,20,black hole,field,4.5648508667,0
+adamic_adar,21,complex network,influence,4.4837520118,0
+adamic_adar,22,nonlinear evolution equation,nonlinear schrödinger equation,4.4581006742,0
+adamic_adar,23,background and purpose,body radiation therapy,4.3427812835,1
+adamic_adar,24,black hole,gravitational,4.3406652664,0
+adamic_adar,25,equation,hirota bilinear,4.3178692673,0
+adamic_adar,26,complex network,quantum,4.2105926487,0
+adamic_adar,27,network,social network based,4.2064592582,0
+adamic_adar,28,modulated arc therapy,monte carlo,4.1896038154,1
+adamic_adar,29,kdv equation,solution,4.1812517842,0
+adamic_adar,30,quantum mechanics,state,4.1777955824,0
+adamic_adar,31,quantum,solution,4.1680170629,0
+adamic_adar,32,standard model,theory,4.1050781595,0
+adamic_adar,33,density functional theory,quantum,4.0988779084,0
+adamic_adar,34,nonlinear evolution equation,schrödinger equation,4.0878007654,0
+adamic_adar,35,deep learning,network,4.0762413184,0
+adamic_adar,36,dielectric barrier discharge,plasma jet,4.0741985033,0
+adamic_adar,37,complex network,online social network,4.0518553641,0
+adamic_adar,38,black hole,neutron,4.0389219747,0
+adamic_adar,39,injector upgrade,large hadron,3.9938333065,0
+adamic_adar,40,lhc,proton synchrotron,3.9814556264,0
+adamic_adar,41,social network,system,3.9731577866,0
+adamic_adar,42,complex network,influence maximization,3.9698106157,0
+adamic_adar,43,gravitational,magnetic,3.9676160221,0
+adamic_adar,44,nonlinear,wave solution,3.933120938,0
+adamic_adar,45,cms experiment,large hadron collider,3.8948216142,0
+adamic_adar,46,context,wave,3.8820425021,0
+adamic_adar,47,energy,property,3.8812671907,0
+adamic_adar,48,background and purpose,stereotactic body radiation,3.8710632539,1
+adamic_adar,49,schrödinger equation,wave,3.8347868316,0
+adamic_adar,50,context,energy,3.8333792257,1
+adamic_adar,51,machine learning,network,3.8274656086,1
+adamic_adar,52,node,online social,3.7938814683,1
+adamic_adar,53,star,x-ray,3.7930022319,0
+adamic_adar,54,constant,energy,3.7831564456,0
+adamic_adar,55,community detection,influence,3.7638569583,0
+adamic_adar,56,particle,theory,3.7436088956,0
+adamic_adar,57,gas,star,3.7289715369,0
+adamic_adar,58,cern,super proton synchrotron,3.7245292354,0
+adamic_adar,59,partial differential equation,schrödinger equation,3.7012698218,0
+adamic_adar,60,nonlinear evolution equation,nonlinear schrödinger,3.693846173,0
+adamic_adar,61,nonlinear schrödinger,wave,3.6594856097,0
+adamic_adar,62,cms experiment,large hadron,3.6594441586,0
+adamic_adar,63,community detection,influence maximization,3.6522909598,0
+adamic_adar,64,monte carlo,volumetric modulated arc,3.6378582996,1
+adamic_adar,65,galaxy,magnetic field,3.6102105839,0
+adamic_adar,66,constant,quantum,3.5389646784,0
+adamic_adar,67,black hole,formula,3.5196179034,0
+adamic_adar,68,atla detector,higg,3.5037019009,0
+adamic_adar,69,black hole,system,3.4985971132,0
+adamic_adar,70,dark matter,magnetic field,3.446615929,0
+adamic_adar,71,disc,disk,3.4304572616,0
+adamic_adar,72,context,plasma,3.4167751597,0
+adamic_adar,73,lax pair,solution,3.4166626058,0
+adamic_adar,74,field,system,3.4111612959,0
+adamic_adar,75,complex network,online social,3.388973283,0
+adamic_adar,76,dynamical system,partial differential equation,3.3852540151,0
+adamic_adar,77,deep learning,neural,3.3787969431,0
+adamic_adar,78,context,theory,3.370452047,0
+adamic_adar,79,exact solution,extended direct algebraic,3.3696619911,0
+adamic_adar,80,community,information,3.3675772682,0
+adamic_adar,81,dark energy,theory,3.3671562687,0
+adamic_adar,82,cms experiment,hadron collider,3.3560310831,0
+adamic_adar,83,nonlinear schrödinger equation,wave,3.3448276293,0
+adamic_adar,84,mass,theory,3.3363586396,1
+adamic_adar,85,energy,gravity,3.3307930774,0
+adamic_adar,86,dynamical system,wave,3.3120311344,0
+adamic_adar,87,equation,theory,3.3040633547,0
+adamic_adar,88,context,source,3.3027878768,1
+adamic_adar,89,differential equation,nonlinear schrödinger,3.2900900395,0
+adamic_adar,90,community detection,network based,3.2899274691,0
+adamic_adar,91,differential equation,model order reduction,3.2827008477,0
+adamic_adar,92,dimension,solution,3.2776767043,0
+adamic_adar,93,lhc,super proton,3.2774958895,0
+adamic_adar,94,lhc,super proton synchrotron,3.2774958895,0
+adamic_adar,95,high-luminosity lhc,proton synchrotron,3.2725331994,0
+adamic_adar,96,neural,partial differential equation,3.2702320762,1
+adamic_adar,97,network,random graph,3.2682654273,0
+adamic_adar,98,external magnetic field,system,3.2674946477,0
+adamic_adar,99,energy,temperature,3.2670177494,0
+adamic_adar,100,context,universe,3.2633583898,0
+resource_allocation,1,dynamical system,equation,0.6881683611,0
+resource_allocation,2,magnetic field,system,0.6817652443,0
+resource_allocation,3,network,system,0.5927181747,1
+resource_allocation,4,external magnetic field,system,0.5594301007,0
+resource_allocation,5,linac coherent,thoma jefferson national,0.5307528729,0
+resource_allocation,6,einstein s general,gravitational field,0.529610161,0
+resource_allocation,7,hand-held system,x-ray fluorescence,0.5066515811,0
+resource_allocation,8,hand-held system,x-ray tube,0.5066515811,0
+resource_allocation,9,mobile and hand-held,x-ray fluorescence,0.5066515811,0
+resource_allocation,10,mobile and hand-held,x-ray tube,0.5066515811,0
+resource_allocation,11,einstein s general,theory of relativity,0.5060240964,0
+resource_allocation,12,moduli space,perturbation theory,0.4878217954,0
+resource_allocation,13,influence,network,0.4767501898,0
+resource_allocation,14,cern sps,large hadron collider,0.456935822,0
+resource_allocation,15,light emitting diode,light-emitting diode,0.4350021513,0
+resource_allocation,16,factor,treatment planning,0.4147477647,0
+resource_allocation,17,reference system,united state,0.414257153,0
+resource_allocation,18,russian federation,united state,0.414257153,0
+resource_allocation,19,absorbed dose,international des,0.4119261507,0
+resource_allocation,20,hierarchy,nonlinear evolution equation,0.4111862844,0
+resource_allocation,21,monte carlo,total body irradiation,0.4077205882,0
+resource_allocation,22,flowing liquid cathode,glow discharge,0.4062465312,0
+resource_allocation,23,exact solution,extended direct algebraic,0.4040135815,0
+resource_allocation,24,context,star-forming region,0.4022051884,0
+resource_allocation,25,cern long shutdown,high energy,0.3920086858,0
+resource_allocation,26,future high energy,proton synchrotron,0.3821012999,0
+resource_allocation,27,theoretically analyzed,transfer matrix,0.3798708317,0
+resource_allocation,28,neural,partial differential equation,0.379037448,1
+resource_allocation,29,cern sps,hadron collider,0.3781259845,0
+resource_allocation,30,influence maximization,network,0.3772952414,0
+resource_allocation,31,aims,context,0.3767686991,0
+resource_allocation,32,bipm,medium-energy x-ray,0.3766928648,0
+resource_allocation,33,modulated arc therapy,monte carlo,0.3735489266,1
+resource_allocation,34,district,natural radionuclide,0.373015873,0
+resource_allocation,35,gamma-ray spectrometer,natural radionuclide,0.373015873,0
+resource_allocation,36,complex network,influence,0.371087789,0
+resource_allocation,37,equation,external magnetic field,0.3707428164,0
+resource_allocation,38,coupled,external magnetic field,0.3630007716,0
+resource_allocation,39,fluid dynamics,strongly coupled,0.3627588341,0
+resource_allocation,40,lax pair,nonlinear evolution equation,0.361884385,0
+resource_allocation,41,hubble space telescope,nearby galaxy ngc,0.3584270754,0
+resource_allocation,42,nearby galaxy ngc,space telescope acs,0.3584270754,0
+resource_allocation,43,flow,molecular dynamics,0.358273838,0
+resource_allocation,44,asymptotic dynamics,continuum limit,0.3582428582,0
+resource_allocation,45,continuum limit,winfree,0.3582428582,0
+resource_allocation,46,external magnetic field,integrable,0.3571428571,0
+resource_allocation,47,flow,fluid dynamics,0.3561580374,0
+resource_allocation,48,complex network,social,0.3530612422,0
+resource_allocation,49,neural,partial differential,0.3524851604,1
+resource_allocation,50,secret sharing scheme,secure data,0.3507142857,0
+resource_allocation,51,secret sharing scheme,wireless sensor network,0.3507142857,0
+resource_allocation,52,crimean astrophysical observatory,fundamental parameter,0.3495782122,0
+resource_allocation,53,fundamental parameter,spectroscopic observation,0.3495782122,0
+resource_allocation,54,cern sps,large hadron,0.3495545559,0
+resource_allocation,55,network,social network based,0.3488493963,0
+resource_allocation,56,computational fluid dynamics,dusty plasma,0.3488336225,0
+resource_allocation,57,computational fluid dynamics,shear flow,0.3488336225,0
+resource_allocation,58,computational fluid dynamics,strongly coupled,0.3488336225,0
+resource_allocation,59,klein-gordon equation,nikiforov-uvarov method,0.3480589303,0
+resource_allocation,60,klein-gordon equation,screened coulomb,0.3480589303,0
+resource_allocation,61,nikiforov-uvarov method,relativistic wave equation,0.3480589303,0
+resource_allocation,62,relativistic wave equation,screened coulomb,0.3480589303,0
+resource_allocation,63,based saturable absorber,fiber laser,0.3478947491,0
+resource_allocation,64,bilinear form,lump solution,0.34726846,0
+resource_allocation,65,dusty plasma,fluid dynamics,0.345074224,0
+resource_allocation,66,dusty plasma,molecular dynamics,0.345074224,0
+resource_allocation,67,fluid dynamics,shear flow,0.345074224,0
+resource_allocation,68,molecular dynamics,shear flow,0.345074224,0
+resource_allocation,69,molecular dynamics,strongly coupled,0.345074224,0
+resource_allocation,70,bound state solution,extended quantum mechanics,0.3401320803,0
+resource_allocation,71,extended quantum mechanics,nikiforov-uvarov method,0.3401320803,0
+resource_allocation,72,shallow water wave,water equation,0.3335806687,0
+resource_allocation,73,bound state solution,present research paper,0.3322580645,0
+resource_allocation,74,bound state solution,recent study,0.3322580645,0
+resource_allocation,75,bound state solution,standard perturbation theory,0.3322580645,0
+resource_allocation,76,extended quantum mechanics,parametric nikiforov-uvarov method,0.3322580645,0
+resource_allocation,77,nikiforov-uvarov method,present research paper,0.3322580645,0
+resource_allocation,78,nikiforov-uvarov method,recent study,0.3322580645,0
+resource_allocation,79,nikiforov-uvarov method,standard perturbation theory,0.3322580645,0
+resource_allocation,80,parametric nikiforov-uvarov method,present research paper,0.3322580645,0
+resource_allocation,81,parametric nikiforov-uvarov method,recent study,0.3322580645,0
+resource_allocation,82,parametric nikiforov-uvarov method,standard perturbation theory,0.3322580645,0
+resource_allocation,83,private,quantum communication system,0.3320825516,0
+resource_allocation,84,quantum communication system,query,0.3320825516,0
+resource_allocation,85,optical element,spectral range,0.3311688312,0
+resource_allocation,86,theory of relativity,universe,0.3302696679,0
+resource_allocation,87,grover search,quantum,0.3298830045,0
+resource_allocation,88,alpha guard,ambient gamma dose,0.3291925466,0
+resource_allocation,89,alpha guard,gamma dose,0.3291925466,0
+resource_allocation,90,ambient gamma dose,fast fourier transform,0.3291925466,0
+resource_allocation,91,fast fourier transform,gamma dose,0.3291925466,0
+resource_allocation,92,atla detector,higg,0.3270083099,0
+resource_allocation,93,dimensional,lump solution,0.3262438423,0
+resource_allocation,94,chaotic circuit system,complex modified,0.3262237762,0
+resource_allocation,95,chaotic circuit system,function projective,0.3262237762,0
+resource_allocation,96,chaotic circuit system,modified function,0.3262237762,0
+resource_allocation,97,dielectric barrier discharge,plasma jet,0.3255854664,0
+resource_allocation,98,cosmological,part,0.3239644672,0
+resource_allocation,99,international des,international reference,0.3233480621,1
+resource_allocation,100,international des,reference system,0.3233480621,0
+preferential_attachment,1,quantum,social network,1987296.0,0
+preferential_attachment,2,context,quantum,1958848.0,0
+preferential_attachment,3,network,system,1811300.0,1
+preferential_attachment,4,magnetic field,system,1790650.0,0
+preferential_attachment,5,monte carlo,quantum,1633728.0,0
+preferential_attachment,6,black hole,system,1582675.0,0
+preferential_attachment,7,magnetic,quantum,1519936.0,0
+preferential_attachment,8,magnetic field,network,1490792.0,0
+preferential_attachment,9,complex network,quantum,1487424.0,0
+preferential_attachment,10,social network,system,1442550.0,0
+preferential_attachment,11,plasma,quantum,1402080.0,0
+preferential_attachment,12,photonic crystal,quantum,1400048.0,0
+preferential_attachment,13,quantum,x-ray,1363472.0,0
+preferential_attachment,14,black hole,network,1317644.0,0
+preferential_attachment,15,chaotic system,quantum,1310640.0,0
+preferential_attachment,16,density functional theory,quantum,1237488.0,0
+preferential_attachment,17,quantum,standard model,1229360.0,0
+preferential_attachment,18,magnetic field,social network,1187292.0,0
+preferential_attachment,19,monte carlo,system,1185900.0,0
+preferential_attachment,20,community detection,quantum,1184656.0,0
+preferential_attachment,21,large hadron collider,quantum,1184656.0,0
+preferential_attachment,22,quantum,star,1184656.0,0
+preferential_attachment,23,context,network,1183792.0,0
+preferential_attachment,24,dark matter,system,1144600.0,0
+preferential_attachment,25,partial differential equation,quantum,1091184.0,0
+preferential_attachment,26,black hole,social network,1049394.0,0
+preferential_attachment,27,plasma,system,1017750.0,0
+preferential_attachment,28,photonic crystal,system,1016275.0,0
+preferential_attachment,29,magnetic field,noise,1008834.0,0
+preferential_attachment,30,quantum,solution,1005840.0,0
+preferential_attachment,31,field,system,1004475.0,0
+preferential_attachment,32,hadron collider,quantum,1003808.0,0
+preferential_attachment,33,monte carlo,network,987312.0,0
+preferential_attachment,34,electric field,quantum,973328.0,0
+preferential_attachment,35,dynamical system,quantum,957072.0,0
+preferential_attachment,36,dark matter,network,952928.0,0
+preferential_attachment,37,context,social network,942792.0,0
+preferential_attachment,38,dark matter,magnetic field,942064.0,0
+preferential_attachment,39,large hadron,quantum,930656.0,0
+preferential_attachment,40,magnetic,network,918544.0,0
+preferential_attachment,41,equation,network,917316.0,0
+preferential_attachment,42,equation,magnetic field,906858.0,0
+preferential_attachment,43,standard model,system,892375.0,0
+preferential_attachment,44,black hole,noise,891663.0,0
+preferential_attachment,45,complex network,magnetic field,888648.0,0
+preferential_attachment,46,quantum,social,879856.0,0
+preferential_attachment,47,black hole,monte carlo,862692.0,0
+preferential_attachment,48,quantum,radiation therapy,861568.0,0
+preferential_attachment,49,community detection,system,859925.0,0
+preferential_attachment,50,large hadron collider,system,859925.0,0
+preferential_attachment,51,orbital angular momentum,quantum,849376.0,0
+preferential_attachment,52,network,plasma,847320.0,0
+preferential_attachment,53,network,photonic crystal,846092.0,0
+preferential_attachment,54,magnetic field,photonic crystal,836446.0,0
+preferential_attachment,55,network,x-ray,823988.0,0
+preferential_attachment,56,differential equation,quantum,820928.0,0
+preferential_attachment,57,field theory,system,814200.0,0
+preferential_attachment,58,noise,social network,812718.0,0
+preferential_attachment,59,context,noise,801084.0,0
+preferential_attachment,60,galaxy,quantum,792480.0,0
+preferential_attachment,61,chaotic system,network,792060.0,0
+preferential_attachment,62,black hole,complex network,785436.0,0
+preferential_attachment,63,chaotic system,magnetic field,783030.0,0
+preferential_attachment,64,context,monte carlo,775056.0,0
+preferential_attachment,65,magnetic field,neural network,769676.0,0
+preferential_attachment,66,atmospheric pressure,quantum,759968.0,0
+preferential_attachment,67,dark matter,social network,758928.0,0
+preferential_attachment,68,community,quantum,753872.0,0
+preferential_attachment,69,angular momentum,quantum,751840.0,0
+preferential_attachment,70,fiber laser,quantum,751840.0,0
+preferential_attachment,71,formula,quantum,749808.0,0
+preferential_attachment,72,context,dark matter,748064.0,0
+preferential_attachment,73,density functional theory,network,747852.0,0
+preferential_attachment,74,network,standard model,742940.0,0
+preferential_attachment,75,black hole,plasma,740370.0,0
+preferential_attachment,76,density functional theory,magnetic field,739326.0,0
+preferential_attachment,77,black hole,photonic crystal,739297.0,0
+preferential_attachment,78,magnetic field,standard model,734470.0,0
+preferential_attachment,79,magnetic,social network,731544.0,0
+preferential_attachment,80,black hole,field,730713.0,0
+preferential_attachment,81,equation,social network,730566.0,0
+preferential_attachment,82,quantum,wave solution,729488.0,0
+preferential_attachment,83,hadron collider,system,728650.0,0
+preferential_attachment,84,dielectric barrier discharge,quantum,721360.0,0
+preferential_attachment,85,context,equation,720108.0,0
+preferential_attachment,86,large hadron collider,network,715924.0,0
+preferential_attachment,87,network,star,715924.0,0
+preferential_attachment,88,network,schrödinger equation,714696.0,0
+preferential_attachment,89,community detection,magnetic field,707762.0,0
+preferential_attachment,90,large hadron collider,magnetic field,707762.0,0
+preferential_attachment,91,monte carlo simulation,quantum,707136.0,0
+preferential_attachment,92,electric field,system,706525.0,0
+preferential_attachment,93,machine learning,system,706525.0,0
+preferential_attachment,94,energy,network,706100.0,0
+preferential_attachment,95,complex network,context,705648.0,0
+preferential_attachment,96,density functional,quantum,705104.0,0
+preferential_attachment,97,energy,magnetic field,698050.0,0
+preferential_attachment,98,functional theory,quantum,694944.0,0
+preferential_attachment,99,black hole,chaotic system,692085.0,0
+preferential_attachment,100,network,quantum mechanics,691364.0,0
+popularity,1,quantum,social network,43299.0,0
+popularity,2,context,quantum,36507.0,0
+popularity,3,network,system,34254.0,1
+popularity,4,magnetic field,system,32076.0,0
+popularity,5,monte carlo,quantum,30847.0,0
+popularity,6,black hole,system,30294.0,0
+popularity,7,social network,system,30294.0,0
+popularity,8,magnetic,quantum,29432.0,0
+popularity,9,complex network,quantum,28866.0,0
+popularity,10,magnetic field,network,28026.0,0
+popularity,11,chaotic system,quantum,27451.0,0
+popularity,12,large hadron collider,quantum,27451.0,0
+popularity,13,black hole,network,26469.0,0
+popularity,14,community detection,quantum,26319.0,0
+popularity,15,density functional theory,quantum,25470.0,0
+popularity,16,photonic crystal,quantum,25470.0,0
+popularity,17,plasma,quantum,25187.0,0
+popularity,18,magnetic field,social network,24786.0,0
+popularity,19,hadron collider,quantum,23772.0,0
+popularity,20,quantum,x-ray,23489.0,0
+popularity,21,black hole,social network,23409.0,0
+popularity,22,quantum,standard model,22640.0,0
+popularity,23,quantum,star,22640.0,0
+popularity,24,partial differential equation,quantum,22357.0,0
+popularity,25,context,network,22317.0,0
+popularity,26,large hadron,quantum,22074.0,0
+popularity,27,dark matter,system,21978.0,0
+popularity,28,monte carlo,system,21582.0,0
+popularity,29,context,social network,19737.0,0
+popularity,30,large hadron collider,system,19206.0,0
+popularity,31,dark matter,network,19203.0,0
+popularity,32,quantum,social,18961.0,0
+popularity,33,monte carlo,network,18857.0,0
+popularity,34,field,system,18810.0,0
+popularity,35,quantum,solution,18678.0,0
+popularity,36,community detection,system,18414.0,0
+popularity,37,magnetic,network,17992.0,0
+popularity,38,dark matter,magnetic field,17982.0,0
+popularity,39,photonic crystal,system,17820.0,0
+popularity,40,plasma,system,17622.0,0
+popularity,41,magnetic field,noise,17496.0,0
+popularity,42,dynamical system,quantum,17263.0,0
+popularity,43,electric field,quantum,17263.0,0
+popularity,44,dark matter,social network,16983.0,0
+popularity,45,differential equation,quantum,16980.0,0
+popularity,46,orbital angular momentum,quantum,16980.0,0
+popularity,47,equation,network,16954.0,0
+popularity,48,chaotic system,network,16781.0,0
+popularity,49,large hadron collider,network,16781.0,0
+popularity,50,community,quantum,16697.0,0
+popularity,51,black hole,monte carlo,16677.0,0
+popularity,52,hadron collider,system,16632.0,0
+popularity,53,black hole,noise,16524.0,0
+popularity,54,complex network,magnetic field,16524.0,0
+popularity,55,noise,social network,16524.0,0
+popularity,56,quantum,radiation therapy,16131.0,0
+popularity,57,magnetic,social network,15912.0,0
+popularity,58,equation,magnetic field,15876.0,0
+popularity,59,quantum,wave solution,15848.0,0
+popularity,60,standard model,system,15840.0,0
+popularity,61,chaotic system,magnetic field,15714.0,0
+popularity,62,large hadron collider,magnetic field,15714.0,0
+popularity,63,black hole,complex network,15606.0,0
+popularity,64,density functional theory,network,15570.0,0
+popularity,65,network,photonic crystal,15570.0,0
+popularity,66,angular momentum,quantum,15565.0,0
+popularity,67,density functional,quantum,15565.0,0
+popularity,68,field theory,system,15444.0,0
+popularity,69,large hadron,system,15444.0,0
+popularity,70,network,plasma,15397.0,0
+popularity,71,functional theory,quantum,15282.0,0
+popularity,72,community detection,magnetic field,15066.0,0
+popularity,73,atmospheric pressure,quantum,14999.0,0
+popularity,74,dielectric barrier discharge,quantum,14999.0,0
+popularity,75,equation,social network,14994.0,0
+popularity,76,black hole,chaotic system,14841.0,0
+popularity,77,black hole,large hadron collider,14841.0,0
+popularity,78,chaotic system,social network,14841.0,0
+popularity,79,large hadron collider,social network,14841.0,0
+popularity,80,magnetic field,neural network,14742.0,0
+popularity,81,density functional theory,magnetic field,14580.0,0
+popularity,82,magnetic field,photonic crystal,14580.0,0
+popularity,83,black hole,field,14535.0,0
+popularity,84,field,social network,14535.0,0
+popularity,85,hadron collider,network,14532.0,0
+popularity,86,network,x-ray,14359.0,0
+popularity,87,context,dark matter,14319.0,0
+popularity,88,black hole,community detection,14229.0,0
+popularity,89,network,schrödinger equation,14186.0,0
+popularity,90,chaotic,quantum,14150.0,0
+popularity,91,galaxy,quantum,14150.0,0
+popularity,92,context,monte carlo,14061.0,0
+popularity,93,context,noise,13932.0,0
+popularity,94,black hole,neural network,13923.0,0
+popularity,95,neural network,social network,13923.0,0
+popularity,96,fiber laser,quantum,13867.0,0
+popularity,97,network,standard model,13840.0,0
+popularity,98,network,star,13840.0,0
+popularity,99,black hole,density functional theory,13770.0,0
+popularity,100,black hole,photonic crystal,13770.0,0

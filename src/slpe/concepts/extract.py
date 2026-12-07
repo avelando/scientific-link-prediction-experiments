@@ -77,17 +77,18 @@ def normalize_concept(concept: str) -> str | None:
 
 
 @lru_cache(maxsize=8)
-def _yake_extractor(top: int, ngram: int, lang: str):
+def _yake_extractor(top: int, ngram: int, lang: str, dedup_limit: float):
     import yake
 
-    return yake.KeywordExtractor(lan=lang, n=ngram, top=top, dedupLim=0.9)
+    return yake.KeywordExtractor(lan=lang, n=ngram, top=top, dedupLim=dedup_limit)
 
 
-def extract_yake(text: str, *, top_k: int = 15, ngram: int = 3, lang: str = "en") -> list[str]:
+def extract_yake(text: str, *, top_k: int = 15, ngram: int = 3, lang: str = "en",
+                 dedup_limit: float = 0.9) -> list[str]:
     """Extract up to ``top_k`` keyphrases from text with YAKE (lower score = better)."""
     if not text or not text.strip():
         return []
-    kw = _yake_extractor(top_k, ngram, lang)
+    kw = _yake_extractor(top_k, ngram, lang, dedup_limit)
     return [phrase for phrase, _score in kw.extract_keywords(text)]
 
 
@@ -97,6 +98,9 @@ def extract_document_concepts(
     *,
     top_k: int = 15,
     ngram: int = 3,
+    lang: str = "en",
+    dedup_limit: float = 0.9,
+    min_chars: int = 3,
 ) -> list[str]:
     """Extract normalized, de-duplicated concepts from a document's title+abstract.
 
@@ -104,12 +108,12 @@ def extract_document_concepts(
     returned list preserves first-seen order.
     """
     text = " . ".join(t for t in (title, abstract) if t)
-    raw = extract_yake(text, top_k=top_k, ngram=ngram)
+    raw = extract_yake(text, top_k=top_k, ngram=ngram, lang=lang, dedup_limit=dedup_limit)
     seen: set[str] = set()
     out: list[str] = []
     for phrase in raw:
         norm = normalize_concept(phrase)
-        if norm and norm not in seen:
+        if norm and len(norm) >= min_chars and norm not in seen:
             seen.add(norm)
             out.append(norm)
     return out

@@ -141,7 +141,7 @@ def sample_works_for_field(
     filters = f"primary_topic.field.id:{field_id},{corpus_filter}"
     out: list[dict[str, Any]] = []
     for work in client.paginate(
-        "works", filters=filters, select="id,primary_topic,topics", per_page=200
+        "works", filters=filters, select="id,primary_topic,topics", per_page=100
     ):
         out.append(work)
         if len(out) >= max_works:

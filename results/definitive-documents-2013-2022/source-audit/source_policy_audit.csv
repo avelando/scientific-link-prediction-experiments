@@ -1,0 +1,13 @@
+source,hosts,decision,mechanism,official_url,date,basis
+arxiv,arxiv.org|www.arxiv.org|export.arxiv.org,blocked,no_free_approved_bulk_pdf_route,https://info.arxiv.org/help/bulk_data.html,2026-11-28,Official bulk PDFs are requester-pays. Abstract metadata access is not a bulk PDF authorization.
+arxiv_gcs,storage.googleapis.com,allowed,arxiv_gcs_pdf,https://www.kaggle.com/Cornell-University/arxiv?select=arxiv-metadata-oai-snapshot.json,2026-11-28,Anonymous access only to the record-specific versioned object with confirmed licence.
+arxiv_oai,oaipmh.arxiv.org,allowed,arxiv_oai_index,https://info.arxiv.org/help/oa/index.html,2026-11-28,Official OAI GetRecord for known arXiv IDs only.
+frontiers,www.frontiersin.org|frontiersin.org|public-pages-files-2025.frontiersin.org|public-pages-files-2024.frontiersin.org,allowed,frontiers_pdf,https://www.frontiersin.org/legal/terms-and-conditions,2026-11-28,Terms section 14 permits public-content mining and discusses bulk downloads subject to the item licence and performance limits.
+hal,hal.science|hal.archives-ouvertes.fr,pending,repository_review,https://api.archives-ouvertes.fr/docs/,2026-11-28,Metadata API documentation alone does not establish bulk rights for deposited PDFs.
+iop,iopscience.iop.org,blocked,direct_mining_restricted,https://ioppublishing.org/legal/textanddataminingpolicy/,2026-11-28,"Systematic downloads blocked, contact and possible fees for agreed supply."
+openalex_content,content.openalex.org|openalex.org|api.openalex.org,blocked,no_metered_content,https://help.openalex.org/access/example-costs/,2026-11-28,Full-text content endpoints are metered.
+osti,osti.gov|www.osti.gov,pending,repository_review,https://www.osti.gov/faqs,2026-11-28,The bulk API is documented for metadata; full-text route and per-item rights require review.
+plos,journals.plos.org,pending,bulk_archive_preferred,https://api.plos.org/text-and-data-mining.html,2026-11-28,Official corpus ZIP is available. Individual file routes discouraged for bulk; PMC can cover overlapping IDs.
+pmc,pmc.ncbi.nlm.nih.gov,allowed,pmc_oai_jats,https://pmc.ncbi.nlm.nih.gov/tools/oai/,2026-11-28,Article-specific reuse license must be independently recognized in JATS.
+pmc_cloud,pmc-oa-opendata.s3.amazonaws.com,allowed,pmc_cloud,https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/,2026-11-28,"Sponsored anonymous access. Per-version JSON licence, verified representation checksum."
+zenodo,zenodo.org|www.zenodo.org,allowed,zenodo_file,https://developers.zenodo.org/,2026-11-28,Public PDF files named by OpenAlex with a supported CC license.

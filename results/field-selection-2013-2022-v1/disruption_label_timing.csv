@@ -1,0 +1,7 @@
+cut,feature_cutoff_year,emergence_year,horizon,last_follow_up_year,full_follow_up_calendar_elapsed,next_cutoff_year,label_ready_strictly_before_next_cutoff,focal_and_reference_citers_available,source
+2017_to_2018,2017,2018,3,2021,True,2019.0,False,False,calendar_only
+2017_to_2018,2017,2018,5,2023,True,2019.0,False,False,calendar_only
+2019_to_2020,2019,2020,3,2023,True,2021.0,False,False,calendar_only
+2019_to_2020,2019,2020,5,2025,True,2021.0,False,False,calendar_only
+2021_to_2022,2021,2022,3,2025,True,,,False,calendar_only
+2021_to_2022,2021,2022,5,2027,False,,,False,calendar_only

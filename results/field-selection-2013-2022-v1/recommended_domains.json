@@ -1,0 +1,240 @@
+{
+  "characterization": "field-study-2013-2022-v2",
+  "as_of": "2026-11-28",
+  "selection_state": "recommended_pending_approval",
+  "approved": false,
+  "proposed": {
+    "size": 3,
+    "domains": [
+      {
+        "id": 31,
+        "name": "Physics and Astronomy",
+        "role": "principal",
+        "non_dominated_scenarios": 17,
+        "minimum_semantic_proxy_share": 0.6526917906421488,
+        "minimum_reference_share": 0.7514956048443587,
+        "pdf_url_share_known_descriptive": 0.5037309908378199,
+        "weighted_effective_fields_descriptive": 1.173388781765657
+      },
+      {
+        "id": 26,
+        "name": "Mathematics",
+        "role": "complementar",
+        "non_dominated_scenarios": 16,
+        "minimum_semantic_proxy_share": 0.5522633422194344,
+        "minimum_reference_share": 0.767361873399195,
+        "pdf_url_share_known_descriptive": 0.5087336244541485,
+        "weighted_effective_fields_descriptive": 1.1452872647781558
+      },
+      {
+        "id": 28,
+        "name": "Neuroscience",
+        "role": "complementar",
+        "non_dominated_scenarios": 14,
+        "minimum_semantic_proxy_share": 0.5478696567990616,
+        "minimum_reference_share": 0.6848441658363079,
+        "pdf_url_share_known_descriptive": 0.4226371951219512,
+        "weighted_effective_fields_descriptive": 1.2780213706241146
+      }
+    ],
+    "maximum_weighted_jaccard": 0.048445206198188116,
+    "minimum_frontier_scenarios": 14,
+    "bibliographic_volume": 2765925,
+    "estimated_pages": 27676,
+    "estimated_requests": 55352,
+    "quota_metered_usd": 2.7676,
+    "quota_days_full_allowance": 3,
+    "metadata_gb_conditional": 22.45
+  },
+  "portfolios": [
+    {
+      "size": 2,
+      "domains": [
+        {
+          "id": 31,
+          "name": "Physics and Astronomy",
+          "role": "principal",
+          "non_dominated_scenarios": 17,
+          "minimum_semantic_proxy_share": 0.6526917906421488,
+          "minimum_reference_share": 0.7514956048443587,
+          "pdf_url_share_known_descriptive": 0.5037309908378199,
+          "weighted_effective_fields_descriptive": 1.173388781765657
+        },
+        {
+          "id": 26,
+          "name": "Mathematics",
+          "role": "complementar",
+          "non_dominated_scenarios": 16,
+          "minimum_semantic_proxy_share": 0.5522633422194344,
+          "minimum_reference_share": 0.767361873399195,
+          "pdf_url_share_known_descriptive": 0.5087336244541485,
+          "weighted_effective_fields_descriptive": 1.1452872647781558
+        }
+      ],
+      "maximum_weighted_jaccard": 0.048445206198188116,
+      "minimum_frontier_scenarios": 16,
+      "bibliographic_volume": 2140882,
+      "estimated_pages": 21420,
+      "estimated_requests": 42840,
+      "quota_metered_usd": 2.142,
+      "quota_days_full_allowance": 3,
+      "metadata_gb_conditional": 17.38
+    },
+    {
+      "size": 3,
+      "domains": [
+        {
+          "id": 31,
+          "name": "Physics and Astronomy",
+          "role": "principal",
+          "non_dominated_scenarios": 17,
+          "minimum_semantic_proxy_share": 0.6526917906421488,
+          "minimum_reference_share": 0.7514956048443587,
+          "pdf_url_share_known_descriptive": 0.5037309908378199,
+          "weighted_effective_fields_descriptive": 1.173388781765657
+        },
+        {
+          "id": 26,
+          "name": "Mathematics",
+          "role": "complementar",
+          "non_dominated_scenarios": 16,
+          "minimum_semantic_proxy_share": 0.5522633422194344,
+          "minimum_reference_share": 0.767361873399195,
+          "pdf_url_share_known_descriptive": 0.5087336244541485,
+          "weighted_effective_fields_descriptive": 1.1452872647781558
+        },
+        {
+          "id": 28,
+          "name": "Neuroscience",
+          "role": "complementar",
+          "non_dominated_scenarios": 14,
+          "minimum_semantic_proxy_share": 0.5478696567990616,
+          "minimum_reference_share": 0.6848441658363079,
+          "pdf_url_share_known_descriptive": 0.4226371951219512,
+          "weighted_effective_fields_descriptive": 1.2780213706241146
+        }
+      ],
+      "maximum_weighted_jaccard": 0.048445206198188116,
+      "minimum_frontier_scenarios": 14,
+      "bibliographic_volume": 2765925,
+      "estimated_pages": 27676,
+      "estimated_requests": 55352,
+      "quota_metered_usd": 2.7676,
+      "quota_days_full_allowance": 3,
+      "metadata_gb_conditional": 22.45
+    },
+    {
+      "size": 4,
+      "domains": [
+        {
+          "id": 31,
+          "name": "Physics and Astronomy",
+          "role": "principal",
+          "non_dominated_scenarios": 17,
+          "minimum_semantic_proxy_share": 0.6526917906421488,
+          "minimum_reference_share": 0.7514956048443587,
+          "pdf_url_share_known_descriptive": 0.5037309908378199,
+          "weighted_effective_fields_descriptive": 1.173388781765657
+        },
+        {
+          "id": 26,
+          "name": "Mathematics",
+          "role": "complementar",
+          "non_dominated_scenarios": 16,
+          "minimum_semantic_proxy_share": 0.5522633422194344,
+          "minimum_reference_share": 0.767361873399195,
+          "pdf_url_share_known_descriptive": 0.5087336244541485,
+          "weighted_effective_fields_descriptive": 1.1452872647781558
+        },
+        {
+          "id": 13,
+          "name": "Biochemistry, Genetics and Molecular Biology",
+          "role": "complementar",
+          "non_dominated_scenarios": 14,
+          "minimum_semantic_proxy_share": 0.591756188646805,
+          "minimum_reference_share": 0.7118192595705088,
+          "pdf_url_share_known_descriptive": 0.4754546311127862,
+          "weighted_effective_fields_descriptive": 1.2279959215103304
+        },
+        {
+          "id": 28,
+          "name": "Neuroscience",
+          "role": "complementar",
+          "non_dominated_scenarios": 14,
+          "minimum_semantic_proxy_share": 0.5478696567990616,
+          "minimum_reference_share": 0.6848441658363079,
+          "pdf_url_share_known_descriptive": 0.4226371951219512,
+          "weighted_effective_fields_descriptive": 1.2780213706241146
+        }
+      ],
+      "maximum_weighted_jaccard": 0.06455460522487927,
+      "minimum_frontier_scenarios": 14,
+      "bibliographic_volume": 4606424,
+      "estimated_pages": 46086,
+      "estimated_requests": 92172,
+      "quota_metered_usd": 4.6086,
+      "quota_days_full_allowance": 5,
+      "metadata_gb_conditional": 37.39
+    }
+  ],
+  "criteria_origin": "established_after_characterization_before_definitive_experiments",
+  "period": [
+    2013,
+    2022
+  ],
+  "cuts": [
+    "2017_to_2018",
+    "2019_to_2020",
+    "2021_to_2022"
+  ],
+  "dimensions": [
+    "weakest_semantic_proxy_share",
+    "weakest_reference_share",
+    "pdf_share",
+    "thematic_effective"
+  ],
+  "sensitivity_scenarios": [
+    "base",
+    "prior_semantic_low",
+    "prior_semantic_default",
+    "prior_semantic_high",
+    "refs_low",
+    "refs_high",
+    "corpus_150k",
+    "temporal_low",
+    "temporal_high",
+    "pdf_preference_25",
+    "pdf_preference_40",
+    "thematic_uniform",
+    "thematic_primary",
+    "aggregates_only",
+    "without_semantic_proxy_share",
+    "without_reference_share",
+    "without_pdf"
+  ],
+  "eligibility_counts": {
+    "eligible": 18,
+    "excluded": 8
+  },
+  "bibliographic_scope": {
+    "primary_topic_field_ids": [],
+    "types": [
+      "article"
+    ]
+  },
+  "semantic_scope": {
+    "en": [
+      "en"
+    ],
+    "min_abstract_tokens": 20,
+    "types": [
+      "article"
+    ]
+  },
+  "pending_confirmation": [
+    "Aprovação explícita dos domínios pelo usuário e orientador e congelamento antes dos experimentos.",
+    "Confirmar rendimento semântico e referências no corpus exaustivo.",
+    "Confirmar tarifas, franquia, armazenamento e processamento em cada domínio.",
+    "Verificar disponibilidade de citantes e reutilização de textos em etapas posteriores."
+  ]
+}

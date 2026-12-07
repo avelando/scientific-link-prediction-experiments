@@ -236,7 +236,7 @@ def characterize_all_fields(
 ) -> list[FieldCharacterization]:
     """Characterize the OpenAlex fields. ``limit`` restricts the number of fields
     processed BEFORE any queries are issued (cheap smoke tests)."""
-    fields = client.list_all("fields", per_page=200, select="id,display_name,works_count,domain")
+    fields = client.list_all("fields", per_page=100, select="id,display_name,works_count,domain")
     if len(fields) != 26:
         logger.warning("expected 26 fields, got %d", len(fields))
     if limit is not None:

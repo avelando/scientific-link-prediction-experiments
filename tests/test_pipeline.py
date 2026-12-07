@@ -117,6 +117,43 @@ def test_exhaustive_candidate_universe():
     assert all(not ledger.has_cooccurred(p.a, p.b) for p in universe)
 
 
+def test_pair_distance_long_paths_and_components():
+    from slpe.pairs.candidates import (
+        DIST_ABSENT,
+        DIST_DISCONNECTED,
+        pair_distance,
+    )
+    # A single path of length 7: n0-n1-...-n7.
+    g = nx.path_graph([f"n{i}" for i in range(8)])
+    assert pair_distance(g, "n0", "n5") == 5      # NOT disconnected (the old bug)
+    assert pair_distance(g, "n0", "n6") == 6
+    assert pair_distance(g, "n0", "n7") == 7
+    # A second, separate component -> truly disconnected.
+    g.add_edge("x", "y")
+    assert pair_distance(g, "n0", "x") == DIST_DISCONNECTED
+    # Isolated node present in graph.
+    g.add_node("iso")
+    assert pair_distance(g, "n0", "iso") == DIST_DISCONNECTED
+    # Absent concept.
+    assert pair_distance(g, "n0", "not_in_graph") == DIST_ABSENT
+
+
+def test_enumerate_distance_classification():
+    from slpe.pairs.candidates import DIST_DISCONNECTED
+    # Build history so candidates have various distances. Concepts a..f.
+    # Feature docs create a path a-b-c-d-e (distances), f isolated in another doc pair.
+    feat = {"d1": ["a", "b"], "d2": ["b", "c"], "d3": ["c", "d"], "d4": ["d", "e"],
+            "d5": ["f", "g"]}
+    g = build_semantic_network(feat, min_concept_docs=1)
+    ledger = NoveltyLedger()
+    ledger.add_documents(feat)
+    # a & e are distance 4 (a-b-c-d-e); a & f are in different components.
+    universe = enumerate_candidate_pairs(ledger, g, set(), eligible_concepts=set(g.nodes()))
+    dmap = {frozenset((p.a, p.b)): p.distance for p in universe}
+    assert dmap[frozenset(("a", "e"))] == 4            # connected at distance 4, not disc
+    assert dmap[frozenset(("a", "f"))] == DIST_DISCONNECTED  # different components
+
+
 def test_enumerate_returns_none_when_too_large():
     ledger = NoveltyLedger()
     ledger.add_documents({f"d{i}": [f"c{i}", f"c{i+1}"] for i in range(50)})

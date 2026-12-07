@@ -119,6 +119,8 @@ def normalize_work(work: dict[str, Any], *, collected_utc: str | None = None) ->
         "abstract": abstract,
         "abstract_tokens": tokens,
         "abstract_collisions": diag.n_position_collisions,
+        "abstract_invalid_positions": diag.n_invalid_positions,
+        "abstract_truncated": diag.truncated,
         "publication_year": work.get("publication_year"),
         "publication_date": work.get("publication_date"),
         "type": work.get("type"),

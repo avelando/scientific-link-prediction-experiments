@@ -38,7 +38,7 @@ from slpe.characterization.fields import (
 from slpe.characterization.report import build_report_from_frames
 from slpe.config import load_config, validate_temporal_protocol
 from slpe.logging_utils import configure_logging
-from slpe.manifest import RunManifest, file_sha256
+from slpe.manifest import RunManifest
 from slpe.openalex.client import OpenAlexClient
 
 
@@ -82,7 +82,7 @@ def main(argv: list[str] | None = None) -> int:
             "cuts": [vars(c) for c in cfg.temporal.cuts],
             "limit": args.limit,
         },
-        config_sha256=file_sha256(args.config),
+        config=cfg.raw,
     )
 
     with OpenAlexClient.from_config(cfg.openalex) as client:

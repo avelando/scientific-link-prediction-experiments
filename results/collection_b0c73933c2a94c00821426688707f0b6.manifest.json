@@ -1,0 +1,1310 @@
+{
+  "run_name": "bibliographic_acquisition",
+  "run_id": "b0c73933c2a94c00821426688707f0b6",
+  "status": "completed",
+  "seconds_elapsed": 2293.158,
+  "config": {
+    "acquisition": {
+      "fields": [
+        31,
+        26,
+        28
+      ],
+      "year_min": 2013,
+      "year_max": 2022,
+      "mode": "target",
+      "types": [
+        "article"
+      ],
+      "languages": [],
+      "require_abstract": false,
+      "require_references": false,
+      "min_abstract_tokens": 20,
+      "semantic_languages": [
+        "en"
+      ],
+      "per_page": 100,
+      "target": null,
+      "target_per_field": null,
+      "target_per_year": null,
+      "target_per_field_year": null,
+      "semantic_target": null,
+      "semantic_target_per_field": null,
+      "semantic_target_per_year": null,
+      "semantic_target_per_field_year": 3400,
+      "include_characterization_metadata": false,
+      "definitive_metadata": true,
+      "include_authorships": false
+    },
+    "budget": {
+      "run_usd": null,
+      "daily_usd": "0.80",
+      "request_limit": null,
+      "free_only": true,
+      "free_tier_usd": "1",
+      "max_concurrency": 1
+    },
+    "database": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\preliminary_bibliography\\works-100k-v2.sqlite",
+    "api": {
+      "timeout_seconds": 30.0,
+      "max_attempts": 5,
+      "min_interval_seconds": 0.11,
+      "initial_backoff": 1.0,
+      "max_backoff": 60.0,
+      "concurrency": 1
+    },
+    "command": "run",
+    "selected_strata": []
+  },
+  "identifiers": {
+    "bibliography": "a9444c4eafc8bda4de6edc7936b21fef087b989d8efe3b1f360259d9105fcb9c"
+  },
+  "run_utc": "2026-11-30T16:52:17.796993+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {
+    "acquisition": {
+      "fields": [
+        31,
+        26,
+        28
+      ],
+      "year_min": 2013,
+      "year_max": 2022,
+      "mode": "target",
+      "types": [
+        "article"
+      ],
+      "languages": [],
+      "require_abstract": false,
+      "require_references": false,
+      "min_abstract_tokens": 20,
+      "semantic_languages": [
+        "en"
+      ],
+      "per_page": 100,
+      "target": null,
+      "target_per_field": null,
+      "target_per_year": null,
+      "target_per_field_year": null,
+      "semantic_target": null,
+      "semantic_target_per_field": null,
+      "semantic_target_per_year": null,
+      "semantic_target_per_field_year": 3400,
+      "include_characterization_metadata": false,
+      "definitive_metadata": true,
+      "include_authorships": false
+    },
+    "budget": {
+      "run_usd": null,
+      "daily_usd": "0.80",
+      "request_limit": null,
+      "free_only": true,
+      "free_tier_usd": "1",
+      "max_concurrency": 1
+    },
+    "database": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\preliminary_bibliography\\works-100k-v2.sqlite",
+    "api": {
+      "timeout_seconds": 30.0,
+      "max_attempts": 5,
+      "min_interval_seconds": 0.11,
+      "initial_backoff": 1.0,
+      "max_backoff": 60.0,
+      "concurrency": 1
+    },
+    "command": "run",
+    "selected_strata": []
+  },
+  "stats": {
+    "api": {
+      "n_requests": 2814,
+      "n_cache_hits": 0,
+      "n_retries": 0,
+      "n_network_errors": 0,
+      "bytes_downloaded": 1247855098,
+      "estimated_reserved_usd": "0.1407",
+      "reported_credits_used": 1407,
+      "seconds_waiting": 0.0
+    },
+    "collection": {
+      "latest_run": {
+        "run_id": "b0c73933c2a94c00821426688707f0b6",
+        "started": "2026-11-30T16:52:17.796993+00:00",
+        "status": "completed",
+        "manifest_path": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\collection_b0c73933c2a94c00821426688707f0b6.manifest.json",
+        "detail": null,
+        "api_stats": {
+          "n_requests": 2814,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 1247855098,
+          "estimated_reserved_usd": "0.1407",
+          "reported_credits_used": 1407,
+          "seconds_waiting": 0.0
+        }
+      },
+      "valid": 139342,
+      "semantic_eligible": 102000,
+      "with_references": 104337,
+      "potential_pdf": 75203,
+      "full_text_available": null,
+      "received": 140700,
+      "duplicates": 73,
+      "rejections": 34,
+      "reasons": {
+        "invalid_title": 34,
+        "after_target": 1251,
+        "duplicate_id": 68,
+        "duplicate_doi": 5
+      },
+      "semantic_ineligibility": {
+        "semantic_ineligible_abstract": 27934,
+        "semantic_ineligible_language": 9408
+      },
+      "targets": [
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2013
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2014
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2015
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2016
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2017
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2018
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2019
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2020
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2021
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            26,
+            2022
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2013
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2014
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2015
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2016
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2017
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2018
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2019
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2020
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2021
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            28,
+            2022
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2013
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2014
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2015
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2016
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2017
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2018
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2019
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2020
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2021
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        },
+        {
+          "purpose": "semantic",
+          "scope": "field_year",
+          "group": [
+            31,
+            2022
+          ],
+          "target": 3400,
+          "accepted": 3400,
+          "deficit": 0
+        }
+      ],
+      "requests_reserved": 2814,
+      "estimated_reserved_usd": "0.1407",
+      "strata": [
+        {
+          "field": 26,
+          "year": 2013,
+          "status": "target_met",
+          "cursor": "IlsxMzU2OTk4NDAwMDAwLCA5NS4wLCAxNiwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c5OTM1OTQ3OTUnXSI=",
+          "received": 4100,
+          "accepted": 3998,
+          "expected": 75089,
+          "last_expected": 75089,
+          "pages": 41,
+          "semantic_eligible": 3400,
+          "with_references": 3744,
+          "potential_pdf": 2732,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 399,
+            "semantic_ineligible_language": 199,
+            "invalid_title": 4,
+            "after_target": 98
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.054601872444698954,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2013,
+          "status": "target_met",
+          "cursor": "IlsxMzU2OTk4NDAwMDAwLCA5NC4wLCA3LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIwNzcyNTQ4NDEnXSI=",
+          "received": 4000,
+          "accepted": 3996,
+          "expected": 62738,
+          "last_expected": 62738,
+          "pages": 40,
+          "semantic_eligible": 3400,
+          "with_references": 3619,
+          "potential_pdf": 2856,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 385,
+            "semantic_ineligible_language": 211,
+            "after_target": 4
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.06375721253466798,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2013,
+          "status": "target_met",
+          "cursor": "IlsxMzU2OTk4NDAwMDAwLCA5NC4wLCA4LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzE5ODEzNTgyNjEnXSI=",
+          "received": 4400,
+          "accepted": 4376,
+          "expected": 134319,
+          "last_expected": 134319,
+          "pages": 44,
+          "semantic_eligible": 3400,
+          "with_references": 3708,
+          "potential_pdf": 2106,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 784,
+            "invalid_title": 5,
+            "semantic_ineligible_language": 192,
+            "after_target": 19
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03275783768491427,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2014,
+          "status": "target_met",
+          "cursor": "IlsxMzg4NTM0NDAwMDAwLCA5NS4wLCAxMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cyMTg3NjYyMzI4J10i",
+          "received": 4000,
+          "accepted": 3972,
+          "expected": 77045,
+          "last_expected": 77045,
+          "pages": 40,
+          "semantic_eligible": 3400,
+          "with_references": 3710,
+          "potential_pdf": 2754,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_language": 153,
+            "semantic_ineligible_abstract": 419,
+            "after_target": 28
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.05191771042897008,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2014,
+          "status": "target_met",
+          "cursor": "IlsxMzg4NTM0NDAwMDAwLCA2NS4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIzNDc5NzA1NzMnXSI=",
+          "received": 5200,
+          "accepted": 5129,
+          "expected": 62737,
+          "last_expected": 62737,
+          "pages": 52,
+          "semantic_eligible": 3400,
+          "with_references": 3643,
+          "potential_pdf": 2410,
+          "duplicate_ids": 7,
+          "reasons": {
+            "semantic_ineligible_abstract": 955,
+            "semantic_ineligible_language": 774,
+            "scan_repeated_id": 7,
+            "duplicate_id": 7,
+            "after_target": 64
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.08288569743532524,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2014,
+          "status": "target_met",
+          "cursor": "IlsxMzg4NTM0NDAwMDAwLCA5NC4wLCA1LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIwMDIyNzM3NTcnXSI=",
+          "received": 4200,
+          "accepted": 4187,
+          "expected": 132498,
+          "last_expected": 132498,
+          "pages": 42,
+          "semantic_eligible": 3400,
+          "with_references": 3568,
+          "potential_pdf": 2138,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 616,
+            "semantic_ineligible_language": 171,
+            "invalid_title": 1,
+            "after_target": 12
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.0316985916768555,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2015,
+          "status": "target_met",
+          "cursor": "IlsxNDIwMDcwNDAwMDAwLCA5NS4wLCA1LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzE5NjY5NTUxNTgnXSI=",
+          "received": 4100,
+          "accepted": 4080,
+          "expected": 76770,
+          "last_expected": 76770,
+          "pages": 41,
+          "semantic_eligible": 3400,
+          "with_references": 3641,
+          "potential_pdf": 2649,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 513,
+            "semantic_ineligible_language": 167,
+            "invalid_title": 3,
+            "after_target": 17
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.053406278494203464,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2015,
+          "status": "target_met",
+          "cursor": "IlsxNDIwMDcwNDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cyMjIyMzU2MjU4J10i",
+          "received": 6400,
+          "accepted": 6321,
+          "expected": 63167,
+          "last_expected": 63167,
+          "pages": 64,
+          "semantic_eligible": 3400,
+          "with_references": 3869,
+          "potential_pdf": 2307,
+          "duplicate_ids": 11,
+          "reasons": {
+            "semantic_ineligible_abstract": 2144,
+            "semantic_ineligible_language": 777,
+            "scan_repeated_id": 11,
+            "duplicate_id": 11,
+            "after_target": 68
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.10131872655025567,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2015,
+          "status": "target_met",
+          "cursor": "IlsxNDIwMDcwNDAwMDAwLCA5My4wLCA2LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI1ODU0MDAxNDAnXSI=",
+          "received": 4400,
+          "accepted": 4354,
+          "expected": 134209,
+          "last_expected": 134209,
+          "pages": 44,
+          "semantic_eligible": 3400,
+          "with_references": 3609,
+          "potential_pdf": 2192,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 775,
+            "invalid_title": 4,
+            "semantic_ineligible_language": 179,
+            "after_target": 42
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03278468657094532,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2016,
+          "status": "target_met",
+          "cursor": "IlsxNDUxNjA2NDAwMDAwLCA5NS4wLCA0LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIzMTM0NDI0NDYnXSI=",
+          "received": 4000,
+          "accepted": 3956,
+          "expected": 77780,
+          "last_expected": 77780,
+          "pages": 40,
+          "semantic_eligible": 3400,
+          "with_references": 3503,
+          "potential_pdf": 2660,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_language": 151,
+            "semantic_ineligible_abstract": 405,
+            "invalid_title": 2,
+            "after_target": 42
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.05142710208279763,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2016,
+          "status": "target_met",
+          "cursor": "IlsxNDUxNjA2NDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cyNTEwNDU2MjQ5J10i",
+          "received": 5800,
+          "accepted": 5742,
+          "expected": 62486,
+          "last_expected": 62486,
+          "pages": 58,
+          "semantic_eligible": 3400,
+          "with_references": 3168,
+          "potential_pdf": 1980,
+          "duplicate_ids": 12,
+          "reasons": {
+            "semantic_ineligible_abstract": 1746,
+            "semantic_ineligible_language": 596,
+            "invalid_title": 1,
+            "scan_repeated_id": 12,
+            "duplicate_id": 12,
+            "after_target": 45
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.09282079185737606,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2016,
+          "status": "target_met",
+          "cursor": "IlsxNDUxNjA2NDAwMDAwLCA5My4wLCAyLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIzNDQxNjAzODUnXSI=",
+          "received": 4500,
+          "accepted": 4429,
+          "expected": 136427,
+          "last_expected": 136427,
+          "pages": 45,
+          "semantic_eligible": 3400,
+          "with_references": 3540,
+          "potential_pdf": 2256,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 921,
+            "semantic_ineligible_language": 108,
+            "invalid_title": 2,
+            "after_target": 69
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03298467312188936,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2017,
+          "status": "target_met",
+          "cursor": "IlsxNDgzMjI4ODAwMDAwLCA5NS4wLCA1LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI2MjYxNzg4NjEnXSI=",
+          "received": 3900,
+          "accepted": 3837,
+          "expected": 75802,
+          "last_expected": 75802,
+          "pages": 39,
+          "semantic_eligible": 3400,
+          "with_references": 3362,
+          "potential_pdf": 2576,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 321,
+            "semantic_ineligible_language": 116,
+            "invalid_title": 4,
+            "after_target": 59
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.05144982981979367,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2017,
+          "status": "target_met",
+          "cursor": "IlsxNDgzMjI4ODAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cyNzcxODA5Mjg4J10i",
+          "received": 6700,
+          "accepted": 6663,
+          "expected": 61821,
+          "last_expected": 61821,
+          "pages": 67,
+          "semantic_eligible": 3400,
+          "with_references": 3172,
+          "potential_pdf": 2389,
+          "duplicate_ids": 8,
+          "reasons": {
+            "semantic_ineligible_abstract": 2752,
+            "semantic_ineligible_language": 511,
+            "scan_repeated_id": 8,
+            "duplicate_id": 8,
+            "after_target": 29
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.10837741220620825,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2017,
+          "status": "target_met",
+          "cursor": "IlsxNDgzMjI4ODAwMDAwLCA5My4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI1OTcxMzU3MjQnXSI=",
+          "received": 4500,
+          "accepted": 4457,
+          "expected": 128850,
+          "last_expected": 128850,
+          "pages": 45,
+          "semantic_eligible": 3400,
+          "with_references": 3480,
+          "potential_pdf": 2361,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 930,
+            "semantic_ineligible_language": 127,
+            "after_target": 43
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.034924330616996506,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2018,
+          "status": "target_met",
+          "cursor": "IlsxNTE0NzY0ODAwMDAwLCA5NS4wLCA0LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI3ODI0NzQ1ODYnXSI=",
+          "received": 3900,
+          "accepted": 3831,
+          "expected": 77223,
+          "last_expected": 77223,
+          "pages": 39,
+          "semantic_eligible": 3400,
+          "with_references": 3450,
+          "potential_pdf": 2654,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_language": 121,
+            "semantic_ineligible_abstract": 310,
+            "after_target": 69
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.050503088458101864,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2018,
+          "status": "target_met",
+          "cursor": "IlsxNTE0NzY0ODAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cyOTExOTczMjY2J10i",
+          "received": 5700,
+          "accepted": 5637,
+          "expected": 60851,
+          "last_expected": 60851,
+          "pages": 57,
+          "semantic_eligible": 3400,
+          "with_references": 3129,
+          "potential_pdf": 2341,
+          "duplicate_ids": 8,
+          "reasons": {
+            "semantic_ineligible_abstract": 1611,
+            "semantic_ineligible_language": 626,
+            "scan_repeated_id": 8,
+            "duplicate_id": 8,
+            "after_target": 55
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.0936714269280702,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2018,
+          "status": "target_met",
+          "cursor": "IlsxNTE0NzY0ODAwMDAwLCA5Mi4wLCAyLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI3OTY3OTkyMzUnXSI=",
+          "received": 4500,
+          "accepted": 4467,
+          "expected": 130624,
+          "last_expected": 130624,
+          "pages": 45,
+          "semantic_eligible": 3400,
+          "with_references": 3488,
+          "potential_pdf": 2253,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 893,
+            "semantic_ineligible_language": 174,
+            "duplicate_doi": 1,
+            "after_target": 32
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.0344500244977952,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2019,
+          "status": "target_met",
+          "cursor": "IlsxNTQ2MzAwODAwMDAwLCA5NS4wLCAyLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI5NzQyMTk2MzUnXSI=",
+          "received": 3900,
+          "accepted": 3862,
+          "expected": 79503,
+          "last_expected": 79503,
+          "pages": 39,
+          "semantic_eligible": 3400,
+          "with_references": 3482,
+          "potential_pdf": 2712,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_language": 124,
+            "semantic_ineligible_abstract": 338,
+            "invalid_title": 1,
+            "after_target": 37
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.049054752650843365,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2019,
+          "status": "target_met",
+          "cursor": "IlsxNTQ2MzAwODAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1czMDI4NTkwNTU5J10i",
+          "received": 6200,
+          "accepted": 6134,
+          "expected": 61822,
+          "last_expected": 61822,
+          "pages": 62,
+          "semantic_eligible": 3400,
+          "with_references": 2929,
+          "potential_pdf": 2458,
+          "duplicate_ids": 6,
+          "reasons": {
+            "semantic_ineligible_abstract": 1976,
+            "semantic_ineligible_language": 758,
+            "scan_repeated_id": 6,
+            "duplicate_id": 6,
+            "after_target": 60
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.10028792339296691,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2019,
+          "status": "target_met",
+          "cursor": "IlsxNTQ2MzAwODAwMDAwLCA5Mi4wLCAyLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzI5NTU2ODk2NTUnXSI=",
+          "received": 4500,
+          "accepted": 4481,
+          "expected": 132268,
+          "last_expected": 132268,
+          "pages": 45,
+          "semantic_eligible": 3400,
+          "with_references": 3574,
+          "potential_pdf": 2404,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 879,
+            "semantic_ineligible_language": 202,
+            "duplicate_doi": 2,
+            "after_target": 17
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03402183445731394,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2020,
+          "status": "target_met",
+          "cursor": "IlsxNTc3ODM2ODAwMDAwLCA5NS4wLCA4LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzMwNDY1NjY0MDInXSI=",
+          "received": 3900,
+          "accepted": 3893,
+          "expected": 95190,
+          "last_expected": 95190,
+          "pages": 39,
+          "semantic_eligible": 3400,
+          "with_references": 3467,
+          "potential_pdf": 2666,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 343,
+            "semantic_ineligible_language": 150,
+            "duplicate_doi": 1,
+            "invalid_title": 1,
+            "after_target": 5
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.04097069019855027,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2020,
+          "status": "target_met",
+          "cursor": "IlsxNTc3ODM2ODAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1czMTIwNDY0MTEwJ10i",
+          "received": 6000,
+          "accepted": 5902,
+          "expected": 61173,
+          "last_expected": 61173,
+          "pages": 60,
+          "semantic_eligible": 3400,
+          "with_references": 2998,
+          "potential_pdf": 2565,
+          "duplicate_ids": 5,
+          "reasons": {
+            "semantic_ineligible_abstract": 1727,
+            "semantic_ineligible_language": 775,
+            "scan_repeated_id": 5,
+            "duplicate_id": 5,
+            "after_target": 93
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.09808248737187975,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2020,
+          "status": "target_met",
+          "cursor": "IlsxNTc3ODM2ODAwMDAwLCA5Mi4wLCAyLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzMxMTc0MDcyMjcnXSI=",
+          "received": 4600,
+          "accepted": 4561,
+          "expected": 132606,
+          "last_expected": 132606,
+          "pages": 46,
+          "semantic_eligible": 3400,
+          "with_references": 3654,
+          "potential_pdf": 2417,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 910,
+            "semantic_ineligible_language": 251,
+            "invalid_title": 2,
+            "after_target": 37
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03468922974827685,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2021,
+          "status": "target_met",
+          "cursor": "IlsxNjA5NDU5MjAwMDAwLCA5NS4wLCA3LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzMxMTk2NjE4NTAnXSI=",
+          "received": 3800,
+          "accepted": 3771,
+          "expected": 94540,
+          "last_expected": 94540,
+          "pages": 38,
+          "semantic_eligible": 3400,
+          "with_references": 3463,
+          "potential_pdf": 2644,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 258,
+            "semantic_ineligible_language": 113,
+            "after_target": 29
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.04019462661307383,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2021,
+          "status": "target_met",
+          "cursor": "IlsxNjA5NDU5MjAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MTU0MTAxMjE4J10i",
+          "received": 5800,
+          "accepted": 5743,
+          "expected": 60692,
+          "last_expected": 60692,
+          "pages": 58,
+          "semantic_eligible": 3400,
+          "with_references": 3013,
+          "potential_pdf": 2587,
+          "duplicate_ids": 3,
+          "reasons": {
+            "semantic_ineligible_abstract": 1655,
+            "semantic_ineligible_language": 688,
+            "scan_repeated_id": 3,
+            "duplicate_id": 3,
+            "after_target": 54
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.09556448955381269,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2021,
+          "status": "target_met",
+          "cursor": "IlsxNjA5NDU5MjAwMDAwLCA5Mi4wLCAzLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzQyMTMyMTk1NzAnXSI=",
+          "received": 4500,
+          "accepted": 4490,
+          "expected": 129225,
+          "last_expected": 129225,
+          "pages": 45,
+          "semantic_eligible": 3400,
+          "with_references": 3740,
+          "potential_pdf": 2628,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 884,
+            "semantic_ineligible_language": 206,
+            "after_target": 10
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.034822983168891465,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 26,
+          "year": 2022,
+          "status": "target_met",
+          "cursor": "IlsxNjQwOTk1MjAwMDAwLCA5NC4wLCA2LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzQzMTIyOTA4MjYnXSI=",
+          "received": 3700,
+          "accepted": 3678,
+          "expected": 85783,
+          "last_expected": 85783,
+          "pages": 37,
+          "semantic_eligible": 3400,
+          "with_references": 3347,
+          "potential_pdf": 2545,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 200,
+            "semantic_ineligible_language": 78,
+            "invalid_title": 1,
+            "after_target": 21
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.043132089108564635,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 28,
+          "year": 2022,
+          "status": "target_met",
+          "cursor": "IlsxNjQxNDI3MjAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0MjA2MDIwNTA3J10i",
+          "received": 5100,
+          "accepted": 5020,
+          "expected": 56662,
+          "last_expected": 56662,
+          "pages": 51,
+          "semantic_eligible": 3400,
+          "with_references": 3424,
+          "potential_pdf": 3116,
+          "duplicate_ids": 8,
+          "reasons": {
+            "semantic_ineligible_language": 531,
+            "semantic_ineligible_abstract": 1089,
+            "scan_repeated_id": 8,
+            "duplicate_id": 8,
+            "duplicate_doi": 1,
+            "invalid_title": 1,
+            "after_target": 70
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.09000741237513678,
+          "coverage_detail": "repeated_ids_or_cross_stratum",
+          "reconciliation": "target_met"
+        },
+        {
+          "field": 31,
+          "year": 2022,
+          "status": "target_met",
+          "cursor": "IlsxNjQwOTk1MjAwMDAwLCA5Mi4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzQyMjA5NjUyNDInXSI=",
+          "received": 4400,
+          "accepted": 4375,
+          "expected": 125822,
+          "last_expected": 125822,
+          "pages": 44,
+          "semantic_eligible": 3400,
+          "with_references": 3843,
+          "potential_pdf": 2847,
+          "duplicate_ids": 0,
+          "reasons": {
+            "semantic_ineligible_abstract": 796,
+            "semantic_ineligible_language": 179,
+            "invalid_title": 2,
+            "after_target": 23
+          },
+          "recoveries": [],
+          "fault": null,
+          "source_coverage": 0.03497003703644832,
+          "coverage_detail": "source_count_mismatch",
+          "reconciliation": "target_met"
+        }
+      ]
+    }
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "ebacfe0a31e70d8f0909cfd02fb2e78ef6f74417",
+  "code_sha256": "8052b6041a5fdbc9bf5f922265b70c586dccc41c1fb65edb6fd754bf6f548993",
+  "config_sha256": "1b7f29d918e349b7e025cca7d76d923d56d5ea513e3f561b4211a4755b6fe94a",
+  "artifact_hashes": {},
+  "errors": []
+}

@@ -1,0 +1,6 @@
+{
+  "arxiv_oai": "exact version submission date, lower bound, not public release alone",
+  "pmc_cloud": "public capture of the exact catalogue version and MD5-verified representation; mutable prefix",
+  "strict_selection": "public capture or independently verified exact public release no later than cutoff",
+  "current_publications_with_proved_historical_version": null
+}

@@ -1,0 +1,601 @@
+method,position,a,b,score,label
+common_neighbors,1,mathrm,quantum,12.0,0
+common_neighbors,2,ensuremath,formula,9.0,0
+common_neighbors,3,hadron collider,mathrm,9.0,1
+common_neighbors,4,large hadron,mathrm,9.0,0
+common_neighbors,5,large hadron collider,mathrm,9.0,1
+common_neighbors,6,electronic property,functional theory,8.0,0
+common_neighbors,7,formula,theory,8.0,0
+common_neighbors,8,functional theory study,phys rev lett,8.0,0
+common_neighbors,9,phys rev lett,theory study,8.0,0
+common_neighbors,10,search,standard model,8.0,0
+common_neighbors,11,density,text,7.0,0
+common_neighbors,12,density functional,electronic property,7.0,0
+common_neighbors,13,edge state,hall effect,7.0,0
+common_neighbors,14,elementary particle,higg boson,7.0,0
+common_neighbors,15,ensuremath,magnetic field,7.0,0
+common_neighbors,16,ensuremath,phys rev lett,7.0,0
+common_neighbors,17,hadron collider,higg,7.0,0
+common_neighbors,18,higg,large hadron,7.0,0
+common_neighbors,19,higg,large hadron collider,7.0,0
+common_neighbors,20,higg,mathrm,7.0,0
+common_neighbors,21,higg boson,tev,7.0,0
+common_neighbors,22,information,quantum,7.0,1
+common_neighbors,23,magnetic,mathrm,7.0,0
+common_neighbors,24,magnetic,star,7.0,0
+common_neighbors,25,magnetic field,system,7.0,0
+common_neighbors,26,search,standard model prediction,7.0,0
+common_neighbors,27,black hole,space,6.0,0
+common_neighbors,28,cross section,standard model,6.0,0
+common_neighbors,29,density functional,van der,6.0,0
+common_neighbors,30,density functional theory,mathrm,6.0,0
+common_neighbors,31,density functional theory,van der,6.0,0
+common_neighbors,32,dirac semimetal,topological insulator,6.0,0
+common_neighbors,33,elementary particle,tev,6.0,0
+common_neighbors,34,ensuremath,field,6.0,0
+common_neighbors,35,ensuremath,functional theory,6.0,0
+common_neighbors,36,ensuremath,theory,6.0,0
+common_neighbors,37,field,mathrm,6.0,0
+common_neighbors,38,functional theory,van der,6.0,0
+common_neighbors,39,gamma,text,6.0,0
+common_neighbors,40,hall,topological insulator,6.0,0
+common_neighbors,41,hall effect,lowest landau level,6.0,0
+common_neighbors,42,hall regime,landau level,6.0,0
+common_neighbors,43,higg boson,standard model prediction,6.0,0
+common_neighbors,44,landau level,quantum hall regime,6.0,0
+common_neighbors,45,lhc,mathrm,6.0,0
+common_neighbors,46,measurement,standard model,6.0,0
+common_neighbors,47,phys rev,quantum,6.0,0
+common_neighbors,48,phys rev,state,6.0,0
+common_neighbors,49,rightarrow,standard model,6.0,0
+common_neighbors,50,standard model,tev,6.0,0
+common_neighbors,51,atla,extra dimension,5.0,0
+common_neighbors,52,atla,sigma,5.0,0
+common_neighbors,53,atla,single top quark,5.0,0
+common_neighbors,54,atla detector,ensuremath,5.0,0
+common_neighbors,55,atla detector,extra dimension,5.0,0
+common_neighbors,56,atla detector,monte carlo simulation,5.0,0
+common_neighbors,57,atla detector,sigma,5.0,0
+common_neighbors,58,atla detector,single top quark,5.0,0
+common_neighbors,59,basis sets,density-functional theory,5.0,0
+common_neighbors,60,basis sets,der waal,5.0,0
+common_neighbors,61,basis sets,der waal density,5.0,0
+common_neighbors,62,basis sets,dynamical mean-field,5.0,0
+common_neighbors,63,basis sets,dynamical mean-field theory,5.0,0
+common_neighbors,64,basis sets,electronic structure,5.0,0
+common_neighbors,65,basis sets,mean-field theory,5.0,0
+common_neighbors,66,basis sets,van der waal,5.0,0
+common_neighbors,67,basis sets,waal density functional,5.0,0
+common_neighbors,68,binary,star formation,5.0,0
+common_neighbors,69,binary system,magnetic,5.0,0
+common_neighbors,70,black hole,field theory,5.0,0
+common_neighbors,71,black hole,matter,5.0,0
+common_neighbors,72,black hole,quantum mechanics,5.0,0
+common_neighbors,73,boson,large hadron collider,5.0,0
+common_neighbors,74,boson,lhc,5.0,0
+common_neighbors,75,boson,standard model,5.0,0
+common_neighbors,76,charge,therapy,5.0,0
+common_neighbors,77,critical,mathrm,5.0,0
+common_neighbors,78,cross section,hadron collider,5.0,0
+common_neighbors,79,cross section,large hadron,5.0,0
+common_neighbors,80,cross section,large hadron collider,5.0,0
+common_neighbors,81,cross section,production,5.0,1
+common_neighbors,82,dark energy,gamma-ray burst,5.0,0
+common_neighbors,83,dark energy,neutron,5.0,0
+common_neighbors,84,dark energy,short gamma-ray burst,5.0,0
+common_neighbors,85,dark energy,star,5.0,0
+common_neighbors,86,density,optical property,5.0,0
+common_neighbors,87,density,quantum,5.0,0
+common_neighbors,88,density,theory study,5.0,0
+common_neighbors,89,density functional theory,magnetic field,5.0,0
+common_neighbors,90,density functional theory,property,5.0,0
+common_neighbors,91,density functional theory,structure,5.0,0
+common_neighbors,92,density-functional theory,electronic property,5.0,0
+common_neighbors,93,edge state,quantum hall effect,5.0,0
+common_neighbors,94,electromagnetic wave,phantom,5.0,0
+common_neighbors,95,electronic property,theory,5.0,0
+common_neighbors,96,electronic structure,text,5.0,0
+common_neighbors,97,electronic structure,theory,5.0,0
+common_neighbors,98,ensuremath,magnetic,5.0,0
+common_neighbors,99,ensuremath,search,5.0,0
+common_neighbors,100,ensuremath,surface,5.0,0
+jaccard,1,functional theory study,van der,0.21739130434782608,0
+jaccard,2,fiber,fiber laser based,0.2,0
+jaccard,3,high-mass star-forming region,planetary nebula,0.18181818181818182,0
+jaccard,4,theory study,van der,0.1724137931034483,0
+jaccard,5,hall regime,landau level,0.15789473684210525,0
+jaccard,6,landau level,quantum hall regime,0.15789473684210525,0
+jaccard,7,dynamical mean-field theory,functional theory study,0.15384615384615385,0
+jaccard,8,functional theory study,mean-field theory,0.15384615384615385,0
+jaccard,9,basis sets,dynamical mean-field theory,0.15151515151515152,0
+jaccard,10,basis sets,mean-field theory,0.15151515151515152,0
+jaccard,11,branching fraction,rightarrow,0.14814814814814814,0
+jaccard,12,density-functional theory,functional theory study,0.14814814814814814,0
+jaccard,13,basis sets,density-functional theory,0.14705882352941177,0
+jaccard,14,atmospheric,pressure plasma jet,0.14285714285714285,0
+jaccard,15,basis sets,der waal density,0.1388888888888889,0
+jaccard,16,basis sets,waal density functional,0.1388888888888889,0
+jaccard,17,elementary particle,tev,0.13333333333333333,0
+jaccard,18,der waal density,dynamical mean-field theory,0.12903225806451613,0
+jaccard,19,der waal density,mean-field theory,0.12903225806451613,0
+jaccard,20,dft,time-dependent density functional,0.12903225806451613,0
+jaccard,21,dynamical mean-field theory,waal density functional,0.12903225806451613,0
+jaccard,22,mean-field theory,waal density functional,0.12903225806451613,0
+jaccard,23,agn feedback,early-type galaxy,0.125,0
+jaccard,24,atmospheric,electron density,0.125,0
+jaccard,25,boson,collision collected,0.125,0
+jaccard,26,classical,quantum gate,0.125,0
+jaccard,27,density-functional theory,der waal density,0.125,0
+jaccard,28,density-functional theory,waal density functional,0.125,0
+jaccard,29,dissipative,fiber laser based,0.125,0
+jaccard,30,host galaxy,study the structure,0.125,0
+jaccard,31,spectral energy distribution,study the structure,0.125,0
+jaccard,32,basis sets,dynamical mean-field,0.11904761904761904,0
+jaccard,33,search,standard model prediction,0.11864406779661017,0
+jaccard,34,anomalous hall,theoretically predicted,0.11764705882352941,0
+jaccard,35,basis sets,dft,0.11428571428571428,0
+jaccard,36,dynamical mean-field,functional theory study,0.11428571428571428,0
+jaccard,37,integer quantum hall,lowest landau level,0.11428571428571428,0
+jaccard,38,basis sets,der waal,0.11363636363636363,0
+jaccard,39,fractional quantum hall,integer quantum hall,0.11363636363636363,0
+jaccard,40,adsorption,time-dependent density functional,0.1111111111111111,0
+jaccard,41,basis sets,time-dependent density functional,0.1111111111111111,0
+jaccard,42,monte,quantum monte,0.1111111111111111,0
+jaccard,43,charge,therapy,0.10869565217391304,0
+jaccard,44,area telescope,long baseline array,0.10810810810810811,0
+jaccard,45,branching fraction,psi,0.10810810810810811,0
+jaccard,46,dft,functional theory study,0.10714285714285714,0
+jaccard,47,spot,therapy,0.10638297872340426,0
+jaccard,48,density-functional theory,electronic property,0.10416666666666667,0
+jaccard,49,dynamical mean-field theory,theory calculation,0.10344827586206896,0
+jaccard,50,functional theory study,time-dependent density functional,0.10344827586206896,0
+jaccard,51,large area,long baseline array,0.10344827586206896,0
+jaccard,52,mean-field theory,theory calculation,0.10344827586206896,0
+jaccard,53,der waal,dynamical mean-field theory,0.10256410256410256,0
+jaccard,54,der waal,mean-field theory,0.10256410256410256,0
+jaccard,55,accretion,kerr black,0.1,0
+jaccard,56,adsorption,basis sets,0.1,0
+jaccard,57,agn,study the structure,0.1,0
+jaccard,58,cosmic,lhcb experiment,0.1,0
+jaccard,59,density-functional theory,der waal,0.1,0
+jaccard,60,density-functional theory,theory calculation,0.1,0
+jaccard,61,der waal density,dynamical mean-field,0.1,0
+jaccard,62,dft,dynamical mean-field theory,0.1,0
+jaccard,63,dft,mean-field theory,0.1,0
+jaccard,64,dft,theory calculation,0.1,0
+jaccard,65,dynamical mean-field,waal density functional,0.1,0
+jaccard,66,photon,schwarzschild,0.1,0
+jaccard,67,standard model prediction,tev,0.1,0
+jaccard,68,collision collected,tev,0.0967741935483871,0
+jaccard,69,density-functional theory,dft,0.0967741935483871,0
+jaccard,70,dft,rho,0.0967741935483871,0
+jaccard,71,dynamical mean-field theory,time-dependent density functional,0.0967741935483871,0
+jaccard,72,mean-field theory,time-dependent density functional,0.0967741935483871,0
+jaccard,73,quantum monte,spectrum,0.0967741935483871,0
+jaccard,74,atla,single top quark,0.09615384615384616,0
+jaccard,75,dark matter annihilation,dark matter candidate,0.09523809523809523,0
+jaccard,76,atla,extra dimension,0.09433962264150944,0
+jaccard,77,basis sets,van der waal,0.09433962264150944,0
+jaccard,78,brightest cluster galaxy,planetary nebula,0.09375,0
+jaccard,79,collision collected,elementary particle,0.09375,0
+jaccard,80,density-functional theory,time-dependent density functional,0.09375,0
+jaccard,81,excited,reaction,0.09375,0
+jaccard,82,nanotube,vapor phase,0.09375,0
+jaccard,83,neutron-induced fission,reaction,0.09375,0
+jaccard,84,rho,time-dependent density functional,0.09375,0
+jaccard,85,adsorption,functional theory study,0.09090909090909091,0
+jaccard,86,area telescope,australia telescope compact,0.09090909090909091,0
+jaccard,87,der waal density,dft,0.09090909090909091,0
+jaccard,88,dft,waal density functional,0.09090909090909091,0
+jaccard,89,early-type galaxy,gas,0.09090909090909091,0
+jaccard,90,host galaxy,spectral energy distribution,0.09090909090909091,0
+jaccard,91,lhcb experiment,pressure,0.09090909090909091,0
+jaccard,92,neutrinoless double,phase,0.09090909090909091,0
+jaccard,93,neutrinoless double beta,phase,0.09090909090909091,0
+jaccard,94,der waal density,time-dependent density functional,0.08823529411764706,0
+jaccard,95,dft,theory study,0.08823529411764706,0
+jaccard,96,functional theory study,potential energy,0.08823529411764706,0
+jaccard,97,time-dependent density functional,waal density functional,0.08823529411764706,0
+jaccard,98,atla,sigma,0.08771929824561403,0
+jaccard,99,atla,proton-proton collision,0.08695652173913043,0
+jaccard,100,single top quark,tev,0.08695652173913043,0
+adamic_adar,1,mathrm,quantum,2.9960795345,0
+adamic_adar,2,hadron collider,mathrm,2.4211491108,1
+adamic_adar,3,large hadron,mathrm,2.4211491108,0
+adamic_adar,4,large hadron collider,mathrm,2.4211491108,1
+adamic_adar,5,search,standard model,2.3035068744,0
+adamic_adar,6,electronic property,functional theory,2.2810842543,0
+adamic_adar,7,functional theory study,phys rev lett,2.233298269,0
+adamic_adar,8,phys rev lett,theory study,2.233298269,0
+adamic_adar,9,hadron collider,higg,2.0244471461,0
+adamic_adar,10,higg,large hadron,2.0244471461,0
+adamic_adar,11,higg,large hadron collider,2.0244471461,0
+adamic_adar,12,edge state,hall effect,2.0120444558,0
+adamic_adar,13,search,standard model prediction,1.9888488939,0
+adamic_adar,14,ensuremath,formula,1.9746310254,0
+adamic_adar,15,density functional,electronic property,1.9204104941,0
+adamic_adar,16,density functional,van der,1.8510054282,0
+adamic_adar,17,density functional theory,van der,1.8510054282,0
+adamic_adar,18,functional theory,van der,1.8510054282,0
+adamic_adar,19,information,quantum,1.8487998325,1
+adamic_adar,20,dirac semimetal,topological insulator,1.7671429408,0
+adamic_adar,21,magnetic,mathrm,1.7455565609,0
+adamic_adar,22,hall effect,lowest landau level,1.7426198208,0
+adamic_adar,23,magnetic field,system,1.7311221757,0
+adamic_adar,24,magnetic,star,1.728568271,0
+adamic_adar,25,higg,mathrm,1.6993072405,0
+adamic_adar,26,hall regime,landau level,1.6724241262,0
+adamic_adar,27,landau level,quantum hall regime,1.6724241262,0
+adamic_adar,28,formula,theory,1.6503116804,0
+adamic_adar,29,functional theory study,van der,1.6406381143,0
+adamic_adar,30,theory study,van der,1.6406381143,0
+adamic_adar,31,higg boson,tev,1.6201743729,0
+adamic_adar,32,mathrm,search,1.6061630644,0
+adamic_adar,33,charge,therapy,1.5959093376,0
+adamic_adar,34,spot,therapy,1.5959093376,0
+adamic_adar,35,therapy,treatment,1.5959093376,0
+adamic_adar,36,phys rev,quantum,1.5746319794,0
+adamic_adar,37,ensuremath,search,1.5461859955,0
+adamic_adar,38,search,text,1.5461859955,0
+adamic_adar,39,ensuremath,magnetic field,1.5383417175,0
+adamic_adar,40,elementary particle,higg boson,1.5135572868,0
+adamic_adar,41,lhc,mathrm,1.4946505165,0
+adamic_adar,42,density-functional theory,electronic property,1.4908135042,0
+adamic_adar,43,hall,topological insulator,1.476845845,0
+adamic_adar,44,black hole,space,1.4678798727,0
+adamic_adar,45,dark energy,gamma-ray burst,1.4510772349,0
+adamic_adar,46,dark energy,neutron,1.4510772349,0
+adamic_adar,47,dark energy,short gamma-ray burst,1.4510772349,0
+adamic_adar,48,dark energy,star,1.4510772349,0
+adamic_adar,49,ensuremath,phys rev lett,1.4426385879,0
+adamic_adar,50,electronic property,theory,1.4317347948,0
+adamic_adar,51,measurement,standard model,1.4265079092,0
+adamic_adar,52,hall,quantum hall effect,1.4194249757,0
+adamic_adar,53,edge state,quantum hall effect,1.4104459809,0
+adamic_adar,54,cross section,hadron collider,1.4092534671,0
+adamic_adar,55,cross section,large hadron,1.4092534671,0
+adamic_adar,56,cross section,large hadron collider,1.4092534671,0
+adamic_adar,57,binary system,magnetic,1.4041307297,0
+adamic_adar,58,gamma,text,1.403726362,0
+adamic_adar,59,boson,large hadron collider,1.4022735995,0
+adamic_adar,60,galactic nuclei,massive black hole,1.3994959855,0
+adamic_adar,61,phys rev lett,quantum,1.3978428089,0
+adamic_adar,62,decay,phase space,1.3868634325,0
+adamic_adar,63,theory,universe,1.3676053789,0
+adamic_adar,64,higg boson,standard model prediction,1.3516367085,0
+adamic_adar,65,search,standard,1.3501069897,0
+adamic_adar,66,atla,sigma,1.3455792807,0
+adamic_adar,67,atla detector,sigma,1.3455792807,0
+adamic_adar,68,rightarrow,standard model,1.3377145908,0
+adamic_adar,69,fractional quantum hall,integer quantum hall,1.3375538825,0
+adamic_adar,70,field,mathrm,1.3298905623,0
+adamic_adar,71,magnetic,region,1.3265305667,0
+adamic_adar,72,cross section,standard model,1.3251728136,0
+adamic_adar,73,elementary particle,tev,1.3167612973,0
+adamic_adar,74,standard model,tev,1.3167612973,0
+adamic_adar,75,density functional theory,hubbard model,1.311070301,0
+adamic_adar,76,density functional theory,square lattice,1.311070301,0
+adamic_adar,77,density,text,1.3086166209,0
+adamic_adar,78,basis sets,der waal,1.3053915371,0
+adamic_adar,79,basis sets,der waal density,1.3053915371,0
+adamic_adar,80,basis sets,van der waal,1.3053915371,0
+adamic_adar,81,basis sets,waal density functional,1.3053915371,0
+adamic_adar,82,branching fraction,ensuremath,1.2954955971,0
+adamic_adar,83,branching fraction,mathrm,1.2954955971,0
+adamic_adar,84,branching fraction,psi,1.2954955971,0
+adamic_adar,85,branching fraction,rightarrow,1.2954955971,0
+adamic_adar,86,branching fraction,text,1.2954955971,0
+adamic_adar,87,psi,search,1.2954955971,0
+adamic_adar,88,rightarrow,search,1.2954955971,0
+adamic_adar,89,boson,lhc,1.2859578371,0
+adamic_adar,90,higg boson,pair production,1.2778454653,0
+adamic_adar,91,domain wall motion,magnetic,1.2778192699,0
+adamic_adar,92,ensuremath,field,1.2670069852,0
+adamic_adar,93,mathrm,standard model prediction,1.2621213513,0
+adamic_adar,94,anomalous hall,theoretically predicted,1.2609008057,0
+adamic_adar,95,hall effect,theoretically predicted,1.2609008057,0
+adamic_adar,96,imrt,radiation therapy,1.2587086258,0
+adamic_adar,97,phys rev,state,1.2575691907,0
+adamic_adar,98,density functional theory,property,1.2516080179,0
+adamic_adar,99,functional theory study,theory,1.2499838086,0
+adamic_adar,100,ensuremath,functional theory,1.2437319969,0
+resource_allocation,1,search,standard model,0.2855658012,0
+resource_allocation,2,electronic property,functional theory,0.2777422887,0
+resource_allocation,3,functional theory study,phys rev lett,0.2614954699,0
+resource_allocation,4,phys rev lett,theory study,0.2614954699,0
+resource_allocation,5,mathrm,quantum,0.2550741876,0
+resource_allocation,6,hadron collider,higg,0.250127372,0
+resource_allocation,7,higg,large hadron,0.250127372,0
+resource_allocation,8,higg,large hadron collider,0.250127372,0
+resource_allocation,9,density functional,van der,0.2501272338,0
+resource_allocation,10,density functional theory,van der,0.2501272338,0
+resource_allocation,11,functional theory,van der,0.2501272338,0
+resource_allocation,12,hadron collider,mathrm,0.244163263,1
+resource_allocation,13,large hadron,mathrm,0.244163263,0
+resource_allocation,14,large hadron collider,mathrm,0.244163263,1
+resource_allocation,15,search,standard model prediction,0.2438991345,0
+resource_allocation,16,functional theory study,van der,0.2415065441,0
+resource_allocation,17,theory study,van der,0.2415065441,0
+resource_allocation,18,edge state,hall effect,0.2384829736,0
+resource_allocation,19,mathrm,search,0.2311290323,0
+resource_allocation,20,decay,phase space,0.2277777778,0
+resource_allocation,21,charge,therapy,0.2206360496,0
+resource_allocation,22,spot,therapy,0.2206360496,0
+resource_allocation,23,therapy,treatment,0.2206360496,0
+resource_allocation,24,search,standard,0.2161290323,0
+resource_allocation,25,dirac semimetal,topological insulator,0.2153851541,0
+resource_allocation,26,density functional,electronic property,0.2152422887,0
+resource_allocation,27,initio calculation,molecular dynamics,0.2142857143,0
+resource_allocation,28,ensuremath,search,0.2096475508,0
+resource_allocation,29,search,text,0.2096475508,0
+resource_allocation,30,hall effect,lowest landau level,0.2007265595,0
+resource_allocation,31,phase space,standard,0.2,0
+resource_allocation,32,phase space,standard model,0.2,0
+resource_allocation,33,phase space,standard model prediction,0.2,0
+resource_allocation,34,density-functional theory,electronic property,0.1977340238,0
+resource_allocation,35,density functional theory,hubbard model,0.1927777778,0
+resource_allocation,36,density functional theory,square lattice,0.1927777778,0
+resource_allocation,37,branching fraction,ensuremath,0.1911290323,0
+resource_allocation,38,branching fraction,mathrm,0.1911290323,0
+resource_allocation,39,branching fraction,psi,0.1911290323,0
+resource_allocation,40,branching fraction,rightarrow,0.1911290323,0
+resource_allocation,41,branching fraction,text,0.1911290323,0
+resource_allocation,42,psi,search,0.1911290323,0
+resource_allocation,43,rightarrow,search,0.1911290323,0
+resource_allocation,44,agn feedback,early-type galaxy,0.1875,0
+resource_allocation,45,agn feedback,emission,0.1875,0
+resource_allocation,46,chem phys,cross section,0.1875,0
+resource_allocation,47,early-type galaxy,gas,0.1875,0
+resource_allocation,48,edge state,field theory,0.1875,0
+resource_allocation,49,edge state,quantum field,0.1875,0
+resource_allocation,50,edge state,quantum field theory,0.1875,0
+resource_allocation,51,emission,gas,0.1875,0
+resource_allocation,52,fisher information,type iia,0.1875,0
+resource_allocation,53,gaia,radial,0.1861042184,0
+resource_allocation,54,gaia,radial velocity,0.1861042184,0
+resource_allocation,55,anomalous hall,theoretically predicted,0.1858178054,0
+resource_allocation,56,hall effect,theoretically predicted,0.1858178054,0
+resource_allocation,57,domain wall motion,magnetic,0.1857659053,0
+resource_allocation,58,hall regime,landau level,0.183034107,0
+resource_allocation,59,landau level,quantum hall regime,0.183034107,0
+resource_allocation,60,higg boson,pair production,0.1812678063,0
+resource_allocation,61,large hadron collider,pair production,0.1805555556,0
+resource_allocation,62,electronic property,theory,0.1799501661,0
+resource_allocation,63,information,quantum,0.175225159,1
+resource_allocation,64,dark energy,gamma-ray burst,0.1749323458,0
+resource_allocation,65,dark energy,neutron,0.1749323458,0
+resource_allocation,66,dark energy,short gamma-ray burst,0.1749323458,0
+resource_allocation,67,dark energy,star,0.1749323458,0
+resource_allocation,68,imrt,radiation therapy,0.1716243316,0
+resource_allocation,69,galactic nuclei,massive black hole,0.1688977154,0
+resource_allocation,70,electronic property,theory study,0.1683222591,0
+resource_allocation,71,anomalous hall effect,light beam,0.165,0
+resource_allocation,72,density functional,hubbard model,0.165,0
+resource_allocation,73,density functional,square lattice,0.165,0
+resource_allocation,74,density-functional theory,hubbard model,0.165,0
+resource_allocation,75,density-functional theory,square lattice,0.165,0
+resource_allocation,76,functional theory,hubbard model,0.165,0
+resource_allocation,77,functional theory,square lattice,0.165,0
+resource_allocation,78,hubbard model,theory,0.165,0
+resource_allocation,79,hubbard model,theory study,0.165,0
+resource_allocation,80,life science,recent progress,0.165,0
+resource_allocation,81,square lattice,theory,0.165,0
+resource_allocation,82,square lattice,theory study,0.165,0
+resource_allocation,83,hall,quantum hall effect,0.1646096127,0
+resource_allocation,84,edge state,quantum hall effect,0.1629274181,0
+resource_allocation,85,spin injection,system consisting,0.1625517598,0
+resource_allocation,86,binary system,magnetic,0.1600300401,0
+resource_allocation,87,phys rev,quantum,0.158038098,0
+resource_allocation,88,mathcal,strong coupling,0.1572580645,0
+resource_allocation,89,neutrino,spatial resolution,0.1553030303,0
+resource_allocation,90,neutrino,supernova,0.1553030303,0
+resource_allocation,91,cross section,hadron collider,0.1552397212,0
+resource_allocation,92,cross section,large hadron,0.1552397212,0
+resource_allocation,93,cross section,large hadron collider,0.1552397212,0
+resource_allocation,94,atla detector,phi,0.1549291288,0
+resource_allocation,95,field,theoretical study,0.154379085,0
+resource_allocation,96,magnetic field,theoretical study,0.154379085,0
+resource_allocation,97,effect,spin injection,0.1536231884,0
+resource_allocation,98,optical property,spin injection,0.1536231884,0
+resource_allocation,99,magnetic field,system,0.152458332,0
+resource_allocation,100,boson,large hadron collider,0.1519717474,0
+preferential_attachment,1,black hole,mathrm,198653.0,0
+preferential_attachment,2,mathrm,quantum,172679.0,0
+preferential_attachment,3,ensuremath,magnetic field,156960.0,0
+preferential_attachment,4,black hole,magnetic field,148680.0,0
+preferential_attachment,5,black hole,quantum,148267.0,0
+preferential_attachment,6,density functional theory,mathrm,144781.0,0
+preferential_attachment,7,dark matter,mathrm,141414.0,1
+preferential_attachment,8,black hole,density functional theory,124313.0,0
+preferential_attachment,9,magnetic,mathrm,122174.0,0
+preferential_attachment,10,ensuremath,magnetic,110744.0,0
+preferential_attachment,11,mathrm,monte carlo,109187.0,0
+preferential_attachment,12,density functional theory,magnetic field,108360.0,0
+preferential_attachment,13,density functional theory,quantum,108059.0,1
+preferential_attachment,14,dark matter,magnetic field,105840.0,0
+preferential_attachment,15,dark matter,quantum,105546.0,0
+preferential_attachment,16,black hole,magnetic,104902.0,0
+preferential_attachment,17,mathrm,system,102934.0,0
+preferential_attachment,18,black hole,monte carlo,93751.0,0
+preferential_attachment,19,magnetic,quantum,91186.0,0
+preferential_attachment,20,dark matter,density functional theory,88494.0,0
+preferential_attachment,21,black hole,system,88382.0,0
+preferential_attachment,22,magnetic field,monte carlo,81720.0,0
+preferential_attachment,23,monte carlo,quantum,81493.0,0
+preferential_attachment,24,mathrm,photonic crystal,78403.0,0
+preferential_attachment,25,mathrm,star,77922.0,1
+preferential_attachment,26,magnetic field,system,77040.0,0
+preferential_attachment,27,density functional theory,magnetic,76454.0,0
+preferential_attachment,28,galaxy,mathrm,75517.0,0
+preferential_attachment,29,dark matter,magnetic,74676.0,0
+preferential_attachment,30,context,mathrm,74074.0,0
+preferential_attachment,31,large hadron collider,mathrm,74074.0,1
+preferential_attachment,32,ensuremath,photonic crystal,71068.0,0
+preferential_attachment,33,ensuremath,star,70632.0,0
+preferential_attachment,34,field,mathrm,69745.0,0
+preferential_attachment,35,ensuremath,galaxy,68452.0,0
+preferential_attachment,36,density functional theory,monte carlo,68327.0,0
+preferential_attachment,37,formula,mathrm,67821.0,0
+preferential_attachment,38,black hole,photonic crystal,67319.0,0
+preferential_attachment,39,context,ensuremath,67144.0,0
+preferential_attachment,40,ensuremath,large hadron collider,67144.0,0
+preferential_attachment,41,black hole,star,66906.0,0
+preferential_attachment,42,dark matter,monte carlo,66738.0,0
+preferential_attachment,43,black hole,standard model,66493.0,0
+preferential_attachment,44,density functional,mathrm,64935.0,0
+preferential_attachment,45,black hole,galaxy,64841.0,1
+preferential_attachment,46,black hole,context,63602.0,0
+preferential_attachment,47,black hole,large hadron collider,63602.0,0
+preferential_attachment,48,ensuremath,field,63220.0,0
+preferential_attachment,49,dark matter,system,62916.0,0
+preferential_attachment,50,black hole,energy,62776.0,0
+preferential_attachment,51,electric field,mathrm,62530.0,0
+preferential_attachment,52,ensuremath,formula,61476.0,0
+preferential_attachment,53,black hole,cross section,60711.0,0
+preferential_attachment,54,black hole,field,59885.0,0
+preferential_attachment,55,black hole,text,59472.0,0
+preferential_attachment,56,mathrm,quantum mechanics,58682.0,0
+preferential_attachment,57,magnetic field,photonic crystal,58680.0,0
+preferential_attachment,58,photonic crystal,quantum,58517.0,0
+preferential_attachment,59,magnetic field,star,58320.0,0
+preferential_attachment,60,quantum,star,58158.0,0
+preferential_attachment,61,magnetic field,standard model,57960.0,0
+preferential_attachment,62,quantum,standard model,57799.0,0
+preferential_attachment,63,mathrm,theory,57720.0,0
+preferential_attachment,64,magnetic,monte carlo,57658.0,0
+preferential_attachment,65,black hole,field theory,56994.0,0
+preferential_attachment,66,black hole,topological insulator,56994.0,0
+preferential_attachment,67,electric field,ensuremath,56680.0,0
+preferential_attachment,68,galaxy,magnetic field,56520.0,0
+preferential_attachment,69,galaxy,quantum,56363.0,0
+preferential_attachment,70,mathrm,network,56277.0,0
+preferential_attachment,71,black hole,density functional,55755.0,0
+preferential_attachment,72,context,magnetic field,55440.0,0
+preferential_attachment,73,large hadron collider,magnetic field,55440.0,0
+preferential_attachment,74,atmospheric pressure,mathrm,55315.0,0
+preferential_attachment,75,context,quantum,55286.0,0
+preferential_attachment,76,large hadron collider,quantum,55286.0,0
+preferential_attachment,77,black hole,monte carlo simulation,54929.0,0
+preferential_attachment,78,energy,magnetic field,54720.0,0
+preferential_attachment,79,energy,quantum,54568.0,0
+preferential_attachment,80,mathrm,spin,53872.0,0
+preferential_attachment,81,black hole,electric field,53690.0,0
+preferential_attachment,82,ensuremath,quantum mechanics,53192.0,0
+preferential_attachment,83,cross section,magnetic field,52920.0,0
+preferential_attachment,84,ensuremath,theory,52320.0,0
+preferential_attachment,85,functional theory,mathrm,51948.0,0
+preferential_attachment,86,quantum,text,51696.0,0
+preferential_attachment,87,atomic force microscopy,mathrm,51467.0,0
+preferential_attachment,88,black hole,state,51212.0,0
+preferential_attachment,89,ensuremath,network,51012.0,0
+preferential_attachment,90,mathrm,plasma,50986.0,0
+preferential_attachment,91,formula,magnetic field,50760.0,0
+preferential_attachment,92,formula,quantum,50619.0,0
+preferential_attachment,93,ensuremath,phys rev lett,50576.0,0
+preferential_attachment,94,mathrm,neutron star,50505.0,0
+preferential_attachment,95,magnetic field,phys rev,50400.0,0
+preferential_attachment,96,black hole,quantum mechanics,50386.0,0
+preferential_attachment,97,phys rev,quantum,50260.0,0
+preferential_attachment,98,atmospheric pressure,ensuremath,50140.0,0
+preferential_attachment,99,mathrm,x-ray,50024.0,0
+preferential_attachment,100,field theory,magnetic field,49680.0,0
+popularity,1,black hole,mathrm,3186.0,0
+popularity,2,mathrm,quantum,2537.0,0
+popularity,3,ensuremath,magnetic field,2464.0,0
+popularity,4,black hole,magnetic field,2376.0,0
+popularity,5,density functional theory,mathrm,2360.0,0
+popularity,6,black hole,quantum,2322.0,0
+popularity,7,dark matter,mathrm,2183.0,1
+popularity,8,black hole,density functional theory,2160.0,0
+popularity,9,magnetic,mathrm,1888.0,0
+popularity,10,ensuremath,magnetic,1792.0,0
+popularity,11,density functional theory,magnetic field,1760.0,0
+popularity,12,black hole,magnetic,1728.0,0
+popularity,13,density functional theory,quantum,1720.0,1
+popularity,14,mathrm,monte carlo,1711.0,0
+popularity,15,dark matter,magnetic field,1628.0,0
+popularity,16,dark matter,quantum,1591.0,0
+popularity,17,black hole,monte carlo,1566.0,0
+popularity,18,dark matter,density functional theory,1480.0,0
+popularity,19,mathrm,system,1475.0,0
+popularity,20,magnetic,quantum,1376.0,0
+popularity,21,black hole,system,1350.0,0
+popularity,22,density functional theory,magnetic,1280.0,0
+popularity,23,magnetic field,monte carlo,1276.0,0
+popularity,24,monte carlo,quantum,1247.0,0
+popularity,25,large hadron collider,mathrm,1239.0,1
+popularity,26,black hole,standard model,1188.0,0
+popularity,27,dark matter,magnetic,1184.0,0
+popularity,28,density functional,mathrm,1180.0,0
+popularity,29,mathrm,photonic crystal,1180.0,0
+popularity,30,ensuremath,large hadron collider,1176.0,0
+popularity,31,density functional theory,monte carlo,1160.0,0
+popularity,32,black hole,large hadron collider,1134.0,0
+popularity,33,field,mathrm,1121.0,0
+popularity,34,mathrm,star,1121.0,1
+popularity,35,ensuremath,photonic crystal,1120.0,0
+popularity,36,magnetic field,system,1100.0,0
+popularity,37,black hole,density functional,1080.0,0
+popularity,38,black hole,photonic crystal,1080.0,0
+popularity,39,dark matter,monte carlo,1073.0,0
+popularity,40,ensuremath,field,1064.0,0
+popularity,41,ensuremath,star,1064.0,0
+popularity,42,context,mathrm,1062.0,0
+popularity,43,galaxy,mathrm,1062.0,0
+popularity,44,black hole,field,1026.0,0
+popularity,45,black hole,star,1026.0,0
+popularity,46,context,ensuremath,1008.0,0
+popularity,47,ensuremath,galaxy,1008.0,0
+popularity,48,formula,mathrm,1003.0,0
+popularity,49,black hole,context,972.0,0
+popularity,50,black hole,cross section,972.0,0
+popularity,51,black hole,energy,972.0,0
+popularity,52,black hole,galaxy,972.0,1
+popularity,53,black hole,text,972.0,0
+popularity,54,magnetic field,standard model,968.0,0
+popularity,55,ensuremath,formula,952.0,0
+popularity,56,quantum,standard model,946.0,0
+popularity,57,functional theory,mathrm,944.0,0
+popularity,58,magnetic,monte carlo,928.0,0
+popularity,59,dark matter,system,925.0,0
+popularity,60,large hadron collider,magnetic field,924.0,0
+popularity,61,black hole,field theory,918.0,0
+popularity,62,black hole,monte carlo simulation,918.0,0
+popularity,63,black hole,topological insulator,918.0,0
+popularity,64,large hadron collider,quantum,903.0,0
+popularity,65,ensuremath,functional theory,896.0,0
+popularity,66,electric field,mathrm,885.0,0
+popularity,67,density functional,magnetic field,880.0,0
+popularity,68,density functional theory,standard model,880.0,0
+popularity,69,magnetic field,photonic crystal,880.0,0
+popularity,70,black hole,functional theory,864.0,0
+popularity,71,density functional,quantum,860.0,0
+popularity,72,photonic crystal,quantum,860.0,0
+popularity,73,density functional theory,large hadron collider,840.0,0
+popularity,74,electric field,ensuremath,840.0,0
+popularity,75,ensuremath,hall effect,840.0,0
+popularity,76,ensuremath,phys rev lett,840.0,0
+popularity,77,magnetic field,star,836.0,0
+popularity,78,atmospheric pressure,mathrm,826.0,0
+popularity,79,atomic force microscopy,mathrm,826.0,0
+popularity,80,hadron collider,mathrm,826.0,1
+popularity,81,large hadron,mathrm,826.0,0
+popularity,82,mathrm,network,826.0,0
+popularity,83,mathrm,quantum mechanics,826.0,0
+popularity,84,mathrm,theory,826.0,0
+popularity,85,quantum,star,817.0,0
+popularity,86,black hole,electric field,810.0,0
+popularity,87,black hole,hall effect,810.0,0
+popularity,88,black hole,phys rev lett,810.0,0
+popularity,89,black hole,state,810.0,0
+popularity,90,density functional theory,photonic crystal,800.0,0
+popularity,91,context,magnetic field,792.0,0
+popularity,92,cross section,magnetic field,792.0,0
+popularity,93,energy,magnetic field,792.0,0
+popularity,94,galaxy,magnetic field,792.0,0
+popularity,95,magnetic field,phys rev,792.0,0
+popularity,96,atmospheric pressure,ensuremath,784.0,0
+popularity,97,atomic force microscopy,ensuremath,784.0,0
+popularity,98,ensuremath,hadron collider,784.0,0
+popularity,99,ensuremath,large hadron,784.0,0
+popularity,100,ensuremath,network,784.0,0

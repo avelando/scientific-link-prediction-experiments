@@ -79,7 +79,7 @@ def main(argv: list[str] | None = None) -> int:
     rows = []
     with OpenAlexClient.from_config(cfg.openalex) as client:
         if fields is None:
-            field_objs = client.list_all("fields", per_page=200, select="id,display_name")
+            field_objs = client.list_all("fields", per_page=100, select="id,display_name")
             fields = [int(str(f["id"]).rstrip("/").split("/")[-1]) for f in field_objs]
         name_by_id = {}
         for f in client.list_all("fields", per_page=200, select="id,display_name"):

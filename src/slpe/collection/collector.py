@@ -64,7 +64,7 @@ class HistoricalCollector:
         dataset_name: str,
         checkpoint_path: str | Path,
         max_records: int | None = None,
-        per_page: int = 200,
+        per_page: int = 100,
     ) -> CollectionResult:
         """Collect a field's works for a year range into raw parquet datasets."""
         base = Path(self.base_dir)

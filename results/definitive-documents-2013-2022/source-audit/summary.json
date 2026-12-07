@@ -1,0 +1,40 @@
+{
+  "sample": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\field-study-2013-2022-v2\\api-samples.sqlite",
+  "sample_sha256": "9aa21837003d610c4419a7c8a2171c190bf11aeebdf06102cd472c9c15966103",
+  "source": "descriptive OpenAlex sample",
+  "scope_source": "frozen T3 selection",
+  "strata": 30,
+  "publications": 31617,
+  "by_field": {
+    "31": 10587,
+    "26": 10534,
+    "28": 10496
+  },
+  "coverage": {
+    "before": {
+      "blocked_only": 2226,
+      "at_least_one_unknown_licence": 29711,
+      "without_current_allowed_route": 27273,
+      "pending_policy_or_rights": 25047,
+      "allowed_route": 4344,
+      "multiple_allowed_routes": 32
+    },
+    "after": {
+      "blocked_only": 2339,
+      "at_least_one_unknown_licence": 29711,
+      "without_current_allowed_route": 27245,
+      "catalog_rights_pending": 5453,
+      "pending_policy_or_rights": 19453,
+      "allowed_route": 4372,
+      "multiple_allowed_routes": 476
+    }
+  },
+  "before_sha256": "60fc8c26ebc0658dda8471a437aac059d5718d95d3ea88f98d1fc79f95c161b8",
+  "after_sha256": "6b3e2895d1e7ff8a2327c4508c7ea9366421ddc4e85feb39e446fb2dd7233329",
+  "observed_downloads": null,
+  "limitations": [
+    "An allowed route is not a verified file or a population estimate.",
+    "Catalog-only works require version-specific licence and object verification.",
+    "Source breakdown can overlap within a publication."
+  ]
+}

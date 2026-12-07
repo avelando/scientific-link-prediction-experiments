@@ -1,0 +1,39 @@
+{
+  "fields": 26,
+  "aggregate_queries": 1310,
+  "pending": 1310,
+  "pending_unique_requests": 1206,
+  "estimated_aggregate_pages": 1206,
+  "estimated_budget_checks": 1206,
+  "estimated_requests": 2413,
+  "lookup_in_plan": 1,
+  "estimated_metered_usd": "0.1206",
+  "estimated_days_on_reported_quota": 1,
+  "quota": {
+    "daily_budget_usd": "1",
+    "daily_used_usd": "0.0091",
+    "daily_remaining_usd": "0.9909",
+    "prepaid_balance_usd": "0",
+    "resets_in_seconds": 61006,
+    "endpoint_costs_usd": {
+      "singleton": "0",
+      "list": "0.0001",
+      "search": "0.001"
+    }
+  },
+  "searches": 0,
+  "taxonomy_requests_already_made": 51,
+  "full_api_frame_estimate": {
+    "provider_records_before_local_validation": null,
+    "listing_pages_excluding_retries": null,
+    "metered_usd": null,
+    "storage_forecast_bytes": null
+  },
+  "individual_design": "sample",
+  "assumptions": [
+    "One page per category query unless observed otherwise",
+    "No retries or trailing empty pages in estimate",
+    "One live budget lookup per metered attempt",
+    "A reconciled local bibliography supplies individual records separately"
+  ]
+}

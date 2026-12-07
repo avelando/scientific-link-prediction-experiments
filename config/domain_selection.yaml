@@ -1,0 +1,129 @@
+characterization_run: field-study-2013-2022-v2
+criteria_origin: established_after_characterization_before_definitive_experiments
+cuts: [2017_to_2018, 2019_to_2020, 2021_to_2022]
+goal: 100000
+criteria:
+  integrity:
+    class: mandatory
+    unit: verified flag
+    source: manifest, query audit and annual/temporal validation
+    denominator: applicable input checks
+    minimum: 1
+    rationale: A decisão exige rastreabilidade e coerência dos indicadores usados.
+  bibliographic_total:
+    class: mandatory
+    unit: publications
+    source: aggregate
+    denominator: primary-field article frame, 2013–2022
+    minimum: 100000
+    rationale: O próprio quadro bibliográfico precisa comportar a meta inicial. O proxy semântico é uma triagem operacional.
+  weakest_predictor_semantic:
+    class: mandatory
+    unit: publications
+    source: aggregate
+    denominator: smallest of the three predictor windows
+    minimum: 20000
+    rationale: Limiar histórico de volume por corte para construir vocabulário e redes, aplicado ao proxy auditado.
+  temporal_coverage:
+    class: mandatory
+    unit: verified flag
+    source: aggregate and remote descriptive
+    denominator: three complete history, predictor and emergence windows
+    minimum: 1
+    rationale: Cada corte precisa de observações e denominadores semânticos e de referências utilizáveis.
+  operational_feasibility:
+    class: mandatory
+    unit: verified flag
+    source: dated aggregate volume, locally recorded quota and optional operational caps
+    denominator: checked quota and any configured time or storage caps
+    minimum: 1
+    rationale: A cotação deve permitir avanço gratuito. Limites operacionais aprovados podem ser incluídos no cálculo.
+  weakest_emergence_semantic:
+    class: mandatory
+    unit: publications
+    source: aggregate
+    denominator: weakest one-year emergence window
+    minimum: 1
+    rationale: A janela de emergência precisa de metadados semanticamente utilizáveis.
+  semantic_proxy_total:
+    class: confirmation
+    unit: publications
+    source: aggregate
+    denominator: primary-field article frame, 2013–2022
+    minimum: 100000
+    rationale: A disponibilidade potencial sustenta a triagem, com confirmação documental posterior.
+  projected_semantic:
+    class: confirmation
+    unit: conditional publications
+    source: remote descriptive applied to annual aggregate counts
+    denominator: primary-field articles by year
+    minimum: 100000
+    rationale: O cenário de rendimento orienta o planejamento e permanece sujeito à aquisição definitiva.
+  weakest_semantic_proxy_share:
+    class: preference
+    unit: fraction
+    source: aggregate
+    denominator: articles in the weakest predictor window
+    minimum: 0.50
+    rationale: Referência histórica para cobertura de inglês e resumo, avaliada sem excluir automaticamente.
+  weakest_reference_share:
+    class: mandatory
+    unit: fraction
+    source: aggregate
+    denominator: articles in the weakest predictor window
+    minimum: 0.50
+    rationale: Sinal mínimo de disponibilidade bibliométrica no quadro conjunto. O corte histórico de 0,50 tinha denominador semântico, verificado separadamente na amostra.
+  weakest_semantic_reference_share:
+    class: confirmation
+    unit: fraction
+    source: remote descriptive SQLite revalidation
+    denominator: semantically eligible sampled works in weakest predictor window
+    minimum: 0.50
+    rationale: Triagem do denominador histórico em todos os cortes, sujeita à confirmação no corpus.
+  weakest_remote_semantic_share:
+    class: descriptive
+    unit: fraction
+    source: remote descriptive
+    denominator: valid sampled works in weakest predictor window
+    minimum: 0.40
+    rationale: Referência exploratória para identificar dependência temporal, sem usar a amostra para exclusão.
+  pdf_share:
+    class: preference
+    unit: fraction
+    source: remote descriptive
+    denominator: valid location indicator in observed sample
+    minimum: 0.25
+    rationale: A disponibilidade potencial tem valor para a futura coleta documental e não é requisito do corpus.
+dimensions: [weakest_semantic_proxy_share, weakest_reference_share, pdf_share, thematic_effective]
+dimension_sources:
+  weakest_semantic_proxy_share: aggregate
+  weakest_reference_share: aggregate
+  pdf_share: remote_descriptive
+  thematic_effective: remote_descriptive_weighted
+scenarios:
+  - {name: base}
+  - {name: prior_semantic_low, preference_gate: [weakest_semantic_proxy_share], overrides: {weakest_semantic_proxy_share: 0.40}}
+  - {name: prior_semantic_default, preference_gate: [weakest_semantic_proxy_share]}
+  - {name: prior_semantic_high, preference_gate: [weakest_semantic_proxy_share], overrides: {weakest_semantic_proxy_share: 0.60}}
+  - {name: refs_low, overrides: {weakest_reference_share: 0.45, weakest_semantic_reference_share: 0.45}}
+  - {name: refs_high, overrides: {weakest_reference_share: 0.55, weakest_semantic_reference_share: 0.55}}
+  - {name: corpus_150k, overrides: {bibliographic_total: 150000, semantic_proxy_total: 150000, projected_semantic: 150000}}
+  - {name: temporal_low, overrides: {weakest_predictor_semantic: 10000}}
+  - {name: temporal_high, overrides: {weakest_predictor_semantic: 40000, weakest_emergence_semantic: 10000}}
+  - {name: pdf_preference_25, preference_gate: [pdf_share]}
+  - {name: pdf_preference_40, preference_gate: [pdf_share], overrides: {pdf_share: 0.40}}
+  - {name: thematic_uniform, thematic: uniform}
+  - {name: thematic_primary, drop: [thematic_effective]}
+  - {name: aggregates_only, drop: [thematic_effective, pdf_share], aggregate_only: true}
+  - {name: without_semantic_proxy_share, drop: [weakest_semantic_proxy_share]}
+  - {name: without_reference_share, drop: [weakest_reference_share]}
+  - {name: without_pdf, drop: [pdf_share]}
+projection_factors: {conservador: 0.8, intermediario: 1.0, favoravel: 1.2}
+pdf_yield_sensitivity: [0.5, 0.75, 1.0]
+acquisition:
+  page_size: 100
+  retries_per_request: 5
+  free_only: true
+  max_days: null
+  max_storage_gb: null
+

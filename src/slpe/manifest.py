@@ -12,10 +12,14 @@ import json
 import platform
 import subprocess
 import sys
+import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from uuid import uuid4
+
+from slpe.logging_utils import redact
 
 
 def _pkg_versions() -> dict[str, str]:
@@ -23,7 +27,8 @@ def _pkg_versions() -> dict[str, str]:
 
     out: dict[str, str] = {}
     for pkg in ("httpx", "pandas", "numpy", "pyarrow", "pyyaml", "matplotlib",
-                "python-dotenv", "scientific-link-prediction-experiments"):
+                "python-dotenv", "networkx", "scikit-learn", "yake", "gensim",
+                "scientific-link-prediction-experiments"):
         try:
             out[pkg] = md.version(pkg)
         except md.PackageNotFoundError:
@@ -34,7 +39,7 @@ def _pkg_versions() -> dict[str, str]:
 def _git_commit() -> str | None:
     try:
         out = subprocess.run(
-            ["git", "rev-parse", "HEAD"], capture_output=True, text=True, timeout=5
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True, timeout=5, check=False
         )
         return out.stdout.strip() or None if out.returncode == 0 else None
     except (OSError, subprocess.SubprocessError):
@@ -53,6 +58,36 @@ def file_sha256(path: str | Path) -> str | None:
     return h.hexdigest()
 
 
+def code_sha256() -> str:
+    """Hash the actual Python package executed, including local modifications."""
+    root = Path(__file__).parent
+    hashes = [(file.relative_to(root).as_posix(), file_sha256(file))
+              for file in sorted(root.rglob("*.py"))]
+    return stable_sha256(hashes)
+
+
+def sanitized(value):
+    """Remove credential fields recursively and redact credentials in URLs."""
+    if isinstance(value, dict):
+        blocked = {"apikey", "mailto", "token", "accesstoken", "secret", "password",
+                   "authorization", "credential", "credentials", "clientsecret", "refreshtoken"}
+        return {
+            str(k): sanitized(v) for k, v in value.items()
+            if str(k).lower().replace("_", "").replace("-", "") not in blocked
+            and not str(k).lower().endswith(("_api_key", "_token", "_secret", "_password"))
+        }
+    if isinstance(value, (list, tuple)):
+        return [sanitized(v) for v in value]
+    if isinstance(value, str):
+        return redact(value)
+    return value
+
+
+def stable_sha256(value) -> str:
+    payload = json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":"), default=str)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
 @dataclass
 class RunManifest:
     run_name: str
@@ -66,9 +101,15 @@ class RunManifest:
     platform_: str = field(default_factory=platform.platform)
     versions: dict[str, str] = field(default_factory=_pkg_versions)
     git_commit: str | None = field(default_factory=_git_commit)
-    config_sha256: str | None = None
+    code_sha256: str = field(default_factory=code_sha256)
     artifact_hashes: dict[str, str] = field(default_factory=dict)
     errors: list[str] = field(default_factory=list)
+
+    config: dict[str, Any] | None = None
+    run_id: str = field(default_factory=lambda: uuid4().hex)
+    status: str = "completed"
+    identifiers: dict[str, Any] = field(default_factory=dict)
+    _start: float = field(default_factory=time.monotonic, repr=False)
 
     def hash_artifacts(self, paths: dict[str, str | Path]) -> None:
         """Record SHA-256 of produced artifacts (name -> path)."""
@@ -78,8 +119,14 @@ class RunManifest:
                 self.artifact_hashes[name] = digest
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        config = sanitized(self.params if self.config is None else self.config)
+        return sanitized({
             "run_name": self.run_name,
+            "run_id": self.run_id,
+            "status": self.status,
+            "seconds_elapsed": round(time.monotonic() - self._start, 3),
+            "config": config,
+            "identifiers": self.identifiers,
             # run_utc is when the CODE ran; it is NOT a frozen snapshot of the
             # OpenAlex database. Per-response provenance lives in the cache envelopes.
             "run_utc": self.run_utc,
@@ -90,13 +137,19 @@ class RunManifest:
             "platform": self.platform_,
             "versions": self.versions,
             "git_commit": self.git_commit,
-            "config_sha256": self.config_sha256,
+            "code_sha256": self.code_sha256,
+            "config_sha256": stable_sha256(config),
             "artifact_hashes": self.artifact_hashes,
             "errors": self.errors,
-        }
+        })
 
     def write(self, path: str | Path) -> Path:
         path = Path(path)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(self.to_dict(), indent=2), encoding="utf-8")
+        temp = path.with_name(f".{path.name}.{self.run_id}.tmp")
+        try:
+            temp.write_text(json.dumps(self.to_dict(), indent=2, default=str), encoding="utf-8")
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
         return path

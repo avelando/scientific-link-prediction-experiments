@@ -155,7 +155,7 @@ def sample_field_quality(
     inspections: list[WorkInspection] = []
     # OpenAlex reproducible random sampling via `sample` + `seed`, paged with
     # `page`/`per-page` (sampling is incompatible with cursor paging).
-    per_page = min(n, 200)
+    per_page = min(n, 100)
     n_pages = (n + per_page - 1) // per_page
     for page in range(1, n_pages + 1):
         params = {

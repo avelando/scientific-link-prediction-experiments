@@ -1,0 +1,79 @@
+{
+  "approved": true,
+  "approval_reference": "Referência real da aprovação",
+  "approved_portfolio": {
+    "size": 3,
+    "domains": [
+      {
+        "id": 31,
+        "name": "Physics and Astronomy",
+        "role": "principal",
+        "non_dominated_scenarios": 17,
+        "minimum_semantic_proxy_share": 0.6526917906421488,
+        "minimum_reference_share": 0.7514956048443587,
+        "pdf_url_share_known_descriptive": 0.5037309908378199,
+        "weighted_effective_fields_descriptive": 1.173388781765657
+      },
+      {
+        "id": 26,
+        "name": "Mathematics",
+        "role": "complementar",
+        "non_dominated_scenarios": 16,
+        "minimum_semantic_proxy_share": 0.5522633422194344,
+        "minimum_reference_share": 0.767361873399195,
+        "pdf_url_share_known_descriptive": 0.5087336244541485,
+        "weighted_effective_fields_descriptive": 1.1452872647781558
+      },
+      {
+        "id": 28,
+        "name": "Neuroscience",
+        "role": "complementar",
+        "non_dominated_scenarios": 14,
+        "minimum_semantic_proxy_share": 0.5478696567990616,
+        "minimum_reference_share": 0.6848441658363079,
+        "pdf_url_share_known_descriptive": 0.4226371951219512,
+        "weighted_effective_fields_descriptive": 1.2780213706241146
+      }
+    ],
+    "maximum_weighted_jaccard": 0.048445206198188116,
+    "minimum_frontier_scenarios": 14,
+    "bibliographic_volume": 2765925,
+    "estimated_pages": 27676,
+    "estimated_requests": 55352,
+    "quota_metered_usd": 2.7676,
+    "quota_days_full_allowance": 3,
+    "metadata_gb_conditional": 22.45
+  },
+  "characterization": "field-study-2013-2022-v2",
+  "selection_manifest_sha256": "86fd0484e22a5364078c41bf9e83e112fd965a030918d58c9244d1a29ea550f3",
+  "taxonomy_version": "3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62",
+  "period": [
+    2013,
+    2022
+  ],
+  "cuts": [
+    "2017_to_2018",
+    "2019_to_2020",
+    "2021_to_2022"
+  ],
+  "bibliographic_scope": {
+    "primary_topic_field_ids": [
+      26,
+      28,
+      31
+    ],
+    "types": [
+      "article"
+    ]
+  },
+  "semantic_scope": {
+    "en": [
+      "en"
+    ],
+    "min_abstract_tokens": 20,
+    "types": [
+      "article"
+    ]
+  },
+  "criteria_sha256": "1a2402657722a12426ed2990e64853c6206978a9ca6a71aa3c2b76837dcf69e4"
+}

@@ -56,8 +56,8 @@ def load_dotenv_if_present(path: str | Path = ".env") -> dict[str, str]:
 @dataclass(frozen=True)
 class OpenAlexConfig:
     base_url: str
-    mailto: str | None
-    api_key: str | None
+    mailto: str | None = field(repr=False)
+    api_key: str | None = field(repr=False)
     per_page: int
     max_retries: int
     backoff_initial_seconds: float
@@ -67,6 +67,7 @@ class OpenAlexConfig:
     cache_enabled: bool
     min_interval_seconds: float
     cache_max_age_days: float | None = None  # None -> cache never expires
+    budget_policy: dict[str, Any] = field(default_factory=dict, repr=False)
     refresh_cache: bool = False              # True -> bypass reads, refetch + overwrite
 
 
@@ -216,7 +217,7 @@ def load_config(
         base_url=str(oa.get("base_url", "https://api.openalex.org")).rstrip("/"),
         mailto=mailto,
         api_key=api_key,
-        per_page=int(oa.get("per_page", 200)),
+        per_page=int(oa.get("per_page", 100)),
         max_retries=int(oa.get("max_retries", 5)),
         backoff_initial_seconds=float(oa.get("backoff_initial_seconds", 1.0)),
         backoff_max_seconds=float(oa.get("backoff_max_seconds", 60.0)),
@@ -228,6 +229,7 @@ def load_config(
             float(oa["cache_max_age_days"]) if oa.get("cache_max_age_days") is not None else None
         ),
         refresh_cache=bool(oa.get("refresh_cache", False)),
+        budget_policy=dict(oa.get("budget") or {}),
     )
 
     p = data.get("paths", {})
@@ -315,7 +317,10 @@ def validate_config(cfg: Config) -> list[str]:
         p.append(f"openalex.per_page {oa.per_page} outside [1, 200]")
     if oa.max_retries < 1:
         p.append("openalex.max_retries must be >= 1")
-    if oa.min_interval_seconds < 0:
+    if (not 0 < oa.timeout_seconds < float("inf")
+            or not 0 <= oa.backoff_initial_seconds <= oa.backoff_max_seconds < float("inf")):
+        p.append("openalex timeout and backoff must be finite and ordered")
+    if not 0 <= oa.min_interval_seconds < float("inf"):
         p.append("openalex.min_interval_seconds must be >= 0")
     ch = cfg.characterization
     if ch.year_min > ch.year_max:

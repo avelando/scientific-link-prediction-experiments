@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "scientific-link-prediction-experiments"
 version = "0.1.0"
-description = "Explainable prediction of emerging scientific connections and bibliometric disruption estimation (preliminary experiments)."
+description = "Explainable prediction of emerging scientific connections and bibliometric disruption estimation."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -34,13 +34,25 @@ viz = ["seaborn>=0.13"]
 # only when running the YAKE-vs-KeyBERT comparison.
 nlp = ["keybert>=0.8", "sentence-transformers>=2.6"]
 graph = ["python-igraph>=0.11"]
+embed = ["gensim>=4.3"]
 dev = ["pytest>=8.0", "pytest-cov>=5.0", "respx>=0.21", "mypy>=1.8", "ruff>=0.3"]
 
 [project.scripts]
+slpe-preliminary-reconcile = "slpe.cli.preliminary_reconcile:main"
+slpe-collect-definitive = "slpe.cli.collect_definitive:main"
+slpe-collect-documents = "slpe.cli.collect_documents:main"
+slpe-domain-selection = "slpe.cli.domain_selection:main"
+slpe-preliminary-experiments = "slpe.cli.preliminary_experiments:main"
+slpe-preliminary-documents = "slpe.cli.preliminary_documents:main"
+slpe-preliminary-figures = "slpe.cli.preliminary_figures:main"
+slpe-preliminary-history = "slpe.cli.preliminary_history:main"
+slpe-field-study = "slpe.cli.field_study:main"
 slpe-characterize-fields = "slpe.cli.characterize_fields:main"
 slpe-report-fields = "slpe.cli.report_characterization:main"
 slpe-sample-quality = "slpe.cli.sample_quality:main"
 slpe-weighted-fields = "slpe.cli.weighted_fields:main"
+slpe-collect = "slpe.cli.collect:main"
+slpe-consolidate = "slpe.cli.consolidate:main"
 slpe-collect-pilot = "slpe.cli.collect_pilot:main"
 slpe-collect-pdfs-pilot = "slpe.cli.collect_pdfs_pilot:main"
 slpe-run-linkpred = "slpe.cli.run_linkpred:main"

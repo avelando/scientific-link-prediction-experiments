@@ -81,7 +81,12 @@ See also [`audit_response_matrix.md`](audit_response_matrix.md) for the Stage-1 
 | Candidate pairs + emergence labels (temporal) | done+tested | `pairs/candidates.py`, `tests/test_pipeline.py` |
 | Methods: CN, Jaccard, Adamic–Adar, RA, PA + random/popularity baselines | done+tested | `linkpred/methods.py`, `tests/test_pipeline.py` |
 | Metrics: AUPRC, Precision@K, Recall@K, stratified | done+tested | `eval/metrics.py`, `tests/test_pipeline.py` |
-| Real run: CS, 3 cuts, 3 seeds | done | `cli/run_linkpred.py`, `docs/preliminary_results_linkpred.md` |
+| Real run: CS, 3 cuts, 3 seeds | done | `results/linkpred_results_field17.csv` |
+| **Component-aware exact distance** (d2/d3/d4/d5+/disc/absent; no cutoff bug) | done+tested | `pairs/candidates.py`, `tests/test_pipeline.py` |
+| **Logistic regression** (structural feats, chronological train, no leakage) | done+tested | `linkpred/features.py`, `linkpred/supervised.py`, `tests/test_supervised.py` |
+| **node2vec** (gensim biased walks + skip-gram, seeds, coverage) | done+tested | `linkpred/embeddings.py`, `tests/test_supervised.py` |
+| Real run: CS + Physics, 9 methods, H2 distance gradient, H3 cross-area | done | `results/linkpred_results_field17.csv`, `results/linkpred_results_field31.csv` |
+| KeyBERT comparison, full-text vs abstract, Medicine, corpus-size sensitivity, disruption diagnosis | planned | next increments |
 | **Precision@K/Recall@K unbiased under ties** (expected value, order-independent) | done+tested | `eval/metrics.py`, `tests/test_pipeline.py` |
 | **Exhaustive candidate universe** (real prevalence, no sampling artifact) | done+tested | `pairs/candidates.py::enumerate_candidate_pairs`, `tests/test_pipeline.py` |
 | **Conservative concept normalization** (preserves physics/analysis/series) | done+tested | `concepts/extract.py`, `tests/test_pipeline.py` |

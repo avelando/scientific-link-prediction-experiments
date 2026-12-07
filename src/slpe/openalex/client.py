@@ -19,7 +19,9 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import random
 import time
+from contextlib import nullcontext
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -45,6 +47,14 @@ class OpenAlexError(RuntimeError):
     """Raised when a request ultimately fails (after retries) or returns bad data."""
 
 
+class OpenAlexTemporaryError(OpenAlexError):
+    """Recoverable request failure after bounded retries."""
+
+
+class OpenAlexDailyBudgetError(OpenAlexTemporaryError):
+    """The provider exhausted the daily budget."""
+
+
 @dataclass
 class RequestStats:
     """Mutable counters for a collection run; serialized into run manifests."""
@@ -54,6 +64,8 @@ class RequestStats:
     n_retries: int = 0
     n_network_errors: int = 0    # transport failures before any HTTP response
     bytes_downloaded: int = 0
+    reported_credits_used: int = 0
+    estimated_reserved_usd: str = "0"
     seconds_waiting: float = 0.0  # time spent sleeping (throttle + backoff)
 
     def as_dict(self) -> dict[str, Any]:
@@ -63,6 +75,8 @@ class RequestStats:
             "n_retries": self.n_retries,
             "n_network_errors": self.n_network_errors,
             "bytes_downloaded": self.bytes_downloaded,
+            "estimated_reserved_usd": self.estimated_reserved_usd,
+            "reported_credits_used": self.reported_credits_used,
             "seconds_waiting": round(self.seconds_waiting, 3),
             # NOTE: n_cache_hits reflects reuse in THIS run; a warm-cache rerun with
             # n_requests==0 does not mean the original collection was free.
@@ -81,14 +95,28 @@ class OpenAlexClient:
     _client: httpx.Client | None = field(default=None, repr=False)
     _last_request_ts: float = field(default=0.0, repr=False)
 
+    budget: Any = field(default=None, repr=False)
+    on_reservation: Callable | None = field(default=None, repr=False)
+    before_request: Callable[[str], None] | None = field(default=None, repr=False)
+    last_budget_snapshot: dict | None = field(default=None, repr=False)
+
     # --- construction ------------------------------------------------------
     @classmethod
     def from_config(cls, config: OpenAlexConfig) -> OpenAlexClient:
+        from slpe.openalex.budget import OFFICIAL_API, SharedBudget
+        from slpe.openalex.budget import Budget
+
+        if config.base_url != OFFICIAL_API:
+            raise OpenAlexError("OpenAlex requires its official HTTPS API")
+        policy = Budget(**config.budget_policy)
         if config.cache_enabled:
             config.cache_dir.mkdir(parents=True, exist_ok=True)
-        headers = {"User-Agent": _user_agent(config), "Accept": "application/json"}
-        client = httpx.Client(timeout=config.timeout_seconds, headers=headers)
-        return cls(config=config, _client=client)
+        headers = {"User-Agent": "scientific-link-prediction-experiments/0.1",
+                   "Accept": "application/json"}
+        if config.api_key:
+            headers["Authorization"] = f"Bearer {config.api_key}"
+        client = httpx.Client(timeout=config.timeout_seconds, headers=headers, follow_redirects=False)
+        return cls(config=config, _client=client, budget=SharedBudget(policy))
 
     def close(self) -> None:
         if self._client is not None:
@@ -104,10 +132,10 @@ class OpenAlexClient:
     # --- low-level GET -----------------------------------------------------
     def _auth_params(self, params: dict[str, Any]) -> dict[str, Any]:
         out = dict(params)
-        if self.config.mailto:
+        if self.config.mailto and self.budget is None:
             out.setdefault("mailto", self.config.mailto)
-        if self.config.api_key:
-            out.setdefault("api_key", self.config.api_key)
+        if self.config.api_key and self.budget is None:
+            out["api_key"] = self.config.api_key
         return out
 
     def _canonical_url(self, url: str, params: dict[str, Any]) -> str:
@@ -180,9 +208,19 @@ class OpenAlexClient:
         if self._client is None:
             raise OpenAlexError("client is closed")
         params = dict(params or {})
+        if self.budget is not None:
+            from slpe.openalex.budget import operation
+
+            if "api_key" in params or "mailto" in params:
+                raise OpenAlexError("OpenAlex credentials must be configured through the environment")
+            operation(path.strip("/"), params)
         url = f"{self.config.base_url}/{path.lstrip('/')}"
 
-        cache_path = self._cache_path(url, params) if self.config.cache_enabled else None
+        endpoint = path.strip("/")
+        cache_path = (
+            self._cache_path(url, params)
+            if self.config.cache_enabled and endpoint != "rate-limit" else None
+        )
         if cache_path is not None and cache_path.exists() and not self.config.refresh_cache:
             body = self._read_cache(cache_path)
             if body is not None:
@@ -190,54 +228,110 @@ class OpenAlexClient:
                 return body
 
         full_params = self._auth_params(params)
-        payload, response_date = self._get_with_retries(url, full_params)
+        payload, response_date = self._get_with_retries(url, full_params, endpoint)
 
         if cache_path is not None:
             self._write_cache(cache_path, payload, self._canonical_url(url, params), response_date)
+        if endpoint == "rate-limit":
+            # The provider may echo the credential in the envelope.
+            return {"rate_limit": payload.get("rate_limit")}
         return payload
 
-    def _get_with_retries(self, url: str, params: dict[str, Any]) -> tuple[dict[str, Any], str | None]:
+    def budget_snapshot(self):
+        from slpe.openalex.budget import BudgetStop
+
+        data = self.get("rate-limit").get("rate_limit")
+        if not isinstance(data, dict):
+            raise BudgetStop("Missing live OpenAlex budget")
+        # Only account and pricing fields are ever exposed by the budget command.
+        data = {key: data[key] for key in (
+            "daily_budget_usd", "daily_used_usd", "daily_remaining_usd", "prepaid_balance_usd",
+            "resets_at", "resets_in_seconds", "endpoint_costs_usd",
+        ) if key in data}
+        if not isinstance(data.get("endpoint_costs_usd"), dict):
+            raise BudgetStop("Missing live OpenAlex endpoint prices")
+        from slpe.openalex.budget import money
+
+        data["endpoint_costs_usd"] = {
+            key: str(money(data["endpoint_costs_usd"][key]))
+            for key in ("singleton", "list", "search") if key in data["endpoint_costs_usd"]
+        }
+        for key in ("daily_budget_usd", "daily_used_usd", "daily_remaining_usd",
+                    "prepaid_balance_usd"):
+            if key in data:
+                data[key] = str(money(data[key]))
+        data.pop("resets_at", None)
+        if type(data.get("resets_in_seconds")) is not int:
+            data.pop("resets_in_seconds", None)
+        self.last_budget_snapshot = data.copy()
+        return data
+
+    def _get_with_retries(
+        self, url: str, params: dict[str, Any], endpoint: str
+    ) -> tuple[dict[str, Any], str | None]:
         assert self._client is not None
         backoff = self.config.backoff_initial_seconds
         last_exc: Exception | None = None
 
         for attempt in range(1, self.config.max_retries + 1):
-            self._throttle()
+            if self.before_request is not None:
+                self.before_request(endpoint)
+            delay = random.uniform(backoff / 2, backoff)
             try:
-                self._last_request_ts = time.monotonic()
-                resp = self._client.get(url, params=params)
+                authorization = (self.budget.authorize(self, endpoint, params)
+                                 if self.budget is not None else nullcontext())
+                with authorization:
+                    self._throttle()
+                    self.stats.n_requests += 1
+                    self._last_request_ts = time.monotonic()
+                    if self.budget is not None:
+                        self.stats.estimated_reserved_usd = str(self.budget.reserved)
+                    resp = self._client.get(url, params=params)
             except httpx.RequestError as exc:  # network/DNS/timeout
-                last_exc = exc
+                last_exc = OpenAlexError(type(exc).__name__)
                 self.stats.n_network_errors += 1
-                logger.warning("request error (attempt %d/%d): %s", attempt, self.config.max_retries, exc)
+                logger.warning("request error (attempt %d/%d): %s",
+                               attempt, self.config.max_retries, type(exc).__name__)
             else:
-                self.stats.n_requests += 1
+                credits = resp.headers.get("X-RateLimit-Credits-Used", "")
+                if credits.isdigit():
+                    self.stats.reported_credits_used += int(credits)
                 self.stats.bytes_downloaded += len(resp.content)
                 if resp.status_code == 200:
                     try:
-                        return resp.json(), resp.headers.get("Date")
-                    except json.JSONDecodeError as exc:
-                        raise OpenAlexError(f"non-JSON 200 response from {url}") from exc
+                        payload = resp.json()
+                        if not isinstance(payload, dict):
+                            raise OpenAlexError(f"Invalid object returned by {endpoint}")
+                        return payload, resp.headers.get("Date")
+                    except ValueError:
+                        raise OpenAlexError(f"Non-JSON response from {endpoint}") from None
+                if resp.status_code == 429:
+                    try:
+                        reason = resp.json()
+                    except ValueError:
+                        reason = None
+                    if isinstance(reason, dict) and reason.get("reason") == "daily_budget":
+                        raise OpenAlexDailyBudgetError("OpenAlex daily budget is exhausted")
                 if resp.status_code not in _RETRYABLE_STATUS:
                     raise OpenAlexError(
-                        f"HTTP {resp.status_code} for {url}: {resp.text[:300]}"
+                        f"HTTP {resp.status_code} for {endpoint}"
                     )
                 last_exc = OpenAlexError(f"HTTP {resp.status_code}")
                 retry_after = _parse_retry_after(resp.headers.get("Retry-After"))
                 if retry_after is not None:
-                    backoff = max(backoff, retry_after)
+                    delay = max(delay, retry_after)
                 logger.warning(
                     "retryable HTTP %s (attempt %d/%d), sleeping %.1fs",
-                    resp.status_code, attempt, self.config.max_retries, backoff,
+                    resp.status_code, attempt, self.config.max_retries, delay,
                 )
 
             if attempt < self.config.max_retries:
                 self.stats.n_retries += 1
-                time.sleep(backoff)
-                self.stats.seconds_waiting += backoff
+                time.sleep(delay)
+                self.stats.seconds_waiting += delay
                 backoff = min(backoff * 2, self.config.backoff_max_seconds)
 
-        raise OpenAlexError(f"exhausted {self.config.max_retries} retries for {url}") from last_exc
+        raise OpenAlexTemporaryError(f"exhausted {self.config.max_retries} retries for {endpoint}") from last_exc
 
     # --- high-level helpers ------------------------------------------------
     def count(self, path: str, filters: str | None = None, **extra: Any) -> int:
@@ -257,7 +351,7 @@ class OpenAlexClient:
         Warns if the number of buckets equals the page cap, which may indicate the
         aggregation was truncated and some groups are missing.
         """
-        per_page = int(extra.pop("per_page", 200))
+        per_page = int(extra.pop("per_page", 100))
         params: dict[str, Any] = {"group_by": group_by, "per-page": per_page}
         if filters:
             params["filter"] = filters
@@ -277,7 +371,7 @@ class OpenAlexClient:
 
     def list_all(self, path: str, filters: str | None = None, **extra: Any) -> list[dict[str, Any]]:
         """Fetch every row of a *small* list endpoint in one page (e.g. the 26 fields)."""
-        params: dict[str, Any] = {"per-page": extra.pop("per_page", 200)}
+        params: dict[str, Any] = {"per-page": extra.pop("per_page", 100)}
         if filters:
             params["filter"] = filters
         params.update(extra)

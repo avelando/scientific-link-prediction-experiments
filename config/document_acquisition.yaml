@@ -1,0 +1,33 @@
+documents:
+  bibliography_config: acquisition-definitive.yaml
+  source_policy: document_sources.yaml
+  database: ../results/definitive-documents-2013-2022/documents.sqlite
+  pdf_root: ../data/definitive-documents/pdfs
+  text_root: ../data/definitive-documents/text
+  temporary: ../data/definitive-documents/tmp
+  output: ../results/definitive-documents-2013-2022
+  user_agent: scientific-link-prediction-experiments/0.1
+  min_free_gb: 5
+  max_storage_gb: null
+  max_temporary_mb: 512
+  max_file_mb: 256
+  max_queue: 1000
+  inventory_batch_size: 100
+  max_attempts: 3
+  report_seconds: 30
+  min_text_chars: 500
+  max_pages: 400
+  max_text_chars: 5000000
+  title_similarity: 0.86
+  # Sequential globally and at each source.
+  global_interval_seconds: 1
+  version_order: [publishedVersion, acceptedVersion, submittedVersion, unknown]
+  prefer_structured: true
+  retention: keep
+  ocr: false
+  ocr_languages: [eng]
+  license_policy: {noncommercial_research: true, private_adaptation: true}
+  supplemental_cap: 0
+  mode: exhaustive
+  # target_mode example: target: {scope: field_year, count: 100, requires_text: true}
+

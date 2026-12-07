@@ -1,0 +1,613 @@
+{
+  "status": "planned_only",
+  "approval_state": "pending_confirmation",
+  "scope": {
+    "selection_approval_sha256": "7e2b350d03b53bfa7275a6b929cb61bfa6d528d46eab836ad96391e39ab64689",
+    "selection_manifest_sha256": "86fd0484e22a5364078c41bf9e83e112fd965a030918d58c9244d1a29ea550f3",
+    "characterization": "field-study-2013-2022-v2",
+    "characterization_manifest_sha256": "b3b3730d0b9d1cdceb9b6802341429f8893f9ac4127cc723d67a0375b4a88818",
+    "taxonomy_version": "3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62",
+    "criteria_sha256": "1a2402657722a12426ed2990e64853c6206978a9ca6a71aa3c2b76837dcf69e4",
+    "domains": [
+      {
+        "id": 31,
+        "name": "Physics and Astronomy",
+        "role": "principal",
+        "non_dominated_scenarios": 17,
+        "minimum_semantic_proxy_share": 0.6526917906421488,
+        "minimum_reference_share": 0.7514956048443587,
+        "pdf_url_share_known_descriptive": 0.5037309908378199,
+        "weighted_effective_fields_descriptive": 1.173388781765657
+      },
+      {
+        "id": 26,
+        "name": "Mathematics",
+        "role": "complementar",
+        "non_dominated_scenarios": 16,
+        "minimum_semantic_proxy_share": 0.5522633422194344,
+        "minimum_reference_share": 0.767361873399195,
+        "pdf_url_share_known_descriptive": 0.5087336244541485,
+        "weighted_effective_fields_descriptive": 1.1452872647781558
+      },
+      {
+        "id": 28,
+        "name": "Neuroscience",
+        "role": "complementar",
+        "non_dominated_scenarios": 14,
+        "minimum_semantic_proxy_share": 0.5478696567990616,
+        "minimum_reference_share": 0.6848441658363079,
+        "pdf_url_share_known_descriptive": 0.4226371951219512,
+        "weighted_effective_fields_descriptive": 1.2780213706241146
+      }
+    ],
+    "period": [
+      2013,
+      2022
+    ],
+    "cuts": [
+      "2017_to_2018",
+      "2019_to_2020",
+      "2021_to_2022"
+    ],
+    "temporal": {
+      "history_window_years": 5,
+      "emergence_horizon_years": 1,
+      "disruption_horizon_years": 3,
+      "cuts": [
+        {
+          "name": "2017_to_2018",
+          "history_start": 2013,
+          "cut": 2017,
+          "emergence_year": 2018
+        },
+        {
+          "name": "2019_to_2020",
+          "history_start": 2015,
+          "cut": 2019,
+          "emergence_year": 2020
+        },
+        {
+          "name": "2021_to_2022",
+          "history_start": 2017,
+          "cut": 2021,
+          "emergence_year": 2022
+        }
+      ],
+      "full_history_start": 2013
+    },
+    "bibliographic_scope": {
+      "primary_topic_field_ids": [
+        26,
+        28,
+        31
+      ],
+      "types": [
+        "article"
+      ]
+    },
+    "semantic_scope": {
+      "languages": [
+        "en"
+      ],
+      "min_abstract_tokens": 20
+    },
+    "legacy_reference": "Referência real da aprovação",
+    "legacy_reference_is_illustrative": true
+  },
+  "effective_plan": {
+    "fields": [
+      31,
+      26,
+      28
+    ],
+    "year_min": 2013,
+    "year_max": 2022,
+    "mode": "exhaustive",
+    "types": [
+      "article"
+    ],
+    "languages": [],
+    "require_abstract": false,
+    "require_references": false,
+    "min_abstract_tokens": 20,
+    "semantic_languages": [
+      "en"
+    ],
+    "per_page": 100,
+    "target": null,
+    "target_per_field": null,
+    "target_per_year": null,
+    "target_per_field_year": null,
+    "semantic_target": null,
+    "semantic_target_per_field": null,
+    "semantic_target_per_year": null,
+    "semantic_target_per_field_year": null,
+    "include_characterization_metadata": false,
+    "definitive_metadata": true,
+    "include_authorships": false
+  },
+  "date_created_utc": "2026-11-28T14:26:06.704811+00:00",
+  "extensions": [],
+  "observed_account_quote": null,
+  "quote": {
+    "source": "dated_characterization_quote",
+    "reference_quote_utc": "2026-11-28T10:14:15.4510067Z",
+    "official_docs_checked": "2026-11-28",
+    "published_tariff_usd": "0.0001",
+    "published_free_daily_usd": "1",
+    "listing_usd": "0.0001",
+    "daily_allowance_usd": "1",
+    "available_usd_at_quote": "0.9883",
+    "free_only": true
+  },
+  "strata": [
+    {
+      "field": 31,
+      "year": 2013,
+      "historical_population": 135155,
+      "listing_pages_base": 1352,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2013,from_publication_date:2013-01-01,to_publication_date:2013-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2014,
+      "historical_population": 133776,
+      "listing_pages_base": 1338,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2014,from_publication_date:2014-01-01,to_publication_date:2014-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2015,
+      "historical_population": 134969,
+      "listing_pages_base": 1350,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2015,from_publication_date:2015-01-01,to_publication_date:2015-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2016,
+      "historical_population": 137330,
+      "listing_pages_base": 1374,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2016,from_publication_date:2016-01-01,to_publication_date:2016-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2017,
+      "historical_population": 129736,
+      "listing_pages_base": 1298,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2017,from_publication_date:2017-01-01,to_publication_date:2017-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2018,
+      "historical_population": 131414,
+      "listing_pages_base": 1315,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2018,from_publication_date:2018-01-01,to_publication_date:2018-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2019,
+      "historical_population": 133138,
+      "listing_pages_base": 1332,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2019,from_publication_date:2019-01-01,to_publication_date:2019-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2020,
+      "historical_population": 133361,
+      "listing_pages_base": 1334,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2020,from_publication_date:2020-01-01,to_publication_date:2020-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2021,
+      "historical_population": 130021,
+      "listing_pages_base": 1301,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2021,from_publication_date:2021-01-01,to_publication_date:2021-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 31,
+      "year": 2022,
+      "historical_population": 126825,
+      "listing_pages_base": 1269,
+      "retrieved_from": "2026-11-28T11:26:23.827466+00:00",
+      "retrieved_through": "2026-11-28T11:26:25.076876+00:00",
+      "filter": "primary_topic.field.id:31,publication_year:2022,from_publication_date:2022-01-01,to_publication_date:2022-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2013,
+      "historical_population": 75120,
+      "listing_pages_base": 752,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2013,from_publication_date:2013-01-01,to_publication_date:2013-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2014,
+      "historical_population": 77077,
+      "listing_pages_base": 771,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2014,from_publication_date:2014-01-01,to_publication_date:2014-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2015,
+      "historical_population": 76878,
+      "listing_pages_base": 769,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2015,from_publication_date:2015-01-01,to_publication_date:2015-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2016,
+      "historical_population": 77756,
+      "listing_pages_base": 778,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2016,from_publication_date:2016-01-01,to_publication_date:2016-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2017,
+      "historical_population": 75789,
+      "listing_pages_base": 758,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2017,from_publication_date:2017-01-01,to_publication_date:2017-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2018,
+      "historical_population": 77224,
+      "listing_pages_base": 773,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2018,from_publication_date:2018-01-01,to_publication_date:2018-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2019,
+      "historical_population": 79518,
+      "listing_pages_base": 796,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2019,from_publication_date:2019-01-01,to_publication_date:2019-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2020,
+      "historical_population": 95210,
+      "listing_pages_base": 953,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2020,from_publication_date:2020-01-01,to_publication_date:2020-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2021,
+      "historical_population": 94650,
+      "listing_pages_base": 947,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2021,from_publication_date:2021-01-01,to_publication_date:2021-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 26,
+      "year": 2022,
+      "historical_population": 85935,
+      "listing_pages_base": 860,
+      "retrieved_from": "2026-11-28T11:26:18.256088+00:00",
+      "retrieved_through": "2026-11-28T11:26:18.785830+00:00",
+      "filter": "primary_topic.field.id:26,publication_year:2022,from_publication_date:2022-01-01,to_publication_date:2022-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2013,
+      "historical_population": 63735,
+      "listing_pages_base": 638,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2013,from_publication_date:2013-01-01,to_publication_date:2013-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2014,
+      "historical_population": 63327,
+      "listing_pages_base": 634,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2014,from_publication_date:2014-01-01,to_publication_date:2014-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2015,
+      "historical_population": 63792,
+      "listing_pages_base": 638,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2015,from_publication_date:2015-01-01,to_publication_date:2015-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2016,
+      "historical_population": 63188,
+      "listing_pages_base": 632,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2016,from_publication_date:2016-01-01,to_publication_date:2016-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2017,
+      "historical_population": 63090,
+      "listing_pages_base": 631,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2017,from_publication_date:2017-01-01,to_publication_date:2017-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2018,
+      "historical_population": 61713,
+      "listing_pages_base": 618,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2018,from_publication_date:2018-01-01,to_publication_date:2018-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2019,
+      "historical_population": 62847,
+      "listing_pages_base": 629,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2019,from_publication_date:2019-01-01,to_publication_date:2019-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2020,
+      "historical_population": 63109,
+      "listing_pages_base": 632,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2020,from_publication_date:2020-01-01,to_publication_date:2020-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2021,
+      "historical_population": 62018,
+      "listing_pages_base": 621,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2021,from_publication_date:2021-01-01,to_publication_date:2021-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    },
+    {
+      "field": 28,
+      "year": 2022,
+      "historical_population": 58224,
+      "listing_pages_base": 583,
+      "retrieved_from": "2026-11-28T11:26:20.541533+00:00",
+      "retrieved_through": "2026-11-28T11:26:21.122213+00:00",
+      "filter": "primary_topic.field.id:28,publication_year:2022,from_publication_date:2022-01-01,to_publication_date:2022-12-31,type:article",
+      "reference_source": "OpenAlex aggregate, Task 2",
+      "state": "planning_reference"
+    }
+  ],
+  "reference_strata_known": 30,
+  "reference_strata_total": 30,
+  "historical_population_known_sum": 2765925,
+  "request_scenarios_known_strata": {
+    "listings_base": 27676,
+    "budget_checks_base": 27676,
+    "initial_live_quote": 1,
+    "total_base_including_live_quote": 55353,
+    "with_one_terminal_probe_per_stratum": 55413,
+    "with_terminal_probes_and_attempt_ceiling": 831185,
+    "listing_quota_base_usd": "2.7676",
+    "listing_quota_with_terminal_probes_usd": "2.7706",
+    "listing_quota_retry_ceiling_usd": "13.8530",
+    "days_base_full_allowance": 3,
+    "paid_disbursement_under_guard_usd": 0,
+    "supplemental_metadata_requests": 0
+  },
+  "conditional_storage": {
+    "sample_database_bytes": 2216235008,
+    "sample_records": 273042,
+    "sample_bytes_per_record": 8116.828209579478,
+    "base_gb": 22.45053806558112,
+    "expanded_metadata_1_25x_gb": 28.0631725819764,
+    "expanded_metadata_1_5x_gb": 33.67580709837168,
+    "suggested_free_gb_including_reserve": 38.67580709837168
+  },
+  "disk": {
+    "filesystem_checked": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results",
+    "free_bytes": 108066476032,
+    "minimum_reserve_bytes": 5000000000,
+    "reserve_available": true
+  },
+  "domains": [
+    {
+      "field": 31,
+      "name": "Physics and Astronomy",
+      "historical_population": 1325725,
+      "projected_from_characterization": [
+        {
+          "scenario": "conservador",
+          "semantic_conditional": "724135.7434266732",
+          "potential_urls_conditional": "532963.4418360225",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "intermediario",
+          "semantic_conditional": "905169.6792833415",
+          "potential_urls_conditional": "666204.3022950281",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "favoravel",
+          "semantic_conditional": "1086203.6151400097",
+          "potential_urls_conditional": "799445.1627540338",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        }
+      ],
+      "semantic_planning_goal": 100000,
+      "reference_strata_known": 10
+    },
+    {
+      "field": 26,
+      "name": "Mathematics",
+      "historical_population": 815157,
+      "projected_from_characterization": [
+        {
+          "scenario": "conservador",
+          "semantic_conditional": "387622.90278930485",
+          "potential_urls_conditional": "334495.76651798",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "intermediario",
+          "semantic_conditional": "484528.6284866311",
+          "potential_urls_conditional": "418119.70814747503",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "favoravel",
+          "semantic_conditional": "581434.3541839572",
+          "potential_urls_conditional": "501743.64977697004",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        }
+      ],
+      "semantic_planning_goal": 100000,
+      "reference_strata_known": 10
+    },
+    {
+      "field": 28,
+      "name": "Neuroscience",
+      "historical_population": 625043,
+      "projected_from_characterization": [
+        {
+          "scenario": "conservador",
+          "semantic_conditional": "292298.54177819594",
+          "potential_urls_conditional": "210248.6586911036",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "intermediario",
+          "semantic_conditional": "365373.17722274485",
+          "potential_urls_conditional": "262810.82336387946",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        },
+        {
+          "scenario": "favoravel",
+          "semantic_conditional": "438447.8126672938",
+          "potential_urls_conditional": "315372.98803665536",
+          "source": "aggregate_volume_and_remote_descriptive_scenarios"
+        }
+      ],
+      "semantic_planning_goal": 100000,
+      "reference_strata_known": 10
+    }
+  ],
+  "limitations": [
+    "Historical counts are references, not limits or current provider totals.",
+    "Recorded metadata size excludes future PDF, network and concept-processing storage.",
+    "Existing sampled IDs still require the exhaustive listings; no page savings are assumed.",
+    "The rate-limit check and listing are each counted; terminal probe cost depends on cursor behavior."
+  ],
+  "sample_reuse_assessment": {
+    "totals": {
+      "compatible": 31617
+    },
+    "by_field": {
+      "31": {
+        "compatible": 10587
+      },
+      "26": {
+        "compatible": 10534
+      },
+      "28": {
+        "compatible": 10496
+      }
+    },
+    "observed_in_exhaustive_scan": null
+  }
+}

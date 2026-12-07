@@ -1,0 +1,103 @@
+# Rates below are project ceilings unless explicitly marked official.
+sources:
+  europe_pmc:
+    hosts: [www.ebi.ac.uk]
+    decision: allowed
+    mechanism: europe_pmc_jats
+    policy_url: https://www.ebi.ac.uk/training/online/courses/europepmc-quick-tour/what-is-europe-pmc/
+    checked: '2026-11-30'
+    minimum_interval_seconds: 2
+    rights: Restrict retrieval to the public OA fullTextXML endpoint. Require embedded item licence before retention.
+  pmc:
+    hosts: [pmc.ncbi.nlm.nih.gov]
+    decision: allowed
+    mechanism: pmc_oai_jats
+    policy_url: https://pmc.ncbi.nlm.nih.gov/tools/oai/
+    checked: '2026-11-28'
+    minimum_interval_seconds: 1
+    official_max_requests_per_second: 3
+    rights: Article-specific reuse license must be independently recognized in JATS.
+  zenodo:
+    hosts: [zenodo.org, www.zenodo.org]
+    decision: allowed
+    mechanism: zenodo_file
+    policy_url: https://developers.zenodo.org/
+    checked: '2026-11-28'
+    minimum_interval_seconds: 3
+    official_guest_limits: 60/minute and 2000/hour, potentially lower per endpoint
+    rights: Public PDF files named by OpenAlex with a supported CC license.
+  arxiv:
+    hosts: [arxiv.org, www.arxiv.org, export.arxiv.org]
+    decision: blocked
+    mechanism: no_free_approved_bulk_pdf_route
+    policy_url: https://info.arxiv.org/help/bulk_data.html
+    checked: '2026-11-28'
+    rights: Official bulk PDFs are requester-pays. Abstract metadata access is not a bulk PDF authorization.
+  arxiv_oai:
+    hosts: [oaipmh.arxiv.org]
+    decision: allowed
+    mechanism: arxiv_oai_index
+    policy_url: https://info.arxiv.org/help/oa/index.html
+    checked: '2026-11-28'
+    minimum_interval_seconds: 3
+    rights: Official OAI GetRecord for known arXiv IDs only.
+  arxiv_gcs:
+    hosts: [storage.googleapis.com]
+    decision: allowed
+    mechanism: arxiv_gcs_pdf
+    policy_url: https://www.kaggle.com/Cornell-University/arxiv?select=arxiv-metadata-oai-snapshot.json
+    checked: '2026-11-28'
+    minimum_interval_seconds: 2
+    rights: Anonymous access only to the record-specific versioned object with confirmed licence.
+  pmc_cloud:
+    hosts: [pmc-oa-opendata.s3.amazonaws.com]
+    decision: allowed
+    mechanism: pmc_cloud
+    policy_url: https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/
+    checked: '2026-11-28'
+    minimum_interval_seconds: 1
+    rights: Sponsored anonymous access. Per-version JSON licence, verified representation checksum.
+  iop:
+    hosts: [iopscience.iop.org]
+    decision: blocked
+    mechanism: direct_mining_restricted
+    policy_url: https://ioppublishing.org/legal/textanddataminingpolicy/
+    checked: '2026-11-28'
+    rights: Systematic downloads blocked, contact and possible fees for agreed supply.
+  plos:
+    hosts: [journals.plos.org]
+    decision: pending
+    mechanism: bulk_archive_preferred
+    policy_url: https://api.plos.org/text-and-data-mining.html
+    checked: '2026-11-28'
+    rights: Official corpus ZIP is available. Individual file routes discouraged for bulk; PMC can cover overlapping IDs.
+  frontiers:
+    hosts: [www.frontiersin.org, frontiersin.org, public-pages-files-2025.frontiersin.org, public-pages-files-2024.frontiersin.org]
+    decision: allowed
+    mechanism: frontiers_pdf
+    policy_url: https://www.frontiersin.org/legal/terms-and-conditions
+    checked: '2026-11-28'
+    minimum_interval_seconds: 3
+    rights: Terms section 14 permits public-content mining and discusses bulk downloads subject to the item licence and performance limits.
+  osti:
+    hosts: [osti.gov, www.osti.gov]
+    decision: pending
+    mechanism: repository_review
+    policy_url: https://www.osti.gov/faqs
+    checked: '2026-11-28'
+    rights: The bulk API is documented for metadata; full-text route and per-item rights require review.
+  hal:
+    hosts: [hal.science, hal.archives-ouvertes.fr]
+    decision: pending
+    mechanism: repository_review
+    policy_url: https://api.archives-ouvertes.fr/docs/
+    checked: '2026-11-28'
+    rights: Metadata API documentation alone does not establish bulk rights for deposited PDFs.
+  openalex_content:
+    hosts: [content.openalex.org, openalex.org, api.openalex.org]
+    decision: blocked
+    mechanism: no_metered_content
+    policy_url: https://help.openalex.org/access/example-costs/
+    checked: '2026-11-28'
+    rights: Full-text content endpoints are metered.
+

@@ -1,0 +1,21 @@
+# Paths relative to this file. The frozen selection supplies all scientific filters.
+definitive:
+  selection: ../results/field-selection-2013-2022-v1
+  characterization: ../results/field-study-2013-2022-v2
+  selection_config: domain_selection.yaml
+  approval_evidence: ../results/definitive-bibliography-2013-2022/approval-evidence.json
+  output: ../results/definitive-bibliography-2013-2022
+  per_page: 100
+  semantic_planning_goal_per_field: 100000
+  report_interval_seconds: 30
+  min_free_gb: 5
+  storage_buffer_factor: 1.5
+  include_authorships: false
+  budget:
+    free_only: true
+    free_tier_usd: "1"
+openalex:
+  min_interval_seconds: 0.11
+  max_retries: 5
+  cache_enabled: false
+

@@ -1,0 +1,14 @@
+# Example only. Select fields and periods before real collection.
+acquisition:
+  mode: target
+  fields: [17]
+  year_min: 2013
+  year_max: 2022
+  types: [article]
+  database: ../data/raw/bibliography-semantic.sqlite
+  min_abstract_tokens: 20
+  semantic_languages: [en]
+  targets:
+    semantic: 100000
+  budget:
+    free_only: true

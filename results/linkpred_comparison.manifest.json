@@ -1,6 +1,6 @@
 {
   "run_name": "linkpred_comparison",
-  "run_utc": "2026-11-22T05:50:18.656810+00:00",
+  "run_utc": "2026-11-22T06:36:37.584414+00:00",
   "temporal_mode": "retrospective_snapshot",
   "params": {
     "field_id": 17,
@@ -48,6 +48,13 @@
       },
       {
         "cut": "2017_to_2018",
+        "method": "node2vec",
+        "mean": 0.0032633333,
+        "std": 6.1101e-05,
+        "count": 3
+      },
+      {
+        "cut": "2017_to_2018",
         "method": "jaccard",
         "mean": 0.00324,
         "std": null,
@@ -64,6 +71,13 @@
         "cut": "2019_to_2020",
         "method": "preferential_attachment",
         "mean": 0.00632,
+        "std": null,
+        "count": 1
+      },
+      {
+        "cut": "2019_to_2020",
+        "method": "logistic_regression",
+        "mean": 0.00575,
         "std": null,
         "count": 1
       },
@@ -97,6 +111,13 @@
       },
       {
         "cut": "2019_to_2020",
+        "method": "node2vec",
+        "mean": 0.00236,
+        "std": 7.2111e-05,
+        "count": 3
+      },
+      {
+        "cut": "2019_to_2020",
         "method": "jaccard",
         "mean": 0.00226,
         "std": null,
@@ -125,6 +146,13 @@
       },
       {
         "cut": "2021_to_2022",
+        "method": "logistic_regression",
+        "mean": 0.00864,
+        "std": null,
+        "count": 1
+      },
+      {
+        "cut": "2021_to_2022",
         "method": "adamic_adar",
         "mean": 0.0036,
         "std": null,
@@ -143,6 +171,13 @@
         "mean": 0.0029,
         "std": null,
         "count": 1
+      },
+      {
+        "cut": "2021_to_2022",
+        "method": "node2vec",
+        "mean": 0.0028933333,
+        "std": 0.0001429452,
+        "count": 3
       },
       {
         "cut": "2021_to_2022",
@@ -180,10 +215,10 @@
     "python-dotenv": "1.2.4",
     "scientific-link-prediction-experiments": "0.1.0"
   },
-  "git_commit": "f021a90bfa5654bb31516db58c8d135e1735a526",
+  "git_commit": "4aa06693e5518301ca8aef817f1cb0b83823b114",
   "config_sha256": null,
   "artifact_hashes": {
-    "linkpred_results.csv": "28d72ae256cba8ac6f5f59786e779c336a818fd4a94d87718b5ad8306f0aec29"
+    "linkpred_results.csv": "e76d911e9f3cc5d0bd853f58c2037d28188ab5fcacac843fe65a6a9c1bae4f29"
   },
   "errors": []
 }

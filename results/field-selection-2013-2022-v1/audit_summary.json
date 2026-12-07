@@ -1,0 +1,54 @@
+{
+  "acquisition": {
+    "planned": 273102,
+    "received": 273102,
+    "valid": 273042,
+    "duplicates": 22,
+    "invalid": 38,
+    "pages": 2850,
+    "deficit": 60,
+    "semantic_eligible": 138345,
+    "scope": "global",
+    "group": "all",
+    "strata": 260,
+    "completed": 260,
+    "strata_with_loss": 39,
+    "usable": 0.9997803018652371,
+    "semantic_share": 0.5066802909442504,
+    "source": "remote_descriptive_page_journal",
+    "stratum_yield_p0": 0.9924599434495759,
+    "stratum_yield_p25": 1.0,
+    "stratum_yield_p50": 1.0,
+    "stratum_yield_p75": 1.0,
+    "stratum_yield_p100": 1.0
+  },
+  "rejection_reasons": {
+    "duplicate_id": 20,
+    "invalid_title": 38,
+    "duplicate_doi": 2
+  },
+  "api_accounting_recorded": {
+    "requests": 8218,
+    "reported_credits": 4108,
+    "reserved_quota_usd": "0.4109",
+    "scope": "executions recorded in the characterization results manifest"
+  },
+  "aggregates": {
+    "queries": 1314,
+    "reconciliation": {
+      "reconciled": 1314
+    },
+    "article_scope": 54134111,
+    "all_works_scope": 91752703
+  },
+  "as_of": "2026-11-28",
+  "eligibility_metadata": {
+    "en": [
+      "en"
+    ],
+    "min_abstract_tokens": 20,
+    "types": [
+      "article"
+    ]
+  }
+}

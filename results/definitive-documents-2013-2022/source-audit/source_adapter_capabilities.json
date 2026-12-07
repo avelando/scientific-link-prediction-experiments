@@ -1,0 +1,36 @@
+{
+  "pmc_cloud": {
+    "financial": "sponsored_anonymous_https",
+    "formats": [
+      "pdf",
+      "jats"
+    ],
+    "version_catalogue": "PMCID-scoped S3 ListObjectsV2 and version JSON",
+    "authentication": "none",
+    "per_item_rights": true
+  },
+  "arxiv_gcs": {
+    "financial": "anonymous public object without billing project",
+    "formats": [
+      "pdf"
+    ],
+    "version_catalogue": "arXivRaw GetRecord",
+    "per_item_rights": true,
+    "historical_storage_complete": null
+  },
+  "frontiers": {
+    "formats": [
+      "pdf"
+    ],
+    "status": "approved_metadata_location_and_same_doi_redirect"
+  },
+  "pmc_oai": {
+    "formats": [
+      "jats"
+    ],
+    "status": "existing_fallback"
+  },
+  "plos": {
+    "status": "publisher_bulk_archive_available_individual_bulk_discouraged"
+  }
+}

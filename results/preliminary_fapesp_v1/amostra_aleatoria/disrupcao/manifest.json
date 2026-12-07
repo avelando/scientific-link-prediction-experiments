@@ -1,0 +1,72 @@
+{
+  "run_name": "fapesp_disruption",
+  "run_id": "6673fc6eef684ce3860e4282b8f7a9bd",
+  "status": "completed",
+  "seconds_elapsed": 189.844,
+  "config": {
+    "cut": 2017,
+    "emergence_year": 2018,
+    "horizons_years": [
+      3,
+      5
+    ],
+    "primary_horizon": 3,
+    "seed": 20260101,
+    "connections_per_field": 50,
+    "run_usd_cap": "0.30",
+    "window": "publication_year from emergence year through emergence year + horizon",
+    "aggregation": "median over materializing publications"
+  },
+  "identifiers": {},
+  "run_utc": "2026-12-07T07:43:51.459031+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {},
+  "stats": {
+    "emergent_population": {
+      "31": 212,
+      "26": 339,
+      "28": 530
+    },
+    "api": {
+      "n_requests": 628,
+      "n_cache_hits": 0,
+      "n_retries": 0,
+      "n_network_errors": 0,
+      "bytes_downloaded": 6995358,
+      "estimated_reserved_usd": "0.0314",
+      "reported_credits_used": 314,
+      "seconds_waiting": 0.0
+    },
+    "publication_status": {
+      "measured": 102,
+      "no_references": 15,
+      "n_k_not_countable_over_100_references": 6
+    },
+    "stopped": null
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "4e148fc8156a6d046e096b129d2774aaf6e0bdca",
+  "code_sha256": "125af681fd8c437e1e0e6835bda2f723635bd5f2f5892944a33872f093023af4",
+  "config_sha256": "2cb0bab9dea60f0b082a4c8465d346c6139ab13b5cc6bfe3ce7a2b1b48f2aa39",
+  "artifact_hashes": {
+    "cobertura.csv": "b90b08423e02689303d424ef26c519d0bd0ce0cea715f480496be297ccae6c42",
+    "publicacoes_focais.csv": "fb793c40ffd4cbc1e18c216d51291faf478a0c106c6a7542ec2ed8d329605e84",
+    "rotulos_conexoes.csv": "6400243241e42eb09b587dea52e89ce415b77ca57211ecf2b6e455172d3e5347"
+  },
+  "errors": []
+}

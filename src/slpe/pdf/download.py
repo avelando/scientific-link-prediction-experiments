@@ -12,6 +12,7 @@ import hashlib
 import logging
 import time
 from dataclasses import asdict, dataclass, field
+from pathlib import Path
 from urllib.parse import urlparse
 
 import httpx
@@ -67,7 +68,7 @@ class PdfDownloader:
         ua = "scientific-link-prediction-experiments/0.1 (research)"
         if contact:
             ua += f" mailto:{contact}"
-        client = httpx.Client(timeout=config.timeout_seconds, follow_redirects=True,
+        client = httpx.Client(timeout=config.timeout_seconds, follow_redirects=False,
                               headers={"User-Agent": ua, "Accept": "application/pdf,*/*"})
         return cls(config=config, contact=contact, _client=client)
 
@@ -91,6 +92,12 @@ class PdfDownloader:
                 time.sleep(wait)
         self._last_host_hit[host] = time.monotonic()
 
+    def _pdf_stream(self, url):
+        host = (urlparse(url).hostname or "").lower().rstrip(".")
+        if host == "openalex.org" or host.endswith(".openalex.org"):
+            raise ValueError("OpenAlex-hosted downloads are outside the shared JSON policy")
+        return self._client.stream("GET", url, follow_redirects=False)
+
     def _download_bytes(
         self, url: str
     ) -> tuple[bytes | None, int | None, str | None, str | None]:
@@ -100,16 +107,26 @@ class PdfDownloader:
         """
         assert self._client is not None
         backoff = 1.0
-        for attempt in range(1, self.config.max_retries + 2):
+        redirects = 0
+        attempts = 0
+        while attempts <= self.config.max_retries:
+            attempts += 1
             self._politeness(url)
             try:
-                with self._client.stream("GET", url) as resp:
+                with self._pdf_stream(url) as resp:
                     status = resp.status_code
                     ctype = resp.headers.get("content-type")
+                    if resp.is_redirect and resp.next_request is not None:
+                        redirects += 1
+                        if redirects > 10:
+                            return None, status, "too_many_redirects", ctype
+                        url = str(resp.next_request.url)
+                        attempts -= 1
+                        continue
                     if status in _NO_RETRY_STATUS:
                         return None, status, f"http_{status}", ctype
                     if status in _RETRY_STATUS:
-                        if attempt <= self.config.max_retries:
+                        if attempts <= self.config.max_retries:
                             time.sleep(backoff)
                             backoff = min(backoff * 2, 30.0)
                             continue
@@ -122,8 +139,10 @@ class PdfDownloader:
                         if len(chunks) > self.config.max_bytes_per_file:
                             return None, status, "exceeds_max_bytes", ctype
                     return bytes(chunks), status, None, ctype
+            except ValueError:
+                return None, None, "openalex_content_route_blocked", None
             except httpx.RequestError as exc:
-                if attempt <= self.config.max_retries:
+                if attempts <= self.config.max_retries:
                     time.sleep(backoff)
                     backoff = min(backoff * 2, 30.0)
                     continue

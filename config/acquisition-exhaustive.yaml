@@ -1,0 +1,13 @@
+# Set the selected OpenAlex field IDs before running.
+acquisition:
+  mode: exhaustive
+  fields: [17]
+  year_min: 2013
+  year_max: 2022
+  types: [article]
+  per_page: 100
+  min_abstract_tokens: 20
+  semantic_languages: [en]
+  budget:
+    free_only: true
+    free_tier_usd: "1"

@@ -1,0 +1,4 @@
+cut,n_nodes,n_edges,density,n_components,giant_component_frac,mean_degree,max_degree,n_hist_docs,n_future_docs,n_eligible_concepts,field_id
+2017_to_2018,232,497,0.018548,24,0.8578,4.284,26,1250,250,232,31
+2019_to_2020,229,507,0.019421,21,0.8734,4.428,26,1750,250,401,31
+2021_to_2022,251,655,0.020876,17,0.9004,5.219,30,2250,250,581,31

@@ -1,0 +1,11 @@
+year,total,primary_classified,unclassified,unknown_taxonomy,query,source
+2013,8655451,8330429,0,325022,global/2013/classification,api_aggregate
+2014,9144894,8805606,0,339288,global/2014/classification,api_aggregate
+2015,9353582,8950098,0,403484,global/2015/classification,api_aggregate
+2016,9686347,9177775,0,508572,global/2016/classification,api_aggregate
+2017,9598570,9183363,0,415207,global/2017/classification,api_aggregate
+2018,9631349,9192750,0,438599,global/2018/classification,api_aggregate
+2019,10115514,9495549,0,619965,global/2019/classification,api_aggregate
+2020,10683321,9888932,0,794389,global/2020/classification,api_aggregate
+2021,10277429,9532454,0,744975,global/2021/classification,api_aggregate
+2022,9881043,9195077,0,685966,global/2022/classification,api_aggregate

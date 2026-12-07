@@ -1,0 +1,1076 @@
+{
+  "run_name": "field_characterization_results",
+  "run_id": "a08faf788c5c4ce992c1a1d9eac47f82",
+  "status": "completed_with_qualifications",
+  "seconds_elapsed": 139.444,
+  "config": {
+    "field_study": {
+      "year_min": 2013,
+      "year_max": 2022,
+      "types": [
+        "article"
+      ],
+      "languages": [
+        "en"
+      ],
+      "field_ids": [],
+      "domain_ids": [],
+      "horizons": [
+        3,
+        5
+      ],
+      "external_weights": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "min_tokens": 20,
+      "margin": 0.03,
+      "confidence": 0.95,
+      "individual_design": "api_sample",
+      "formats": [
+        "csv"
+      ],
+      "as_of": null,
+      "thematic_by_year": true,
+      "require_references": false
+    },
+    "temporal": {
+      "history_window_years": 5,
+      "emergence_horizon_years": 1,
+      "disruption_horizon_years": 3,
+      "cuts": [
+        {
+          "name": "2017_to_2018",
+          "history_start": 2013,
+          "cut": 2017,
+          "emergence_year": 2018
+        },
+        {
+          "name": "2019_to_2020",
+          "history_start": 2015,
+          "cut": 2019,
+          "emergence_year": 2020
+        },
+        {
+          "name": "2021_to_2022",
+          "history_start": 2017,
+          "cut": 2021,
+          "emergence_year": 2022
+        }
+      ],
+      "full_history_start": 2013
+    },
+    "seed": 20260101,
+    "api": {
+      "base_url": "https://api.openalex.org",
+      "timeout": 30.0,
+      "attempts": 5,
+      "budget": {
+        "run_usd": null,
+        "daily_usd": null,
+        "request_limit": null,
+        "free_only": true,
+        "free_tier_usd": "1",
+        "max_concurrency": 1
+      },
+      "cache": "fresh_per_run_and_frozen_on_resume"
+    },
+    "schema": 1
+  },
+  "identifiers": {
+    "taxonomy": "3a5ae060ec7b31351c42127614a0a6316dee40848f0c281a27f8b4b9ebd68b62",
+    "local_bibliography": null,
+    "study_run": "field-study-2013-2022-v2",
+    "remote_sample_sha256": "9aa21837003d610c4419a7c8a2171c190bf11aeebdf06102cd472c9c15966103"
+  },
+  "run_utc": "2026-11-28T13:20:39.021920+00:00",
+  "temporal_mode": "retrospective_snapshot",
+  "params": {
+    "as_of": "2026-11-28",
+    "started": "2026-11-28T10:11:03.611849+00:00",
+    "finished": "2026-11-28T13:22:58.922208+00:00"
+  },
+  "stats": {
+    "fields": 26,
+    "diagnostics": 256,
+    "individual_drawn": 273042,
+    "aggregate_status": "completed_with_qualifications",
+    "reconciliation_attempts": [
+      {
+        "attempt": 1,
+        "query_id": "field/11/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.234715+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 2,
+        "query_id": "field/11/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.237609+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 3,
+        "query_id": "field/11/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.237916+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 4,
+        "query_id": "field/11/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.237994+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 5,
+        "query_id": "field/11/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.238083+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 6,
+        "query_id": "field/12/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.238152+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 7,
+        "query_id": "field/12/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.238218+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 8,
+        "query_id": "field/12/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.238303+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 9,
+        "query_id": "field/12/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.238366+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 10,
+        "query_id": "field/12/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.238458+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 11,
+        "query_id": "field/13/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.238506+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 12,
+        "query_id": "field/13/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.238631+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 13,
+        "query_id": "field/13/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.239014+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 14,
+        "query_id": "field/13/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.239117+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 15,
+        "query_id": "field/13/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.239353+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 16,
+        "query_id": "field/14/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.239447+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 17,
+        "query_id": "field/14/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.239614+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 18,
+        "query_id": "field/14/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.239884+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 19,
+        "query_id": "field/14/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.240023+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 20,
+        "query_id": "field/14/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.240508+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 21,
+        "query_id": "field/15/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.240611+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 22,
+        "query_id": "field/15/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.240746+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 23,
+        "query_id": "field/15/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.242289+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 24,
+        "query_id": "field/15/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.242693+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 25,
+        "query_id": "field/15/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.242852+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 26,
+        "query_id": "field/16/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.242930+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 27,
+        "query_id": "field/16/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.243393+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 28,
+        "query_id": "field/16/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.243649+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 29,
+        "query_id": "field/16/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.243729+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 30,
+        "query_id": "field/16/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.243826+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 31,
+        "query_id": "field/17/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.243890+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 32,
+        "query_id": "field/17/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.243993+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 33,
+        "query_id": "field/17/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.244173+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 34,
+        "query_id": "field/17/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.244252+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 35,
+        "query_id": "field/17/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.244367+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 36,
+        "query_id": "field/18/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.244415+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 37,
+        "query_id": "field/18/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.244475+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 38,
+        "query_id": "field/18/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.244548+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 39,
+        "query_id": "field/18/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.244610+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 40,
+        "query_id": "field/18/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.244714+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 41,
+        "query_id": "field/19/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.244768+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 42,
+        "query_id": "field/19/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.244897+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 43,
+        "query_id": "field/19/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.245152+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 44,
+        "query_id": "field/19/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.245212+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 45,
+        "query_id": "field/19/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.245348+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 46,
+        "query_id": "field/20/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.245412+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 47,
+        "query_id": "field/20/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.245647+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 48,
+        "query_id": "field/20/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.245839+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 49,
+        "query_id": "field/20/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.245977+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 50,
+        "query_id": "field/20/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.246173+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 51,
+        "query_id": "field/21/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.246228+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 52,
+        "query_id": "field/21/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.246495+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 53,
+        "query_id": "field/21/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.246605+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 54,
+        "query_id": "field/21/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.246662+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 55,
+        "query_id": "field/21/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.246789+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 56,
+        "query_id": "field/22/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.246857+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 57,
+        "query_id": "field/22/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.246989+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 58,
+        "query_id": "field/22/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.247209+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 59,
+        "query_id": "field/22/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.247291+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 60,
+        "query_id": "field/22/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.247402+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 61,
+        "query_id": "field/23/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.247446+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 62,
+        "query_id": "field/23/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.247527+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 63,
+        "query_id": "field/23/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.247671+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 64,
+        "query_id": "field/23/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.247747+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 65,
+        "query_id": "field/23/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.247944+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 66,
+        "query_id": "field/24/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.247989+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 67,
+        "query_id": "field/24/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.249358+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 68,
+        "query_id": "field/24/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.250301+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 69,
+        "query_id": "field/24/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.250422+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 70,
+        "query_id": "field/24/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.250634+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 71,
+        "query_id": "field/25/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.250698+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 72,
+        "query_id": "field/25/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.250914+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 73,
+        "query_id": "field/25/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.251096+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 74,
+        "query_id": "field/25/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.251193+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 75,
+        "query_id": "field/25/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.251526+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 76,
+        "query_id": "field/26/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.251609+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 77,
+        "query_id": "field/26/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.251676+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 78,
+        "query_id": "field/26/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.251797+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 79,
+        "query_id": "field/26/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.251854+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 80,
+        "query_id": "field/26/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.252050+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 81,
+        "query_id": "field/27/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.252108+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 82,
+        "query_id": "field/27/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.252208+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 83,
+        "query_id": "field/27/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.252444+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 84,
+        "query_id": "field/27/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.252617+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 85,
+        "query_id": "field/27/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.252797+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 86,
+        "query_id": "field/28/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.252870+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 87,
+        "query_id": "field/28/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.252974+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 88,
+        "query_id": "field/28/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.253083+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 89,
+        "query_id": "field/28/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.253196+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 90,
+        "query_id": "field/28/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.253476+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 91,
+        "query_id": "field/29/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.253547+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 92,
+        "query_id": "field/29/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.253691+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 93,
+        "query_id": "field/29/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.253808+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 94,
+        "query_id": "field/29/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.253870+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 95,
+        "query_id": "field/29/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.253994+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 96,
+        "query_id": "field/30/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.254046+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 97,
+        "query_id": "field/30/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.254192+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 98,
+        "query_id": "field/30/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.254652+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 99,
+        "query_id": "field/30/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.254736+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 100,
+        "query_id": "field/30/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.254881+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 101,
+        "query_id": "field/31/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.254920+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 102,
+        "query_id": "field/31/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.255056+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 103,
+        "query_id": "field/31/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.255200+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 104,
+        "query_id": "field/31/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.255264+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 105,
+        "query_id": "field/31/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.255534+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 106,
+        "query_id": "field/32/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.255641+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 107,
+        "query_id": "field/32/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.256112+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 108,
+        "query_id": "field/32/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.257265+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 109,
+        "query_id": "field/32/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.257414+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 110,
+        "query_id": "field/32/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.257987+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 111,
+        "query_id": "field/33/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.258083+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 112,
+        "query_id": "field/33/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.258240+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 113,
+        "query_id": "field/33/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.258472+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 114,
+        "query_id": "field/33/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.258680+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 115,
+        "query_id": "field/33/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.259120+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 116,
+        "query_id": "field/34/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.259241+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 117,
+        "query_id": "field/34/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.259372+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 118,
+        "query_id": "field/34/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.259641+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 119,
+        "query_id": "field/34/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.259767+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 120,
+        "query_id": "field/34/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.260198+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 121,
+        "query_id": "field/35/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.260272+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 122,
+        "query_id": "field/35/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.260588+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 123,
+        "query_id": "field/35/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.260704+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 124,
+        "query_id": "field/35/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.260774+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 125,
+        "query_id": "field/35/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.260966+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 126,
+        "query_id": "field/36/annual/article_type",
+        "archived_utc": "2026-11-28T11:26:00.261016+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 127,
+        "query_id": "field/36/annual/bibliographic_proxy",
+        "archived_utc": "2026-11-28T11:26:00.261115+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 128,
+        "query_id": "field/36/annual/mature_3",
+        "archived_utc": "2026-11-28T11:26:00.261295+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 129,
+        "query_id": "field/36/annual/mature_5",
+        "archived_utc": "2026-11-28T11:26:00.261402+00:00",
+        "reason": "selective_reconciliation"
+      },
+      {
+        "attempt": 130,
+        "query_id": "field/36/annual/type_scope",
+        "archived_utc": "2026-11-28T11:26:00.261709+00:00",
+        "reason": "selective_reconciliation"
+      }
+    ],
+    "reused_from": "C:\\Users\\avela\\Desktop\\scientific-link-prediction-experiments\\results\\field-study-2013-2022-v1",
+    "individual_design": "api_sample",
+    "indicator_limitations": [
+      "Titles, validated text, location details, topics and score distributions require individual metadata",
+      "Disruption estimates here are maturity and reference proxies only",
+      "Downloaded or verified PDFs and text-use permission are unobserved",
+      "HT/Taylor-FPC inference refers to the local frame with valid responses",
+      "Remote samples have unidentified inclusion probabilities",
+      "Quantile and matrix interval estimates are unavailable"
+    ],
+    "api_executions": [
+      {
+        "utc": "2026-11-28T10:11:31.215470+00:00",
+        "api": {
+          "n_requests": 52,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 65489,
+          "estimated_reserved_usd": "0.0026",
+          "reported_credits_used": 26,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed"
+      },
+      {
+        "utc": "2026-11-28T10:39:15.694594+00:00",
+        "api": {
+          "n_requests": 0,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 0,
+          "estimated_reserved_usd": "0",
+          "reported_credits_used": 0,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed"
+      },
+      {
+        "utc": "2026-11-28T10:41:34.068785+00:00",
+        "api": {
+          "n_requests": 336,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 528537,
+          "estimated_reserved_usd": "0.0168",
+          "reported_credits_used": 167,
+          "seconds_waiting": 0.0
+        },
+        "state": "interrupted"
+      },
+      {
+        "utc": "2026-11-28T11:06:14.847672+00:00",
+        "api": {
+          "n_requests": 0,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 0,
+          "estimated_reserved_usd": "0",
+          "reported_credits_used": 0,
+          "seconds_waiting": 0.0
+        },
+        "state": "incomplete"
+      },
+      {
+        "utc": "2026-11-28T11:24:30.583596+00:00",
+        "api": {
+          "n_requests": 2026,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 3031582,
+          "estimated_reserved_usd": "0.1013",
+          "reported_credits_used": 1013,
+          "seconds_waiting": 0.0
+        },
+        "state": "incomplete"
+      },
+      {
+        "utc": "2026-11-28T11:26:31.423014+00:00",
+        "api": {
+          "n_requests": 104,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 129377,
+          "estimated_reserved_usd": "0.0052",
+          "reported_credits_used": 52,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed"
+      },
+      {
+        "utc": "2026-11-28T11:28:31.420193+00:00",
+        "api": {
+          "n_requests": 0,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 0,
+          "estimated_reserved_usd": "0",
+          "reported_credits_used": 0,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed_with_qualifications"
+      },
+      {
+        "utc": "2026-11-28T11:29:01.869408+00:00",
+        "api": {
+          "n_requests": 0,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 0,
+          "estimated_reserved_usd": "0",
+          "reported_credits_used": 0,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed_with_qualifications"
+      },
+      {
+        "utc": "2026-11-28T12:30:09.362179+00:00",
+        "api": {
+          "n_requests": 5700,
+          "n_cache_hits": 0,
+          "n_retries": 0,
+          "n_network_errors": 0,
+          "bytes_downloaded": 2206736757,
+          "estimated_reserved_usd": "0.2850",
+          "reported_credits_used": 2850,
+          "seconds_waiting": 0.0
+        },
+        "state": "completed_with_qualifications"
+      }
+    ],
+    "retrieval_window": {
+      "from": "2026-11-28T07:00:37.211203+00:00",
+      "through": "2026-11-28T11:26:30.947186+00:00"
+    }
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "httpx": "0.28.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pyyaml": "6.0.4",
+    "matplotlib": "3.11.2",
+    "python-dotenv": "1.2.4",
+    "networkx": "3.7",
+    "scikit-learn": "1.9.1",
+    "yake": "0.7.3",
+    "gensim": "4.4.0",
+    "scientific-link-prediction-experiments": "0.1.0"
+  },
+  "git_commit": "dbf12f0c8b1c78ea3ec5be486cfb2fb79ada1256",
+  "code_sha256": "cde0e7a2eff8d1e91623b7f3028d8653a0d555dd2b765026c5898419f0c7b854",
+  "config_sha256": "9835ee5bd7068150bb613722b28428ab66c7053d507b22d4874d0664b117f70e",
+  "artifact_hashes": {
+    "frame_draw.jsonl.gz": "bbf23b4e5849f0226db6dc2848f4e23fd599d01f48e7c27e5358803ea25e4ce6",
+    "api-samples.sqlite": "9aa21837003d610c4419a7c8a2171c190bf11aeebdf06102cd472c9c15966103",
+    "tables/document_indicators.csv": "65549bec9c1d42b936b8702b766096f44854dc4ca26ef4b115dea80da962a0ac",
+    "tables/numeric_indicators.csv": "ed01d3695f1e5361bc544cc08fe291bfb86652e976161dbaf4cdc1bd9fbeb6ed",
+    "tables/numeric_histograms.csv": "c2ba0985d7b27c43acb8db2d8b82ff93fd2f22e00b6ae2f8d896ed04d7217b36",
+    "tables/topic_diversity.csv": "92e7130396904bc6378945e8146883bc9e1d546230880b1e36ecc8a297458313",
+    "tables/document_categories.csv": "de55d2a067f234382a8d7dead5b613bf84e2ca8bdd43bb537d4d2b156fb2e20c",
+    "tables/field_assignment.csv": "236f8f41ce358420b20ff8b249b354929dd625195dc2b167c03f821701a3abfa",
+    "tables/assignment_summary.csv": "a6b064ca01b2f32d8939cd6f5c0f8652fa3b69d31671465d8c0100c0a0e00122",
+    "tables/assignment_agreement.csv": "e247942aea3dbab7a29417a592db4f81db8e508a87439aa4539540b198826133",
+    "tables/association_matrix.csv": "d4a529691b93d9ce2b1170c0a93e5290cf1ec89f3b9d41fad009573400d00af5",
+    "tables/weight_transfer_matrix.csv": "51dcdd6ed5f47077c04ff7e46f1e7991c94a0d8ea77ca861b3c0661b9872aa1d",
+    "tables/population_comparison.csv": "041605072394288084f5a53d68ff5808e5aee1b56c16756410cac37ee2089383",
+    "tables/api_sample_progress.csv": "2dbd4046f0ac8bab12ba8938315b12588d598042a33ab9197beb4a0f3db608ae",
+    "tables/sample_design.csv": "39c87e68ec83f487efcdb3e4e70c0d2f2353919d6b1b9d848328c1f607cab927",
+    "tables/field_summary.csv": "f48bebf585711b756c2fb29ea33fd5dacacfffac7cd0ee094f7843e130552322",
+    "tables/field_year_statistics.csv": "cea798242ca1f2776739eb26c0e9ea20dc5a76f4a68a3b58df4bf610edb9927e",
+    "tables/field_temporal_coverage.csv": "4919b9f320429e21fec3969e98c4a5f4ca819aeccc452fe76503eb268e768318",
+    "tables/field_disruption_eligibility.csv": "8c1965f12b9ae9de255554526dfd3a04054996be226036b8932bb23d46e0827f",
+    "tables/field_distributions.csv": "34c4abed12eca7c8442297306fd18cfcb4b67f3035bbd5b709391cea7cbe2637",
+    "tables/global_classification.csv": "28cd1e909d89fbe387fc3765f4c504ab8c3c669e4e88918c3b9458a44147b80b",
+    "tables/subfield_diversity.csv": "78b02b49cf746b2fac5e54bd0893418b504d27948d33ab9de1fb0a71c3c1e55a",
+    "tables/query_audit.csv": "c8b283d44a3e2787a2e0e53148be259759eb32e80eac06ab70a312079faa7ac9",
+    "tables/indicator_coverage.csv": "1a22b58cf0f42c508463e0c65a6f3f5866d5a45af6f9da5645cc398299c800d7",
+    "tables/taxonomy_domains.csv": "bf8e08db621c8b1111dd20a059a18abd7dc2de775eb14d8fc76b0112113d0c41",
+    "tables/taxonomy_fields.csv": "1fd88f66dad74e3154fe03647934f066dd509a1c6188c34649935f8693746737",
+    "tables/taxonomy_subfields.csv": "5ae7751657d820697b2ac084364ef172d38b750f09deb3df597b96a40d66dcca",
+    "tables/taxonomy_topics.csv": "813612b854dc11f7a8e7a31cbd39630ed12f6a30a7b457d0cf7a39192d2d3378",
+    "taxonomy.json": "12749402349548f5b45d683b1e52a95c751e69fa6102aa70cdd336ad7ee8f4a4",
+    "queries.sqlite": "e97bc9401818519d89230574d43bd80cf9f88d84968e78783642fbac56d1b3f8"
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+domain_id,id,name,valid
+1,11,Agricultural and Biological Sciences,True
+2,12,Arts and Humanities,True
+1,13,"Biochemistry, Genetics and Molecular Biology",True
+2,14,"Business, Management and Accounting",True
+3,15,Chemical Engineering,True
+3,16,Chemistry,True
+3,17,Computer Science,True
+2,18,Decision Sciences,True
+3,19,Earth and Planetary Sciences,True
+2,20,"Economics, Econometrics and Finance",True
+3,21,Energy,True
+3,22,Engineering,True
+3,23,Environmental Science,True
+1,24,Immunology and Microbiology,True
+3,25,Materials Science,True
+3,26,Mathematics,True
+4,27,Medicine,True
+1,28,Neuroscience,True
+4,29,Nursing,True
+1,30,"Pharmacology, Toxicology and Pharmaceutics",True
+3,31,Physics and Astronomy,True
+2,32,Psychology,True
+2,33,Social Sciences,True
+4,34,Veterinary,True
+4,35,Dentistry,True
+4,36,Health Professions,True

@@ -60,6 +60,7 @@ def main(argv: list[str] | None = None) -> int:
 
     manifest = RunManifest(
         run_name="textual_quality_sampling",
+        config=cfg.raw,
         params={"fields": fields, "n_per_field": n, "margin": args.margin,
                 "corpus_filter": corpus_filter, "seed": cfg.seed},
     )
@@ -72,6 +73,18 @@ def main(argv: list[str] | None = None) -> int:
             log.info("field %d: reconstructable=%.3f en=%.3f short=%.3f refs=%.3f median_tokens=%.0f",
                      fid, rep.frac_abstract_reconstructable, rep.frac_language_en,
                      rep.frac_short_abstract, rep.frac_has_references, rep.median_tokens)
+
+        year_rows = []
+        if args.by_year:
+            years = range(cfg.characterization.year_min, cfg.characterization.year_max + 1)
+            for fid in fields:
+                reps = sample_field_quality_by_year(
+                    client, fid, corpus_filter=corpus_filter,
+                    years=years, n_per_year=args.n_per_year, seed=cfg.seed)
+                for year, rep in zip(years, reps, strict=False):
+                    row = rep.to_flat()
+                    row["field_id"], row["year"] = fid, year
+                    year_rows.append(row)
         manifest.stats = client.stats.as_dict()
 
     df = pd.DataFrame(rows)
@@ -84,17 +97,6 @@ def main(argv: list[str] | None = None) -> int:
     manifest.hash_artifacts({"textual_quality_sampling.csv": out})
 
     if args.by_year:
-        year_rows = []
-        years = range(cfg.characterization.year_min, cfg.characterization.year_max + 1)
-        with OpenAlexClient.from_config(cfg.openalex) as client:
-            for fid in fields:
-                reps = sample_field_quality_by_year(
-                    client, fid, corpus_filter=corpus_filter,
-                    years=years, n_per_year=args.n_per_year, seed=cfg.seed)
-                for year, rep in zip(years, reps, strict=False):
-                    row = rep.to_flat()
-                    row["field_id"], row["year"] = fid, year
-                    year_rows.append(row)
         ydf = pd.DataFrame(year_rows)
         yout = cfg.paths.results / "textual_quality_by_year.csv"
         ydf.to_csv(yout, index=False)
